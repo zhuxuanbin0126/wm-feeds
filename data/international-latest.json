@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-14 14:44:47",
+ "updated_at": "2026-12-14 15:23:52",
  "window_hours": 48,
  "family": "international",
- "total": 241,
+ "total": 250,
  "items": [
   {
    "source": "BBC",
@@ -1277,7 +1277,7 @@
    "published": "Mon, 14 Dec 2026 05:34:31 GMT",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates LIVE  Updated  44s ago Ima Caldwell (now) and Nick Visser (earlier) Mon 14 Dec 2026 01.44 EST First published on Sun 13 Dec 2026 13.18 EST Share K",
+   "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates LIVE  Updated  20m ago Ima Caldwell (now) and Nick Visser (earlier) Mon 14 Dec 2026 02.02 EST First published on Sun 13 Dec 2026 13.18 EST Share K",
    "summary_status": "ok"
   },
   {
@@ -1367,7 +1367,7 @@
    "published": "Mon, 14 Dec 2026 00:00:00 +0000",
    "link_type": "original",
    "subcategory": "中东",
-   "summary": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting ‘oil smuggling’ in Hormuz Strait. play video play video Video Duration 00 minutes 51 seconds play-arrow 00:51 Iran’s FM makes historic Libya visit in push for African ties By L",
+   "summary": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting ‘oil smuggling’ in Hormuz Strait. play video play video Video Duration 00 minutes 51 seconds play-arrow 00:51 Iran’s FM makes historic Libya visit in push for African ties By C",
    "summary_status": "ok"
   },
   {
@@ -1797,6 +1797,96 @@
    "published": "Sat, 12 Dec 2026 02:06:18 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 14 Dec 2026 05:33:36 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Moment 5.8 earthquake hits China's north-west By Laura Bicker ,  China correspondent   and   Koh Ewe Published 14 December 2026, 01:18 GMT Updated 1",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Trump to host new Israeli PM in Florida next week",
+   "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 14 Dec 2026 05:17:58 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Image source, AFP via Getty Images By Jessica Lamb Published 2 hours ago US President Donald Trump is expected to host new Israeli Prime Minister Gadi Eisenkot in Florida next week, the BBC understands. It will be the first meeting between the leaders since Ei",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+   "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+   "published": "Mon, 14 Dec 2026 07:00:28 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Jessica Elgot in Miami, Robert Booth and Dan Sabbagh Mon 14 Dec 2026 02.00 EST Las",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
+   "link": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+   "published": "Mon, 14 Dec 2026 07:00:28 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Ministers consider making firms pay for CO2 to be captured and stored underground to offset climate impact Jillian Ambrose Energy correspondent Mon 14 Dec 2026 02.00 EST Share Prefer the Guardian on Google North Sea drillers may have to pay for the emissions f",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
+   "link": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 06:54:14 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "BCCI sets out media guidelines for players and officials after Gautam Gambhir’s attack on critics at news conference. Listen Listen (2 mins) Save Share ‘No personal remarks’: India’s cricket board warns after Gambhir outburst on social media share-nodes Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Nithya Raman sworn in as Los Angeles mayor",
+   "link": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 06:50:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Raman says the US city is suffering from a ‘crisis of spirit’ and urges residents to ‘raise your expectations’. Listen Listen (3 mins) Save Share Nithya Raman sworn in as Los Angeles mayor on social media share-nodes Share facebook x whatsapp-stroke copylink g",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Search underway for dozens trapped by India mine blast",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 06:48:23 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "At least two workers have died and dozens remain trapped after a coal mine explosion in India’s West Bengal state. Authorities suspect a methane gas buildup, but the exact cause remains unclear as rescue teams continue their search. Published On 14 Dec 2026 14",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Two killed, dozens trapped after Indian coal mine explosion",
+   "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 02:15:28 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Official in India’s West Bengal state says 48 workers are feared trapped underground after the blast. Listen Listen (2 mins) Save Share Two killed, dozens trapped after Indian coal mine explosion on social media share-nodes Share facebook x whatsapp-stroke cop",
+   "summary_status": "ok"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Explosion at Serbia defence facility injures 700, official says",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDgyYmtzcmZhOUoyd2FrWDRHRmRJX25iZzlCZzNib3Z4OWM3U0ROemtWOUM0SW1XSk0yMGJJVU9wVF9pLXhpZnhFLW9EVWdQbDBadVF4Y0JVM0hNMElwOTJGTDMwbjdrNnAwalI2dHFjUE1PLWdWWVZUWkE2ZThXUS1jeVBIRUNOMk52MWRkWjgxZVF1WldGaHRSeHQ2RzFvSmFhck11YzdPaTNw?oc=5",
+   "published": "Sat, 12 Dec 2026 08:47:43 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
    "summary": "",
    "summary_status": "skip"
   }
