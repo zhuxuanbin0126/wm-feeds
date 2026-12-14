@@ -1,0 +1,814 @@
+{
+ "updated_at": "2026-12-14 13:47:02",
+ "window_hours": 48,
+ "family": "taiwan",
+ "total": 100,
+ "items": [
+  {
+   "source": "中央社",
+   "title": "台美國家韌性峰會 蔡英文籲海巡海軍合作強化海纜保護",
+   "link": "https://www.cna.com.tw/news/aipl/202612140100.aspx",
+   "published": "Mon, 14 Dec 2026 13:10:18 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "賴總統監誓 核安會主委陳明真等7人完成宣誓",
+   "link": "https://www.cna.com.tw/news/aipl/202612140094.aspx",
+   "published": "Mon, 14 Dec 2026 12:59:06 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "賴總統接見青年大使 盼世界看見台灣年輕人實力",
+   "link": "https://www.cna.com.tw/news/aipl/202612140090.aspx",
+   "published": "Mon, 14 Dec 2026 12:45:57 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "談延續洋流 沈伯洋：先陪伴、未來活動不侷限政治",
+   "link": "https://www.cna.com.tw/news/aipl/202612140076.aspx",
+   "published": "Mon, 14 Dec 2026 12:06:27 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "民團：社福破口成認知作戰目標 籲制度信任窮人",
+   "link": "https://www.cna.com.tw/news/aipl/202612140070.aspx",
+   "published": "Mon, 14 Dec 2026 11:53:14 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "顧立雄：密切掌握非法導航基準站 籲民眾勿裝設不合法裝備",
+   "link": "https://www.cna.com.tw/news/aipl/202612140044.aspx",
+   "published": "Mon, 14 Dec 2026 11:03:19 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "教召1年1次14天 顧立雄：研議補償機制",
+   "link": "https://www.cna.com.tw/news/aipl/202612140043.aspx",
+   "published": "Mon, 14 Dec 2026 11:03:17 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "國安人士：選後資訊戰未歇 境外勢力操弄做票與罷免",
+   "link": "https://www.cna.com.tw/news/aipl/202612140042.aspx",
+   "published": "Mon, 14 Dec 2026 11:02:14 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "國安人士：中國介選規模創新高 AI精準操弄議題影響投票意向",
+   "link": "https://www.cna.com.tw/news/aipl/202612140041.aspx",
+   "published": "Mon, 14 Dec 2026 11:01:12 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "何欣純公布首波小內閣 副市長張廖萬堅、林傑出任",
+   "link": "https://www.cna.com.tw/news/aipl/202612140023.aspx",
+   "published": "Mon, 14 Dec 2026 09:36:33 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "美前外交官預期川習會提及對台軍售 看好川普兌現承諾",
+   "link": "https://www.cna.com.tw/news/aipl/202612140004.aspx",
+   "published": "Mon, 14 Dec 2026 04:03:46 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "駐南非代表陳瑩莉履新 僑界盼深化雙邊交流",
+   "link": "https://www.cna.com.tw/news/aipl/202612130163.aspx",
+   "published": "Sun, 13 Dec 2026 22:24:19 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "賴清德宴請九合一落選戰將 提3方向勉勵找戰鬥位置",
+   "link": "https://www.cna.com.tw/news/aipl/202612130161.aspx",
+   "published": "Sun, 13 Dec 2026 22:03:15 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "外交部：貝里斯使館自建案原列機密 預算併列波士頓處案",
+   "link": "https://www.cna.com.tw/news/aipl/202612130156.aspx",
+   "published": "Sun, 13 Dec 2026 20:43:59 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "境外業者誘架導航基準站 安全單位：恐助中共精準打擊",
+   "link": "https://www.cna.com.tw/news/aipl/202612130151.aspx",
+   "published": "Sun, 13 Dec 2026 20:12:47 +0800",
+   "link_type": "original",
+   "subcategory": "台海"
+  },
+  {
+   "source": "中央社",
+   "title": "賴清德宴請九合一落選戰將 勉持續深耕地方",
+   "link": "https://www.cna.com.tw/news/aipl/202612130145.aspx",
+   "published": "Sun, 13 Dec 2026 18:38:33 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "賴總統頒黑客松獎 盼善用台灣AI優勢打造人本智慧國家",
+   "link": "https://www.cna.com.tw/news/aipl/202612130118.aspx",
+   "published": "Sun, 13 Dec 2026 17:09:33 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "張峻指花蓮縣長選務4大違失 12/19前提選舉無效之訴",
+   "link": "https://www.cna.com.tw/news/aipl/202612130100.aspx",
+   "published": "Sun, 13 Dec 2026 15:31:53 +0800",
+   "link_type": "original",
+   "subcategory": "选情"
+  },
+  {
+   "source": "中央社",
+   "title": "賴總統出席四語共響文化美食音樂祭 持續打造開放包容社會",
+   "link": "https://www.cna.com.tw/news/aipl/202612130087.aspx",
+   "published": "Sun, 13 Dec 2026 14:13:24 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "中央社",
+   "title": "民進黨示警中國身分證3風險 勿為眼前優惠犧牲安全自由",
+   "link": "https://www.cna.com.tw/news/aipl/202612130066.aspx",
+   "published": "Sun, 13 Dec 2026 12:16:36 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "白推江和樹戰台中立委補選！陳清龍喊話：藍白民調決定最強人選",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672268",
+   "published": "Mon, 14 Dec 2026 13:40:17 +0800",
+   "link_type": "original",
+   "subcategory": "选情"
+  },
+  {
+   "source": "自由时报",
+   "title": "缺席賴清德圓山餐敘！蘇巧慧被抓包現身「這地方」親回：是有多扯？",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672216",
+   "published": "Mon, 14 Dec 2026 13:38:06 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "中國甘肅5.8地震已39人罹難 陸委會表達慰問",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672228",
+   "published": "Mon, 14 Dec 2026 13:13:14 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "賴總統監誓 核安會主委陳明真、客委會副主委徐佩鈴等人宣誓就職",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672227",
+   "published": "Mon, 14 Dec 2026 13:07:08 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "回任掌台南市文化局長 葉澤山將推15項文化施政重點",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672189",
+   "published": "Mon, 14 Dec 2026 12:53:16 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "罹癌阿嬤堅持投完票才治療！劉建國「暖回2句話」網友看哭",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672192",
+   "published": "Mon, 14 Dec 2026 12:51:54 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "川習正在4會 盧秀燕呼籲政府注意",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672186",
+   "published": "Mon, 14 Dec 2026 12:43:12 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "北京介選內幕》藍色天空「簡體字」露餡！中共「客製化認知戰」毀滅沈伯洋",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672058",
+   "published": "Mon, 14 Dec 2026 12:39:47 +0800",
+   "link_type": "original",
+   "subcategory": "台海"
+  },
+  {
+   "source": "自由时报",
+   "title": "中市府舉行產業韌性論壇 盧秀燕指平時就要做戰時的準備但備而不用",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672157",
+   "published": "Mon, 14 Dec 2026 12:39:17 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "接任台中市副市長 張廖萬堅：完全沒有打算要再選立委",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672176",
+   "published": "Mon, 14 Dec 2026 12:29:01 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "新北議會龍頭之爭 藍營推蔣根煌、陳鴻源爭取連任",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672168",
+   "published": "Mon, 14 Dec 2026 12:25:30 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "傳國民黨中央點名2028不提名凌濤、黃健豪 徐巧芯：如果黨主席沒雅量...",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672179",
+   "published": "Mon, 14 Dec 2026 12:25:25 +0800",
+   "link_type": "original",
+   "subcategory": "选情"
+  },
+  {
+   "source": "自由时报",
+   "title": "張峻將提選舉無效之訴 史上僅黃信介成功翻盤",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672175",
+   "published": "Mon, 14 Dec 2026 12:16:33 +0800",
+   "link_type": "original",
+   "subcategory": "选情"
+  },
+  {
+   "source": "自由时报",
+   "title": "證實盧秀燕來拜會談2028 李四川：盼國民黨團結打贏選戰",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672147",
+   "published": "Mon, 14 Dec 2026 12:06:46 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "台南小內閣1天公布1人 陳亭妃：由局處長說明未來施政重點",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672158",
+   "published": "Mon, 14 Dec 2026 12:06:11 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "北京介選內幕》假帳號「罷免蔣萬安」延長賽！抓包同IP分飾藍綠PTT引戰",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672126",
+   "published": "Mon, 14 Dec 2026 12:01:34 +0800",
+   "link_type": "original",
+   "subcategory": "台海"
+  },
+  {
+   "source": "自由时报",
+   "title": "籲國民黨盡快公布2028總統提名辦法時程 賴士葆：再拖就不用選了",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672146",
+   "published": "Mon, 14 Dec 2026 11:58:03 +0800",
+   "link_type": "original",
+   "subcategory": "选情"
+  },
+  {
+   "source": "自由时报",
+   "title": "台中市第3位副市長尚未公布 何欣純：徵詢中下週公布",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672089",
+   "published": "Mon, 14 Dec 2026 11:56:34 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "新科議員暫難齊聚 民進黨高雄市正、副議長人選預定12/23晚決定",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672139",
+   "published": "Mon, 14 Dec 2026 11:55:10 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "直播拍到街景涉國安危機？沈伯洋：要認知風險 而非排除一切活動",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672137",
+   "published": "Mon, 14 Dec 2026 11:53:36 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "何欣純：最強台中隊不分黨派用人唯才 第二波人事下周公布",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672106",
+   "published": "Mon, 14 Dec 2026 11:50:31 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "傳民眾黨爭取新北小內閣、副議長 李四川：相信國民黨團會好好協調",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672122",
+   "published": "Mon, 14 Dec 2026 11:48:26 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "川習會前140億美元軍售案仍擱置 沈伯洋：立法院先通過預算更重要",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672123",
+   "published": "Mon, 14 Dec 2026 11:45:39 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "徵召Cheap補選台中立委？藍委黃健豪證實：地方「創意發想」",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672103",
+   "published": "Mon, 14 Dec 2026 11:40:33 +0800",
+   "link_type": "original",
+   "subcategory": "选情"
+  },
+  {
+   "source": "自由时报",
+   "title": "如何留住小水滴？沈伯洋稱「先陪伴」：盼關心國家不只限於對政黨",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672098",
+   "published": "Mon, 14 Dec 2026 11:36:17 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "蔡英文妙喻台灣社會是部強健機器「但太吵了！」",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672083",
+   "published": "Mon, 14 Dec 2026 11:29:01 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "盧秀燕布局2028動向受關注 子弟兵曝持續傾聽各界意見",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672087",
+   "published": "Mon, 14 Dec 2026 11:25:20 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "台南小內閣首位名單公布 葉澤山回鍋文化局長",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672086",
+   "published": "Mon, 14 Dec 2026 11:21:35 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "傳國民黨中央點名2028不提名 黃健豪：第一線民代受重傷",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672066",
+   "published": "Mon, 14 Dec 2026 11:15:39 +0800",
+   "link_type": "original",
+   "subcategory": "选情"
+  },
+  {
+   "source": "自由时报",
+   "title": "温世政登記參選南投民進黨主委補選 提組織深耕等6大政見",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672057",
+   "published": "Mon, 14 Dec 2026 11:03:26 +0800",
+   "link_type": "original",
+   "subcategory": "选情"
+  },
+  {
+   "source": "自由时报",
+   "title": "北京介選內幕》比對歐盟報告驚見同手法！中共複製俄「3階段劇本」圍剿沈伯洋",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672043",
+   "published": "Mon, 14 Dec 2026 11:00:00 +0800",
+   "link_type": "original",
+   "subcategory": "台海"
+  },
+  {
+   "source": "自由时报",
+   "title": "蔡英文：AI加速資訊操弄 民主國家須攜手因應威權混合戰",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672023",
+   "published": "Mon, 14 Dec 2026 10:54:01 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "張忠謀示警台灣缺電 盧秀燕指是事實希望政府正視",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672044",
+   "published": "Mon, 14 Dec 2026 10:52:23 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "中國人聲援梁傑財喊「亞細亞的孤兒」 台網氣炸、賴品妤直呼痛苦噁心",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5671997",
+   "published": "Mon, 14 Dec 2026 10:52:22 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "宜蘭下屆正副議長「藍綠配」成形 議長張勝德、副議長張明華",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672015",
+   "published": "Mon, 14 Dec 2026 10:41:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "何欣純今公布名單 盧秀燕:給予高度的祝福",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5672012",
+   "published": "Mon, 14 Dec 2026 10:34:05 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "何欣純首波小內閣 林佳龍市府回鍋最多、蔡其昌人馬進駐",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5671980",
+   "published": "Mon, 14 Dec 2026 10:27:08 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "補選台中立委小商人翻舊帳預告「來亂一下」 江和樹低調冷回應",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5671972",
+   "published": "Mon, 14 Dec 2026 10:24:31 +0800",
+   "link_type": "original",
+   "subcategory": "选情"
+  },
+  {
+   "source": "自由时报",
+   "title": "夢幻連動？「台灣阿成」將與唐新民合體 共商2028總統大選",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5671968",
+   "published": "Mon, 14 Dec 2026 10:22:02 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "自由时报",
+   "title": "雙城論壇前夕《中評社》發文肯定蔣萬安 周軒揭背後政治意涵",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5671929",
+   "published": "Mon, 14 Dec 2026 10:16:41 +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "活塞、溜馬上演火爆對決！單場10次技術犯規、2次惡犯 2人遭驅逐",
+   "link": "https://sports.ettoday.net/news/3288368",
+   "published": "Mon,14 Dec 2026 12:38:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "中國母子免簽入境濟州！闖機場偷拍「100張軍機照」 韓警當場逮捕",
+   "link": "https://www.ettoday.net/news/20261214/3288260.htm",
+   "published": "Mon,14 Dec 2026 12:38:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "王嘉爾演出開場前突取消「發聲道歉了」！ 認病重住院中：是我的責任",
+   "link": "https://star.ettoday.net/news/3288414",
+   "published": "Mon,14 Dec 2026 12:37:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "金鐘男星男扮女裝「長髮秀氣美貌」曝光！ 王彩樺當場看傻分不清",
+   "link": "https://star.ettoday.net/news/3288406",
+   "published": "Mon,14 Dec 2026 12:37:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "NU’EST成員爆熱戀女偶像！網挖「5大巧合」同款睡衣抓包遭疑同居",
+   "link": "https://star.ettoday.net/news/3288411",
+   "published": "Mon,14 Dec 2026 12:35:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "2027全球3大經濟風險！彭博點名「台海戰爭」 AI泡沫與網攻也入列",
+   "link": "https://www.ettoday.net/news/20261214/3288402.htm",
+   "published": "Mon,14 Dec 2026 12:35:00  +0800",
+   "link_type": "original",
+   "subcategory": "台海"
+  },
+  {
+   "source": "ETtoday",
+   "title": "舉辦「30秒吃烤雞」挑戰！業者挨批嘆：考不上台大是台大的錯嗎",
+   "link": "https://www.ettoday.net/news/20261214/3288409.htm",
+   "published": "Mon,14 Dec 2026 12:33:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "布魯斯威利溝通能力惡化！友心碎「人已不在那裡」妻：他不知自己生病",
+   "link": "https://star.ettoday.net/news/3288401",
+   "published": "Mon,14 Dec 2026 12:33:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "鄭麗文籲停止網內互打 綠黨團：代表國民黨打得非常嚴重",
+   "link": "https://www.ettoday.net/news/20261214/3288412.htm",
+   "published": "Mon,14 Dec 2026 12:31:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "羅馬競技場新景點 1900年「神鬼戰士訓練所」遺址開放參觀",
+   "link": "https://travel.ettoday.net/article/3288344.htm",
+   "published": "Mon,14 Dec 2026 12:28:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "台中東卯山連2天山域事故 3人迷途又無照明設備緊急求援",
+   "link": "https://www.ettoday.net/news/20261214/3288398.htm",
+   "published": "Mon,14 Dec 2026 12:27:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "9連霸之路首戰陷苦戰！顏承君關鍵一擊助新北藍險勝澳洲",
+   "link": "https://sports.ettoday.net/news/3288405",
+   "published": "Mon,14 Dec 2026 12:25:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "獨／王子爽住4年的內湖豪宅 昆凌轉手賣了！賺近2千萬",
+   "link": "https://house.ettoday.net/news/3288370",
+   "published": "Mon,14 Dec 2026 12:25:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "阿Ken一天連趕2場活動！耶誕城主持全程零冷場 超狂體力網看傻",
+   "link": "https://star.ettoday.net/news/3288386",
+   "published": "Mon,14 Dec 2026 12:20:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "快訊／昔日棒球名校仁義高中確定退場 教育部決議明年停招",
+   "link": "https://www.ettoday.net/news/20261214/3288404.htm",
+   "published": "Mon,14 Dec 2026 12:19:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "年輕人斜槓萌寵片月入近50萬 兩隻AI貓養出40萬粉絲",
+   "link": "https://www.ettoday.net/news/20261214/3288396.htm",
+   "published": "Mon,14 Dec 2026 12:16:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "爭取近3億！玉里鎮13項原民建設計畫 落實照顧族人具體行動",
+   "link": "https://www.ettoday.net/news/20261214/3288394.htm",
+   "published": "Mon,14 Dec 2026 12:16:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "高榮台南分院共識營逾60人參與 跨科室交流凝聚照護力量",
+   "link": "https://www.ettoday.net/news/20261214/3288403.htm",
+   "published": "Mon,14 Dec 2026 12:15:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "徐巧芯質疑教召拉長至14天 綠黨團：這要專業評估！國會最好少發言",
+   "link": "https://www.ettoday.net/news/20261214/3288399.htm",
+   "published": "Mon,14 Dec 2026 12:14:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "SJ領先張哲瀚16萬票！ATEEZ暫居第3 粉絲窩年度票選全區即時前10名",
+   "link": "https://star.ettoday.net/news/3288371",
+   "published": "Mon,14 Dec 2026 12:14:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "每34分鐘死1人！報告揭「全球第2致命國家」 僅次烏克蘭",
+   "link": "https://www.ettoday.net/news/20261214/3288232.htm",
+   "published": "Mon,14 Dec 2026 12:12:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "曝北市營養午餐供應廠仍發現鼠糞 許淑華：家長希望該廠商不再供餐",
+   "link": "https://www.ettoday.net/news/20261214/3288382.htm",
+   "published": "Mon,14 Dec 2026 12:11:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "他揭有錢人家規「禁碰1交通工具」 過來人秒懂：連腳踏車不會",
+   "link": "https://www.ettoday.net/news/20261214/3288378.htm",
+   "published": "Mon,14 Dec 2026 12:09:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "166萬元助偏鄉學AI！扶輪跨國公益捐74套機器人設備 台南7校受惠",
+   "link": "https://www.ettoday.net/news/20261214/3288395.htm",
+   "published": "Mon,14 Dec 2026 12:08:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "Karina開心親吻她！女星曬貼臉照被出征「別再消費」急刪照關留言",
+   "link": "https://star.ettoday.net/news/3288391",
+   "published": "Mon,14 Dec 2026 12:07:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "屏東市民宅鐵門遭狂踹 屋主PO網問「誰家的長輩」警擴大追查",
+   "link": "https://www.ettoday.net/news/20261214/3288388.htm",
+   "published": "Mon,14 Dec 2026 12:06:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "包開箱／Prada新包先加入願望清單！超長肩帶＋East-West包型復古又俐落",
+   "link": "https://fashion.ettoday.net/news/3285310",
+   "published": "Mon,14 Dec 2026 12:05:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "台股反攻踢鐵板！近千點漲幅蒸發7成 台積電彈力減半",
+   "link": "https://finance.ettoday.net/news/3288392",
+   "published": "Mon,14 Dec 2026 12:04:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "周渝民冒雨爬阿里山！台版《藍調時光》澎湖取景「辛苦幕後」曝光",
+   "link": "https://star.ettoday.net/news/3288387",
+   "published": "Mon,14 Dec 2026 12:03:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "三星記憶體兩樣情！通用產品恐提前跌價 HBM市占衝35%追近SK海力士",
+   "link": "https://finance.ettoday.net/news/3288380",
+   "published": "Mon,14 Dec 2026 12:03:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "少打工、多學習！中華醫大台南校友會捐25萬元 助學弟妹安心就學",
+   "link": "https://www.ettoday.net/news/20261214/3288389.htm",
+   "published": "Mon,14 Dec 2026 12:02:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "宋達民、洪百榕夫妻現身南港聖誕嘉年華 攜手警方宣導識詐防騙",
+   "link": "https://www.ettoday.net/news/20261214/3288381.htm",
+   "published": "Mon,14 Dec 2026 12:01:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "台灣5人制棒球終結古巴霸業！棒協理事長讚世界一流：持續推廣",
+   "link": "https://sports.ettoday.net/news/3288385",
+   "published": "Mon,14 Dec 2026 12:00:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "高雄岡山羊肉爐必吃8家！米其林推薦71年老店也在名單裡",
+   "link": "https://travel.ettoday.net/article/3282015.htm",
+   "published": "Mon,14 Dec 2026 12:00:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "竹科人買房最怕塞車！「昌益鉑翡」卡位關埔 一橋直達園區",
+   "link": "https://house.ettoday.net/news/3266318",
+   "published": "Mon,14 Dec 2026 12:00:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "陳亭妃首位小內閣！葉澤山回任文化局長 盼以副市長格局跨域治理",
+   "link": "https://www.ettoday.net/news/20261214/3288383.htm",
+   "published": "Mon,14 Dec 2026 11:59:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "李在明抵達美國出席G20 川普突告白「很喜歡他」！會談議題成焦點",
+   "link": "https://www.ettoday.net/news/20261214/3288258.htm",
+   "published": "Mon,14 Dec 2026 11:57:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "超商咖啡「買10送10」限時優惠 美式+2顆茶葉蛋39元",
+   "link": "https://www.ettoday.net/news/20261214/3288367.htm",
+   "published": "Mon,14 Dec 2026 11:54:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "台南安平民宅車庫鐵捲門遭撞破！駕駛「車丟停車場」人落跑",
+   "link": "https://www.ettoday.net/news/20261214/3288379.htm",
+   "published": "Mon,14 Dec 2026 11:53:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "ETtoday",
+   "title": "Anthropic執行長訪談沒一句真話？網友用GPT-6.3 Astra測謊 結果令人意外",
+   "link": "https://ai.ettoday.net/news/3288361",
+   "published": "Mon,14 Dec 2026 11:52:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他"
+  }
+ ],
+ "fails": [
+  "中央社（两岸）:HTTPError",
+  "三立:HTTPError",
+  "TVBS:HTTPError"
+ ],
+ "notice": "线索层，不得直接入编；须回落原出版方页面。"
+}

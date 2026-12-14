@@ -1,7 +1,8 @@
 {
  "date": "2026-12-14",
- "fetched_at": "2026-12-14 11:10:41",
- "total": 178,
+ "fetched_at": "2026-12-14 13:47:02",
+ "family": "international",
+ "total": 230,
  "items": [
   {
    "source": "BBC",
@@ -1248,7 +1249,424 @@
    "link": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
    "published": "Mon, 14 Dec 2026 03:02:15 +0000",
    "subcategory": "其他"
+  },
+  {
+   "source": "卫报",
+   "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+   "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+   "published": "Mon, 14 Dec 2026 05:00:27 GMT",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "卫报",
+   "title": "China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures",
+   "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+   "published": "Mon, 14 Dec 2026 04:56:11 GMT",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "卫报",
+   "title": "Bondi anniversary latest updates: Minns says ‘we can’t go back to normal’; Marles vows to ‘rapidly’ deliver outcomes of antisemitism royal commission",
+   "link": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+   "published": "Mon, 14 Dec 2026 05:34:31 GMT",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "卫报",
+   "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+   "published": "Mon, 14 Dec 2026 05:10:05 GMT",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "卫报",
+   "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
+   "link": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+   "published": "Mon, 14 Dec 2026 04:29:59 GMT",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "卫报",
+   "title": "‘An insult’: traditional owners not told about plan to rename K’gari to ‘Fraser Island (K’gari)’",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
+   "published": "Mon, 14 Dec 2026 04:27:28 GMT",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "卫报",
+   "title": "Woman, 32, allegedly linked to Islamic State granted bail in Sydney",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb",
+   "published": "Mon, 14 Dec 2026 04:22:26 GMT",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "卫报",
+   "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+   "link": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+   "published": "Mon, 14 Dec 2026 05:00:25 GMT",
+   "link_type": "original",
+   "subcategory": "中东"
+  },
+  {
+   "source": "卫报",
+   "title": "UK house prices could fall by 1% in 2027, Rightmove says",
+   "link": "https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says",
+   "published": "Mon, 14 Dec 2026 05:00:27 GMT",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 03:52:09 +0000",
+   "link_type": "original",
+   "subcategory": "中东"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+   "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 03:41:08 +0000",
+   "link_type": "original",
+   "subcategory": "其他"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 00:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "What to expect from this week's G20 summit",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
+   "published": "Sun, 13 Dec 2026 16:48:50 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Weakened Trump goes to G20 in Florida in search of win",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5",
+   "published": "Mon, 14 Dec 2026 04:35:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+   "published": "Mon, 14 Dec 2026 01:27:21 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
+   "published": "Mon, 14 Dec 2026 01:31:18 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+   "published": "Thu, 10 Dec 2026 23:57:35 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5",
+   "published": "Fri, 11 Dec 2026 00:27:58 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump to host Xi for dinner at end of G20 summit",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+   "published": "Sat, 12 Dec 2026 16:23:57 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "China's Wang beats Chen to claim World Tour Finals title",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXZ4Y1lLU0VMcDl0NjJ1R3NMeWJTcTIxU3hQVERQaHBxUkxPZWNpZkVoOVdzTTZsc2tqRHJXSlZpOFF4dmRmemE2MEVvTWFHcWpLbVNvc1ZWZjh3Q1V1V1BLNlNqODA1dkxhc0UwMGlKelVOVS1vb29XV1ltSl9RLWNxMTg0RV9EdFdrWFE0TjNNc1NJVW5KbTZfN0RSZmRWaFE?oc=5",
+   "published": "Sun, 13 Dec 2026 11:35:06 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Netflix's reported World Cup deal latest test of sport's love affair with streaming",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWlZFSkgyMkRZTmhWLU1LYTlCdHNMMXpDd2s2QU5tb284eDl1TXItNGJOTWpPMHctM1pRZnJHSGN0RlkzMnpYLTZTbjlLSFBycUV4ekRKZmFHMVNBNEhNdVhxa3V4eDUzbmNHakozRGJkQmV4aUFVYnZpdlM5aFVER2dBbklNWjlCUmlBSkQzZ2hlY0VsTU90X3R5UXZ3U01VanVmNTM4ZHVVV01XdEZaejVNLUhxcG1hV1BJVmlmck9wVzkzQW9VQlpXbDdCa2xQRnBR?oc=5",
+   "published": "Sat, 12 Dec 2026 21:41:26 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+   "published": "Sat, 12 Dec 2026 18:34:20 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "World's oldest recorded person dies at 117",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkx2S0FCOVFSZFZtN1R5WUh2QkRCLVdhYmtTXzNGeEVHSkQyR2liSXI2VWEycDdZZXdBTzRXX0JCOTVNY3BCV1NxZTdGUU5vZFVCRXc2aDJ3UHJ0OWlNRXEzaFVwVTBJWlMwbkZMdUpZQVRmTGVLM2J1VUlIbjRLNEFKNnJ2VmpSNkZN?oc=5",
+   "published": "Sat, 12 Dec 2026 11:14:14 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+   "published": "Sat, 12 Dec 2026 20:00:32 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
+   "published": "Sat, 12 Dec 2026 10:04:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
+   "published": "Sat, 12 Dec 2026 20:45:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Antonsen, Farhan reach men's final, all-Chinese women's title match",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVk85UlRmQlhSeDlBLXFxNWhzVmtxeUUzWXFmTEVPaDlQeklJRXl1QVNJTE4zTXFtcjk1aTNfR2hUZHhWcWlsanZYYlNjZ3hjMWYza2hCakFvQlNXTjhNWEZkNGJZWHZrX0ZGUTc3WnVVdnZTNEhHM3hsa0RZVmxVVWdzMmxBaHdiamFsN2g4WG1tWVhDSWV3T29Rb252dDBxQmsyc3M2N3hxcXltNVhwMQ?oc=5",
+   "published": "Sat, 12 Dec 2026 16:35:44 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5",
+   "published": "Thu, 10 Dec 2026 09:12:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+   "published": "Mon, 07 Dec 2026 22:04:43 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "PODCAST: Senate votes to avert shutdown, Serbia explosion and Alice Huang",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcmM0X3pVLTJfajI0NFRhbWFYdDJmMThNRmpsQ2ZuRnZ6ZFBvbXo0bV9TekF0TWNpUWZKZ0RIdXJuVlB0YUNhVjAzNkxYbXNNT3AwUVRMY25KNHY1S2pQbmZ5X1VncHFmbEZZWVZXRjRldWNXQlZ2Yl9OZ1NfODdxeGFlb3hIaU1WZzJVTlRVNkZ4cml2ZFZ3WGU1SWoyNl9QdDRF?oc=5",
+   "published": "Sat, 12 Dec 2026 14:15:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Defense, surveillance bills stall in US House, a blow to Trump's Republicans",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjY1aFRVZ3FDdjBYOHFBQTlscmhTZ01kakI0cEYtZXF1VnFoSUlqbDcxVDlJem0teFA4dGl6cUlZcndZaWlFRTlXMFdGQnpENG9HOXBuNFFfa0ZzdVM2YkhRbS1qZHhNM3I1ODJjMVJmNGJPZFRnOHpjeTdEdWNLY0VZRUl2bGNZOXZyVk05SUtqemlt?oc=5",
+   "published": "Thu, 10 Dec 2026 23:08:36 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5",
+   "published": "Sat, 12 Dec 2026 18:47:46 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Netflix wins US rights for 2030 and 2034 FIFA World Cup, media reports say",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemJoM2FvVG1XNU5CMmIyV0VOV1dvOXRLdWxuNG1iZUtTODFDR3FuRHVPWGFrc2l5UjNBYU1nNUtUYWNXaGZVS0I1R1JYWXFWdHhJSUE2aWpDVTRHaEpqalVRUHFybmdXbFo0bUhqRnhhU0RHdktjeGJQYW1obTFmeEJhRDBWTkJ6N1R2am9ObVRvVWhielpHeWtDMUduV2JJSU9QQkZCdTlfVFFLZ1BpNThQOFRCQXM?oc=5",
+   "published": "Fri, 11 Dec 2026 22:10:27 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "published": "Fri, 11 Dec 2026 02:16:57 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "World oil market to see smaller surplus in 2027, IEA says",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0UycGtKSjY2T0NyQUdxQW5vdnA0TGdrbnl1ZmVFNWpSTEYySjVHUFNGN3ROZ1VjdWRDT21naDg1RFo0cUZvQzFubHpadTcwcno3My1JbVFoeUpVaFFRM0tFSVdiMWwxVU9lVUpNaFl6akNKUTVHTFF6dGhLTUdsOFdqd0FGTnhOR1JzYzk0cXpWb1ZPNGhSY1d4M0pPZHVmZWIxUA?oc=5",
+   "published": "Fri, 11 Dec 2026 12:43:17 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "World Bank aims to match record $100 billion funding round for poorest nations",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
+   "published": "Sat, 05 Dec 2026 12:03:36 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "'Lock the clock' effort to make daylight saving time permanent slows passage of US government funding bill",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTldTdnJkS1lfREhFOVhwaTV1cjJEbERsX29EMlc4X2JRSTlOY2VvM2gwZmtUUVlvNmR3SjdBQjQwaVFwb2JlYmN1eGh5QUhCS2FJMVliYU1KaFdpR3FFVWgwcV8yT0o0WGlmWUEzYkRudG9nRS02Z1hQbGRSenhidWY5czJwWXRCVGFhMUlyVmMzRWFMYUZXTXNPOGVsd0U5VEI3UDUyNXhNMFNSWkhsS1N5TXZ2Zw?oc=5",
+   "published": "Fri, 11 Dec 2026 19:58:07 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+   "published": "Mon, 14 Dec 2026 04:03:17 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Japan sets $410 billion defence plan as US presses allies for more",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQbWdHS28wOU9rcnZoenl2TmgzN3c1NUdDaENaY2tKclotaFh0dzVNUS14UjVXeEJFaGRlY1l2V0tBWnI0c3V3cU9XQ3hvRTJCenB5SzNHbld4dk1BTDFEWGdEU0Z3VzFEbjZUUW1FXzNGUEpOTDBqbF94bWE2a1F1Tnpxd0lCYmlRNm5aQ3MzSG1UVG5oUzMxYXZZT1A0LUJUQTA0a0x2bmY1NWRhcmNDSQ?oc=5",
+   "published": "Fri, 11 Dec 2026 13:57:11 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
+   "published": "Sun, 13 Dec 2026 17:21:53 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Egypt gains access to $2.3 billion after IMF completes final reviews",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUJSOWhubEFSdEw2d21uZWFsQm5VYjZUTnpFbThBZy1ZaVRpVm1zZXJFS21wWldwY1JaVXJ5Qm1SdkFjZXNJbmVBdWwyWmJXSE5KSmJ5RHJpNnV2WjJaOEhZUTFSdFRWQWp2aVpSZjFYWVp5cHluTXU3SmRGSlVDU0FybzVraUdmSkJ3UWJONVNHa19ldXZrU1J6clBGQXpHYmZRaDJIbS1qTnlZcEdEMWVB?oc=5",
+   "published": "Sat, 12 Dec 2026 13:14:30 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US opens tariff probes into imported batteries, storage systems",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUJWRE5kYThhdzY2YmpwY09pTVZrdzAxejN3V20xVHl3NkdvdW5NcjE5Z09uUVR1UkJCaUMxUkZQMlNVTU5Va2N4QldEYWI4bzhGVHBrbnNuWnQzQjJ0ZHJPMXJOdHF2d2h0cDIyZXdRamxWblpyNkotUW5RZF9wNXNLNndUMUpGUFZrbGFmNndYV3hrRmc0NTBqaU92ZjFTM0pDZW96UGpYZlE?oc=5",
+   "published": "Fri, 11 Dec 2026 23:09:09 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5",
+   "published": "Sat, 12 Dec 2026 02:21:19 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US court blocks punishment of Senator Mark Kelly over troop remarks",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREhGdnFxQXBnWngyaGFrR0Q4Rkp5ZU00TFZYTHpUSDlHbVZ5MGtPV0x6NjgzSzJFV0VSRU9ZU3duV2JtcENKU0VzRHFxRE4tZHFrVjdQTTNVUHhkSG82NzcxeEVFZFZ6dHpqT0tOb3cxTHhqQmdteGJEX0VDSDVNRjNmOEhTU01SZVlBNG9uczNwb0ppYTNmUjFEbjUydjl2bnJUeTRZVlJQUQ?oc=5",
+   "published": "Fri, 11 Dec 2026 22:42:04 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
+   "published": "Mon, 14 Dec 2026 02:16:45 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "For angry Gen Z, only one thing seems certain: more trouble ahead",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlVxOFE5UnZqZ19jVVhBTFZJX3dseTMtY0VvNHRRaVMyVUNOdVhUSWhQN21CeUlCMHFVQ185MDRBUHQ5eWtqaUJ2cW5VS2NUcklOTzQ2OUdTWFJ0TGdJWGlrNjdCQllYODZBVW1Hd0U2YmI2SmlPUzBQTVA0UHB1U1pEUDFyT0F2XzJlTlVxV0JXQkZxSWM3NUNnblJfMTZVS2t6a1U5Uk5KQlFnUFVJ?oc=5",
+   "published": "Sat, 12 Dec 2026 05:08:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Four killed in Kyiv car blast, police say",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1VTQVY1VldkSDVXQ2dUYTF6YWRkNXZ6VXVnREk1UzVtOUVzS21FT1VOMWRySzlMSnNzWnVTczl5c0pidWhDeGtacTk2aXNuaDhBN2k4MFoyd2s4OUhiMVdFOWRKekZjNEtQbW1fUDF6cnRUajYzTUs3eVpPRGVscnNBSEZEM3Nxa2ZpNnJkZw?oc=5",
+   "published": "Fri, 11 Dec 2026 09:58:08 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game'",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5",
+   "published": "Mon, 14 Dec 2026 01:31:32 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Hosts Brazil to begin World Cup campaign against New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMDdjS01tMTRUcGs1bk82N2xZUWhVWVRCYTVsVFpBeWdReWhYRVB2WW53aVpRRDhZX0xfZkFkTEp4OGg2TEg5SE8wRG9pMzVTVUFOZFljZHI1bnoxS3dEMjhqXzZJVXBWOTYtNi1JYVpYTlBrTEdyVWJGNjF5Yl9fWk1NSDBqZW5vQ0k2RDRMdDdVRkt5NUtiWmYtY0FDQQ?oc=5",
+   "published": "Fri, 11 Dec 2026 16:36:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "OpenAI sets up first mainland China subsidiary",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+   "published": "Fri, 11 Dec 2026 09:26:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Brazil leading opposition to US energy, trade proposals at G20",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnV0RW9JTXRuSUVGYmZxbW11ZjI3QXpXc2dUME8waGV2Q0JsbW9KYzJXYUh5RldSZU16SmJtTzdtbm9pTHdhQlBPQlR5ZDJfZlBJWkQ2cEdKRFhGYWRZWlZyY3RfSVFGQzZlc2c1ak13eTNrSGhYLUJSdW5GVnJaaHdJQWRYLTlSRjRYck5leHpiRmp1c1N5QlBiTFRpVTVET3ctSElGQlh2dw?oc=5",
+   "published": "Fri, 11 Dec 2026 13:10:19 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+   "published": "Mon, 14 Dec 2026 05:18:08 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他"
   }
  ],
+ "fails": [],
  "notice": "线索层，不得直接入编；须回落原出版方页面。"
 }
