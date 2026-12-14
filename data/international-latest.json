@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-14 16:55:21",
+ "updated_at": "2026-12-14 17:56:00",
  "window_hours": 48,
  "family": "international",
- "total": 266,
+ "total": 283,
  "items": [
   {
    "source": "BBC",
@@ -1277,7 +1277,7 @@
    "published": "Mon, 14 Dec 2026 05:34:31 GMT",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "This blog is now closed  Updated  14m ago Ima Caldwell and Nick Visser Mon 14 Dec 2026 03.32 EST First published on Sun 13 Dec 2026 13.18 EST Share Key events 14m ago One year anniversary of Bondi terror attack; Monday 14 December 1h ago Scenes from the Bondi",
+   "summary": "This blog is now closed  Updated  14m ago Ima Caldwell and Nick Visser Mon 14 Dec 2026 03.32 EST First published on Sun 13 Dec 2026 13.18 EST Share Key events 13m ago One year anniversary of Bondi terror attack; Monday 14 December 55m ago Scenes from the Bondi",
    "summary_status": "ok"
   },
   {
@@ -1297,7 +1297,7 @@
    "published": "Mon, 14 Dec 2026 04:29:59 GMT",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email , free app or daily news podcast Jonathan Barrett and Kat Wong Sun 13 Dec 2",
+   "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email , free app or daily news podcast Jonathan Barrett , Kat Wong and Ima Caldwe",
    "summary_status": "ok"
   },
   {
@@ -1337,7 +1337,7 @@
    "published": "Mon, 14 Dec 2026 05:00:27 GMT",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "New seller asking prices fell by 2.9% this month to £353,791 compared with November – largest monthly drop since 2012 Lauren Almeida Mon 14 Dec 2026 00.00 EST Last modified on Mon 14 Dec 2026 00.02 EST Share Prefer the Guardian on Google UK house prices could",
+   "summary": "New seller asking prices fell by 2.9% this month to £353,791 compared with November – largest monthly drop since 2012 ‘The key is pricing realistically’: how to sell your home in a falling market Lauren Almeida Mon 14 Dec 2026 00.00 EST Last modified on Mon 14",
    "summary_status": "ok"
   },
   {
@@ -2049,6 +2049,176 @@
    "subcategory": "其他",
    "summary": "",
    "summary_status": "TimeoutError"
+  },
+  {
+   "source": "BBC",
+   "title": "Race to find survivors as dozens feared trapped in India coal mine",
+   "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 14 Dec 2026 06:57:45 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Reuters Image caption, Families of the trapped labourers desperately wait for news of their loved ones By Cherylann Mollan BBC News, Mumbai Published 2 hours ago A race to find survivors is under way in India's eastern state of West Bengal, where",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 14 Dec 2026 07:54:07 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images Image caption, IndiGo said its systems had been restored and it was working to stabilise operations By Cherylann Mollan Reporting from Mumbai Published 2 hours ago More than 280 flights operated by India's largest airline IndiGo have",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+   "link": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 14 Dec 2026 00:28:12 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, AFP via Getty Images Image caption, Hakainde Hichilema was re-elected in August for a second presidential term By Wycliffe Muia Published 9 hours ago Nine years ago, Hakainde Hichilema was languishing in a Zambian prison, facing treason charges.",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
+   "published": "Mon, 14 Dec 2026 09:47:05 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June LIVE  Updated  8m ago Andrew Sparrow Mon 14 Dec 2026 04.47 EST First published on Mon 14 Dec 2026 04.10 EST Share Key events 8m ago Group of MPs urg",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+   "link": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+   "published": "Mon, 14 Dec 2026 09:03:06 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates Mark Sweney and agencies Mon 14 Dec 2026 04.03 EST First published on Mon 14 Dec 2026 02.31 EST Share Prefer the Guardian on Google",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade",
+   "link": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+   "published": "Mon, 14 Dec 2026 09:06:52 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Marks & Spencer Executive Kathryn Turner Is Britain’s New TikTok Queen of Food",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
+   "published": "Mon, 14 Dec 2026 09:07:48 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+   "link": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 09:46:51 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Al Jazeera maps 54 foreign arrangements in 18 countries from the US and Canada to India and Singapore signed since the 2023 start of the genocidal war on Gaza. Listen Listen (20 mins) Save Share Israeli arms firms expand overseas factories to skirt boycotts, s",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "China, Japan and South Korea bring competing interests to G20",
+   "link": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 09:41:33 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit hosted by US President Donald Trump. Listen Listen (9 mins) Save Share China, Japan and South Korea bring competing interests to G20 on social",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+   "link": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 09:20:39 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "The Iran-backed group has organised nearly two weeks of rallies in a bid to keep up pressure on authorities over a weapons smuggling case. Listen Listen (2 mins) Save Share Pro-Hezbollah protesters block roads near Lebanon’s central bank on social media share-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+   "link": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 09:07:40 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas. Listen Listen (4 mins) Save Share Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel on social media share-nodes Share facebook x whatsapp-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 09:06:21 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Iran’s IRGC said it launched drones and missiles at a US communications control centre at Kuwait’s Ali al Salem air base. Kuwait condemned the attack as a ‘flagrant violation’, while its army said air defences countered ‘hostile drone attacks’ and warned of po",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Serbia bolsters security at military facilities following deadly blast",
+   "link": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 09:02:28 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Officials are investigating what caused the explosion at an arms factory and have not ruled out sabotage. Listen Listen (3 mins) Save Share Serbia bolsters security at military facilities following deadly blast on social media share-nodes Share facebook x what",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US Measles outbreak hits Amish community",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 08:48:35 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "An Amish community of around 45,000 people in Pennsylvania has become the epicenter of the largest measles outbreak in the US in 35 years. Al Jazeera’s Heidi Zhou-Castro reports from Amish country. Published On 14 Dec 2026 14 Dec 2026 Save Share US Measles out",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Can you guess how oil, gold and the dollar moved in 2026?",
+   "link": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 08:44:45 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite. Listen Listen (7 mins) Save Share Can you guess how oil, gold and the dollar moved in 2026? on social media share-nodes Share facebook x what",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
+   "link": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 08:34:18 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Listen Listen (7 mins) Save Share Even the dead are not safe from settlers as Palestinian cemeteries attacked on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Jazeera on Google info Rajeh Hammad stands near his wife’s grave d",
+   "summary_status": "ok"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "UK's Burnham arrives at G20 with AI aims, challenge to Putin",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
+   "published": "Sun, 13 Dec 2026 20:00:53 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
   }
  ],
  "fails": [],
