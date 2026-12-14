@@ -1,8 +1,8 @@
 {
  "date": "2026-12-14",
- "fetched_at": "2026-12-14 15:54:16",
+ "fetched_at": "2026-12-14 16:55:21",
  "family": "international",
- "total": 260,
+ "total": 266,
  "items": [
   {
    "source": "BBC",
@@ -1965,6 +1965,66 @@
    "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+   "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 14 Dec 2026 06:38:01 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Image source, AFP via Getty Images Image caption, In February, US President Donald Trump sent American troops to Nigeria to support counterterrorism operations By Basma El Atti Published 2 hours ago Nigeria was the world's second-deadliest country for armed co",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Somalia's national airline takes off again after 35 years on the ground",
+   "link": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 14 Dec 2026 05:18:43 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images Image caption, Somali Airlines once served as a major link between the country and international aviation markets By Alfred Lasteck Published 14 December 2026, 05:01 GMT Updated 3 hours ago Somalia's national airline has taken to the",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+   "published": "Mon, 14 Dec 2026 08:49:20 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia LIVE  Updated  6m ago Jakub Krupa Mon 14 Dec 2026 03.49 EST Last modified on Mon 14 Dec 2026 03.51 EST Share Key events 6m ago Morning opening: EU meets to d",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Group of MPs urge Mahmood to review Prince Harry security arrangements",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood",
+   "published": "Mon, 14 Dec 2026 08:32:41 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Home secretary asked to intervene after Duke of Sussex is told he and family do not qualify for police protection Peter Walker Mon 14 Dec 2026 03.32 EST First published on Mon 14 Dec 2026 02.50 EST Share Prefer the Guardian on Google A cross-party group of MPs",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 07:58:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "After winning the world chess championship, Javokhir Sindarov received a grand welcome from Uzbek Prime Minister Abdulla Aripov and other officials in Tashkent. Sindarov said President Shavkat Mirziyoyev had followed every game and personally congratulated him",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Deadly earthquake kills at least 61 in northwest China",
+   "link": "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/",
+   "published": "Mon, 14 Dec 2026 08:42:08 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
   }
  ],
  "fails": [],
