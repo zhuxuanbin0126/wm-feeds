@@ -24,10 +24,15 @@
 #      17 条带〔財經頻道／綜合報導〕电头、4 条从半句起头。清洗后残留 1/67、均长 235 字。
 #      v3.6：上一轮 42 条新料走的是 fit()，125 条旧摘要仍是老版（开头带图注/电头）。加回洗：
 #      旧料不重抓，直接把存量 summary 再过一遍 fit()，一次性把脏摘要洗掉。
+#      v3.6.1：v3.6 首跑后仍残留 9 条——图注不排在开头，而是夹在第二句位置（「（圖擷自微博）」
+#      「（圖由總統府提供）」），开头干净所以回洗判据没命中；另外 fit() 的相邻句去重会把
+#      「概括句＋展开句」当重复删掉（260→160 丢主语）。改法：加 deslug()，只剜掉「独占一句的
+#      纯图注括注」，一字不重排；开头仍脏的才继续走 fit()。关键词补「擷自／圖擷」，ETtoday
+#      推广尾巴（不用抽／保證天天中獎／APP看新聞）整句丢。
 #   2) 路透社原 feed 已废，改用 Google News 检索式（site:reuters.com），链接为转链，标 link_type 供下游回原站。
 #   3) 两池共用一套去重与存档上限（每池每日文件留 14 天、latest 48 小时窗口、seen 30 天）。
 
-name: wm-feed
+name: wm-feed v3.6.1
 
 on:
   schedule:
@@ -156,6 +161,7 @@ jobs:
                               r"|(?:歐新社|法新社|美聯社|路透|彭博|Getty|Reuters|AP|AFP)[^（）()]{0,10}"
                               r"|(?:圖|示意圖|照片)／[^（）()]{0,26})[）)]")
           CAP_HINT = re.compile(r"圖|攝|合成|擷取|翻拍|示意|社|通訊|提供|資料照|彭博|路透|美聯|法新|歐新|紐時")
+          QANY = re.compile(r"[（(][^（）()]{0,34}[）)]")         # 括注候选（图注判定用）
 
           def fit(out):
               """图注清洗：自由时报「图说句＋（社名）」、ETtoday「▲图说（圖／…）＋記者X／台北報導」
@@ -184,9 +190,11 @@ jobs:
               for p in chunks:
                   if p.startswith("▲") and len(p) <= 80:
                       continue                                     # ETtoday 式「▲图说」
-                  if any(k in p for k in ("圖為", "資料照", "示意圖", "圖由", "本報", "攝）", "取自", "擷取")) \
-                          and len(p) <= 80:
+                  if any(k in p for k in ("圖為", "資料照", "示意圖", "圖由", "本報", "攝）",
+                                          "取自", "擷取", "擷自", "圖擷")) and len(p) <= 80:
                       continue
+                  if any(k in p for k in ("不用抽", "不用搶", "保證天天中獎", "用APP看新聞", "APP看新聞")):
+                      continue                                     # ETtoday 式推广尾巴
                   if re.search(r"[（(][^（）()]{0,18}[）)]\s*$", p) and len(p) <= 80:
                       continue                                     # 短句尾带括注＝图注行
                   kept.append(p)
@@ -294,15 +302,35 @@ jobs:
                       today = []
               today += fresh
               DIRTY = ("資料照", "圖為", "示意圖", "本報合成", "圖／", "▲", "〔", "（記者",
-                       "（歐新社", "（法新社", "（美聯社", "（彭博", "（路透", "電）")
+                       "（歐新社", "（法新社", "（美聯社", "（彭博", "（路透", "電）",
+                       "圖擷", "擷自", "攝）")
+              def is_dirty(s):
+                  """开头命中脏词，或句中夹着「独占一句的纯图注括注」。"""
+                  if any(k in s[:45] for k in DIRTY):
+                      return True
+                  return deslug(s) != s
+
+              def deslug(out):
+                  """只剜掉「独占一句的纯图注括注」，不重抓、不去重、不动其他字。"""
+                  n = out
+                  while True:
+                      m = re.search(r"(?<=[。！？])\s*([（(][^（）()]{0,34}[）)])(?=\s|$)", n)
+                      if not m or not CAP_HINT.search(m.group(1)):
+                          break
+                      n = (n[:m.start()] + n[m.end():]).strip()
+                  return re.sub(r"([。！？])\s+", r"\1", n)
+
               fixed = 0
               for x in today:                                       # 存量回洗：不重抓，只把旧摘要再过一遍 fit()
                   s = x.get("summary") or ""
-                  if s and any(k in s[:45] for k in DIRTY):
-                      n2 = fit(s)
-                      if n2 and n2 != s:
-                          x["summary"] = n2
-                          fixed += 1
+                  if not s:
+                      continue
+                  n2 = deslug(s)                                  # 先精确剜掉句中独立图注句
+                  if any(k in n2[:45] for k in DIRTY):             # 开头仍脏才走完整 fit()
+                      n2 = fit(n2) or n2
+                  if n2 != s:
+                      x["summary"] = n2
+                      fixed += 1
               if fixed:
                   print("reclean", family, "fixed=%d" % fixed)
 
