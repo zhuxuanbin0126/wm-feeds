@@ -11,6 +11,9 @@
 #      每池上限 60 条、8 线程、单请求 8s，失败只记 summary_status 不影响入池。
 #      v3.3：去掉 cookie/订阅类样板句，中央社式电头前内容一律丢弃（首跑样本里样板句吃掉前 90 字）；
 #      ETtoday 娱乐内容打 subcategory=娱乐，下游按子类过滤，池侧不硬删。
+#      v3.4：实测 ETtoday realtime 76 条里绝大多数是社会案件（车祸/偷拍/食安），政治两岸类少；
+#      改用「自由时报 政治＋国际＋财经」补质量视角，ETtoday 降级为兜底线索（下游仅取政治/两岸/财经）。
+#      两家 ltn 新版 feed 是否存活看下次日志的 ok/FAIL 行，挂了就删掉对应一行。
 #      资源审查（2026-12-14）：仓库为 Public → 标准 runner 分钟数不计费、不占私有额度；
 #      仓库体积上限 100GB（建议 <5GB），本方案稳态约 6–12MB 保留 + 每小时增量提交，
 #      估算月增 20–30MB，远低于阈值。若日后仓库转私有，1,800 分钟/月会撞 2,000 分钟免费额度，须降频。
@@ -64,6 +67,8 @@ jobs:
           TW = [
               ("https://feeds.feedburner.com/rsscna/politics", "中央社", False),
               ("https://news.ltn.com.tw/rss/politics.xml", "自由时报", False),
+              ("https://news.ltn.com.tw/rss/world.xml", "自由时报（国际）", False),
+              ("https://news.ltn.com.tw/rss/business.xml", "自由时报（财经）", False),
               ("https://feeds.feedburner.com/ettoday/realtime", "ETtoday", False),
           ]
           # ETtoday 聚合 feed 会混进娱乐/体育/生活版块，与台湾维度无关，直接丢弃
