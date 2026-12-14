@@ -1,23 +1,83 @@
-export default {
-  async fetch(request, env, ctx) {
-    const ALLOW = ["feeds.bbci.co.uk","www.bbc.com","www.theguardian.com","rss.nytimes.com","www.aljazeera.com","feeds.washingtonpost.com","feeds.reuters.com","www.reuters.com","apnews.com","api.gdeltproject.org","portwatch.imf.org","ucdp.uu.se","www.crisisgroup.org","www.defenseone.com","breakingdefense.com","twz.com","www.csis.org","www.rand.org","www.iiss.org"];
-    const u = new URL(request.url);
-    const token = env.TOKEN || "";
-    if (token && u.searchParams.get("k") !== token) return new Response("forbidden\n", { status: 403 });
-    const target = u.searchParams.get("url");
-    if (!target) return new Response("brief-center egress ready: use ?url=<encoded>\n", { status: 200 });
-    let t;
-    try { t = new URL(target); } catch { return new Response("bad url\n", { status: 400 }); }
-    if (!/^https?:$/.test(t.protocol)) return new Response("bad scheme\n", { status: 400 });
-    if (!ALLOW.some((d) => t.hostname === d || t.hostname.endsWith("." + d))) return new Response("host not allowed: " + t.hostname + "\n", { status: 403 });
-    const key = new Request(t.toString(), { method: "GET" });
-    const cache = caches.default;
-    let res = await cache.match(key);
-    if (!res) {
-      const up = await fetch(t.toString(), { headers: { "user-agent": "brief-center-egress/1.0 (+internal research)" }, cf: { cacheTtl: 300, cacheEverything: true } });
-      res = new Response(await up.text(), { status: up.status, headers: { "content-type": up.headers.get("content-type") || "application/xml; charset=utf-8", "cache-control": "public, max-age=300" } });
-      ctx.waitUntil(cache.put(key, res.clone()));
-    }
-    return new Response(res.body, { headers: res.headers });
-  },
-};
+# 放到你自己的 GitHub 仓库：.github/workflows/wm-feed.yml
+# 作用：每小时在 GitHub 的海外 runner 上抓境外 RSS，产出 JSON 提交回仓库；
+# 云主机用 curl 拉 raw.githubusercontent.com 即可（实测 0.5 秒可达，不需要任何代理）。
+# 用法：把下面 <OWNER>/<REPO> 换成你的仓库；仓库可以是私有仓（raw 私有仓需带 token，建议用公开仓但只放线索标题）。
+
+name: wm-feed
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # 每小时 17 分（错开整点）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch RSS
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request, xml.etree.ElementTree as ET
+          from datetime import datetime, timezone, timedelta
+          CST = timezone(timedelta(hours=8))
+          UA = {"User-Agent": "Mozilla/5.0 (compatible; brief-center/1.0)"}
+          FEEDS = [
+              ("https://feeds.bbci.co.uk/news/world/rss.xml", "BBC"),
+              ("https://www.theguardian.com/world/rss", "卫报"),
+              ("https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "纽约时报"),
+              ("https://www.aljazeera.com/xml/rss/all.xml", "半岛电视台"),
+              ("https://feeds.washingtonpost.com/rss/world", "华盛顿邮报"),
+              ("https://www.reuters.com/arc/outboundfeeds/rss/category/world/?outputType=xml", "路透社"),
+          ]
+          SUBCAT = [("台海", ["taiwan","taipei"]),
+                    ("中东", ["hormuz","red sea","houthi","iran","israel","gaza","saudi","yemen"]),
+                    ("黑海欧洲", ["ukraine","russia","nato","kyiv","moscow","serbia"])]
+          def sub(t):
+              low=t.lower()
+              for n,ks in SUBCAT:
+                  if any(k in low for k in ks): return n
+              return "其他"
+          items=[]
+          for url,pub in FEEDS:
+              try:
+                  raw=urllib.request.urlopen(urllib.request.Request(url,headers=UA),timeout=20).read()
+                  root=ET.fromstring(raw)
+              except Exception as e:
+                  print("skip",pub,type(e).__name__); continue
+              for it in root.iter():
+                  if it.tag.split("}")[-1] not in ("item","entry"): continue
+                  ti=li=pu=""
+                  for ch in it:
+                      t=ch.tag.split("}")[-1]
+                      if t=="title" and ch.text: ti=ch.text.strip()
+                      elif t=="link": li=(ch.get("href") or (ch.text or "")).strip()
+                      elif t in ("pubDate","published","updated") and ch.text: pu=ch.text.strip()
+                  if ti and li:
+                      items.append({"source":pub,"title":ti[:200],"link":li,"published":pu,"subcategory":sub(ti)})
+          seen=set(); uniq=[]
+          for i in items:
+              k=re.sub(r"\s+","",i["title"].lower())
+              if k in seen: continue
+              seen.add(k); uniq.append(i)
+          d=datetime.now(CST).strftime("%Y-%m-%d")
+          os.makedirs("data",exist_ok=True)
+          out={"date":d,"fetched_at":datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S"),
+               "total":len(uniq),"items":uniq,
+               "notice":"线索层，不得直接入编；须回落原出版方页面。"}
+          p="data/international-leads-%s.json"%d.replace("-","")
+          json.dump(out,open(p,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
+          print("wrote",p,len(uniq))
+          PY
+
+      - name: Commit
+        run: |
+          git config user.name  "wm-feed-bot"
+          git config user.email "wm-feed-bot@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || git commit -m "leads: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
