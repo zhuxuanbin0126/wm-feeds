@@ -1,0 +1,23 @@
+export default {
+  async fetch(request, env, ctx) {
+    const ALLOW = ["feeds.bbci.co.uk","www.bbc.com","www.theguardian.com","rss.nytimes.com","www.aljazeera.com","feeds.washingtonpost.com","feeds.reuters.com","www.reuters.com","apnews.com","api.gdeltproject.org","portwatch.imf.org","ucdp.uu.se","www.crisisgroup.org","www.defenseone.com","breakingdefense.com","twz.com","www.csis.org","www.rand.org","www.iiss.org"];
+    const u = new URL(request.url);
+    const token = env.TOKEN || "";
+    if (token && u.searchParams.get("k") !== token) return new Response("forbidden\n", { status: 403 });
+    const target = u.searchParams.get("url");
+    if (!target) return new Response("brief-center egress ready: use ?url=<encoded>\n", { status: 200 });
+    let t;
+    try { t = new URL(target); } catch { return new Response("bad url\n", { status: 400 }); }
+    if (!/^https?:$/.test(t.protocol)) return new Response("bad scheme\n", { status: 400 });
+    if (!ALLOW.some((d) => t.hostname === d || t.hostname.endsWith("." + d))) return new Response("host not allowed: " + t.hostname + "\n", { status: 403 });
+    const key = new Request(t.toString(), { method: "GET" });
+    const cache = caches.default;
+    let res = await cache.match(key);
+    if (!res) {
+      const up = await fetch(t.toString(), { headers: { "user-agent": "brief-center-egress/1.0 (+internal research)" }, cf: { cacheTtl: 300, cacheEverything: true } });
+      res = new Response(await up.text(), { status: up.status, headers: { "content-type": up.headers.get("content-type") || "application/xml; charset=utf-8", "cache-control": "public, max-age=300" } });
+      ctx.waitUntil(cache.put(key, res.clone()));
+    }
+    return new Response(res.body, { headers: res.headers });
+  },
+};
