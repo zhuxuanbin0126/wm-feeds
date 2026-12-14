@@ -1,8 +1,8 @@
 {
  "date": "2026-12-14",
- "fetched_at": "2026-12-14 15:23:52",
+ "fetched_at": "2026-12-14 15:54:16",
  "family": "international",
- "total": 250,
+ "total": 260,
  "items": [
   {
    "source": "BBC",
@@ -1863,6 +1863,106 @@
    "published": "Sat, 12 Dec 2026 08:47:43 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "卫报",
+   "title": "Nacc finds ‘serious corrupt conduct’ by agency head who gave $77,000 contract to friend he had ‘romantic’ feelings for",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
+   "published": "Mon, 14 Dec 2026 07:21:16 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Former health official John Dicer did not declare conflict of interest with consultant despite lending her $46,000 to buy property, anti-corruption watchdog report finds Get our breaking news email , free app or daily news podcast Sarah Basford Canales Mon 14",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Gina Rinehart pledges to triple donations to Advance ahead of January cap on political gifts",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb",
+   "published": "Mon, 14 Dec 2026 07:07:25 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Australia’s richest woman aims to unseat Anthony Albanese in part through donations drive before electoral law changes Get our daily political email , free app or daily news podcast Josh Butler Mon 14 Dec 2026 02.07 EST Last modified on Mon 14 Dec 2026 02.22 E",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+   "link": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+   "published": "Mon, 14 Dec 2026 07:41:12 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector Robert Booth UK technology editor Mon 14 Dec 2026 02.41 EST Last modified on Mon 14 Dec 2026",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
+   "link": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 07:45:38 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The deaths of two teenagers in the eastern state of Bihar come amid a rise in anti-Muslim hate crimes and speech since Narendra Modi became India’s PM. Listen Listen (13 mins) Save Share ‘Killing’ of students in farm marks another grim year for Indian Muslims",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Mussolini, Lazio & the legacy of fascism",
+   "link": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 07:33:45 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A century after Mussolini tightened his grip on Italy, his great-grandson now plays for Lazio, drawing renewed attention to the club’s complicated association with the far right. Al Jazeera’s Samantha Johnson explores how fascist officials helped shape footbal",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Is the Trump administration abandoning Lebanon?",
+   "link": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 07:32:34 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut. By Joey Hood US diplomat, former US Ambassador to Tunisia. Published On 14 Dec 2026 14 Dec 2026 Listen Listen (6 mins) Save Share Is the Trump administration",
+   "summary_status": "ok"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump gathers world leaders in south Florida for G20 summit",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+   "published": "Mon, 14 Dec 2026 07:01:53 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+   "published": "Sat, 12 Dec 2026 22:12:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
+   "published": "Mon, 14 Dec 2026 01:18:41 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5",
+   "published": "Fri, 11 Dec 2026 10:51:57 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
   }
