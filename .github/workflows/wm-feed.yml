@@ -17,6 +17,11 @@
 #      资源审查（2026-12-14）：仓库为 Public → 标准 runner 分钟数不计费、不占私有额度；
 #      仓库体积上限 100GB（建议 <5GB），本方案稳态约 6–12MB 保留 + 每小时增量提交，
 #      估算月增 20–30MB，远低于阈值。若日后仓库转私有，1,800 分钟/月会撞 2,000 分钟免费额度，须降频。
+#      v3.4：台湾池补自由时报（国际）rss/world.xml、（财经）rss/business.xml 两条质量源，
+#      ETtoday 降兜底（实测其 realtime 七成以上是社会案件，非娱乐问题）。首跑：两 feed ok，新增 39＋40 条。
+#      v3.5：加 fit() 图注清洗。自由时报每篇正文前是「标题式图说＋（社名）」，直接截前 260 字会拿到
+#      「圖為韓俊鎬。（法新社） 南韓總統…」这类重复导语，实测 67 条摘要里 15 条带（…社）、20 条带圖為/資料照、
+#      17 条带〔財經頻道／綜合報導〕电头、4 条从半句起头。清洗后残留 1/67、均长 235 字。
 #   2) 路透社原 feed 已废，改用 Google News 检索式（site:reuters.com），链接为转链，标 link_type 供下游回原站。
 #   3) 两池共用一套去重与存档上限（每池每日文件留 14 天、latest 48 小时窗口、seen 30 天）。
 
@@ -53,6 +58,7 @@ jobs:
           NOW = datetime.now(CST)
           UA = {"User-Agent": "Mozilla/5.0 (compatible; brief-center/1.0)"}
           KEEP_DAYS, WINDOW_HOURS, SEEN_KEEP_DAYS = 7, 48, 30
+          POOL_CAP = 420                                        # 窗口条目软上限：超了只留最新 420 条
           PER_FEED_CAP, SIM_RATIO = 40, 0.85
           SUMMARY_CHARS, SUMMARY_MAX, SUMMARY_TIMEOUT, SUMMARY_WORKERS = 260, 60, 8, 8
 
@@ -139,8 +145,56 @@ jobs:
               m2 = re.search(r"（[^（）]{0,45}電）", out)      # 中央社式电头：从这里起才是正文
               if m2:
                   out = out[m2.start():]
+              out = fit(out)
               out = out[:SUMMARY_CHARS].strip()
               return (out, "ok") if out else ("", "empty")
+
+          CAP_IN = re.compile(r"（(?:圖由[^（）]{0,20}提供|圖擷取自[^（）]{0,30}|本報合成[^（）]{0,30}"
+                              r"|記者[^（）]{0,12}攝|資料照|示意圖|翻攝[^（）]{0,18}"
+                              r"|(?:歐新社|法新社|美聯社|路透|彭博|Getty|Reuters|AP|AFP)[^（）]{0,10}"
+                              r"|(?:圖|示意圖|照片)／[^（）]{0,26})）")
+          CAP_HINT = re.compile(r"圖|攝|合成|擷取|翻拍|示意|社|通訊|提供|資料照|彭博|路透|美聯|法新|歐新|紐時")
+
+          def fit(out):
+              """图注清洗：自由时报「图说句＋（社名）」、ETtoday「▲图说（圖／…）＋記者X／台北報導」
+              都排在导语前，直接截 260 字会重复导语并占掉前 40–80 字。"""
+              o = re.sub(r"^〔[^〕]{1,30}〕\s*", "", out)          # 〔財經頻道／綜合報導〕式电头
+              o = re.sub(r"[ \t]+", " ", o).strip()
+              while True:                                          # 句首整段图注括注
+                  m = re.match(r"^（[^（）]{0,60}）\s*", o)
+                  if not m or not CAP_HINT.search(m.group(0)):
+                      break
+                  o = o[m.end():]
+              cut = 0                                              # 句内图注：取前 90 字内最后一个带图注特征的括注
+              for m in re.finditer(r"（[^（）]{0,60}）", o[:90]):
+                  if CAP_HINT.search(m.group(0)):
+                      cut = m.end()
+              if cut:
+                  o = re.sub(r"^〔[^〕]{1,30}〕\s*", "", o[cut:].lstrip())
+              while True:                                          # 丢掉图注后可能露出的半句
+                  m = re.match(r"^[^。！？]{0,25}[。！？]", o)
+                  if not m or not re.match(r"^[0-9０-９%》」』）)．,、；A-Za-z]", m.group(0)):
+                      break
+                  o = o[m.end():].lstrip()
+              chunks = [p.strip() for p in re.split(r"(?<=[。！？])", o) if p.strip()]
+              kept = []
+              for p in chunks:
+                  if p.startswith("▲") and len(p) <= 80:
+                      continue                                     # ETtoday 式「▲图说」
+                  if any(k in p for k in ("圖為", "資料照", "示意圖", "圖由", "本報", "攝）", "取自", "擷取")) \
+                          and len(p) <= 80:
+                      continue
+                  if re.search(r"（[^（）]{0,18}）\s*$", p) and len(p) <= 80:
+                      continue                                     # 短句尾带括注＝图注行
+                  kept.append(p)
+              if not kept:
+                  return out
+              ded = []
+              for p in kept:
+                  if ded and difflib.SequenceMatcher(None, norm(p), norm(ded[-1])).ratio() > 0.7:
+                      continue                                     # 相邻重复句
+                  ded.append(p)
+              return "".join(ded).strip()
 
           def hkey(link):
               return hashlib.sha1(link.split("?")[0].rstrip("/").encode()).hexdigest()[:16]
@@ -247,6 +301,10 @@ jobs:
                       recent += json.load(open(p, encoding="utf-8")).get("items", [])
                   except Exception:
                       pass
+              if len(recent) > POOL_CAP:                            # 台湾池加两个 ltn feed 后单日可涨 200+ 条
+                  print("cap %s %d -> %d" % (family, len(recent), POOL_CAP))
+                  recent = recent[-POOL_CAP:]
+
               # 存量补摘要：v3.2 上线前的条目没有 summary，每轮补 20 条，两三次运行补齐
               need = [x for x in recent if x.get("link_type") == "original"
                       and not x.get("summary") and x.get("link")][:20]
