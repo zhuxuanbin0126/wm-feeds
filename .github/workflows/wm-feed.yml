@@ -9,6 +9,8 @@
 #   2) v3.2 起每条新线索附带正文摘要（summary，260 字上限）：台湾/境外站点国内不可达，
 #      没有摘要则云主机侧只能拿标题入编，双源交叉退化为标题比对。摘要只抓 48h 内新条目，
 #      每池上限 60 条、8 线程、单请求 8s，失败只记 summary_status 不影响入池。
+#      v3.3：去掉 cookie/订阅类样板句，中央社式电头前内容一律丢弃（首跑样本里样板句吃掉前 90 字）；
+#      ETtoday 娱乐内容打 subcategory=娱乐，下游按子类过滤，池侧不硬删。
 #      资源审查（2026-12-14）：仓库为 Public → 标准 runner 分钟数不计费、不占私有额度；
 #      仓库体积上限 100GB（建议 <5GB），本方案稳态约 6–12MB 保留 + 每小时增量提交，
 #      估算月增 20–30MB，远低于阈值。若日后仓库转私有，1,800 分钟/月会撞 2,000 分钟免费额度，须降频。
@@ -71,7 +73,8 @@ jobs:
           SUB_INTL = [("中东", ["hormuz", "red sea", "houthi", "iran", "israel", "gaza", "saudi", "yemen", "lebanon"]),
                       ("黑海欧洲", ["ukraine", "russia", "nato", "kyiv", "moscow", "serbia", "belarus"])]
           SUB_TW = [("台海", ["兩岸", "两岸", "台海", "cross-strait", "中共", "北京", "解放军"]),
-                    ("选情", ["選舉", "选举", "民調", "民调", "初選", "初选", "補選", "补选", "提名", "參選", "参选"])]
+                    ("选情", ["選舉", "选举", "民調", "民调", "初選", "初选", "補選", "补选", "提名", "參選", "参选"]),
+                    ("娱乐", ["演唱會", "演唱会", "專輯", "专辑", "歌手", "綜藝", "综艺", "影集", "電影", "电影", "啦啦隊", "粉絲", "偶像", "戲劇"])]
 
           def sub(t, table):
               low = t.lower()
@@ -115,13 +118,23 @@ jobs:
               if m:
                   page = page[m.end():]
               b = clean(page)
+              tok_all = b.split(" ")
+              tok_all = [x for x in tok_all
+                         if not any(k in x for k in ("隱私權", "隐私权", "cookie", "Cookie",
+                                                     "聽新聞", "听新闻", "訂閱", "订阅", "廣告", "广告",
+                                                     "請同意", "请同意", "下載 APP", "APP下載"))]
+              b = " ".join(tok_all)
               toks = b.split(" ")
               st = 0
               for i, x in enumerate(toks[:40]):
                   if len(x) >= 15 and any(c in x for c in "，。；"):
                       st = i
                       break
-              out = " ".join(toks[st:])[:SUMMARY_CHARS]
+              out = " ".join(toks[st:])
+              m2 = re.search(r"（[^（）]{0,45}電）", out)      # 中央社式电头：从这里起才是正文
+              if m2:
+                  out = out[m2.start():]
+              out = out[:SUMMARY_CHARS].strip()
               return (out, "ok") if out else ("", "empty")
 
           def hkey(link):
