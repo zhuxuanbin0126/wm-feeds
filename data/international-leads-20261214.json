@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
- "fetched_at": "2026-12-14 11:01:05",
- "total": 175,
+ "fetched_at": "2026-12-14 11:10:41",
+ "total": 178,
  "items": [
   {
    "source": "BBC",
@@ -1226,6 +1226,27 @@
    "title": "Health officials found ‘major’ irregularities at plant linked to cyclospora outbreak",
    "link": "https://www.washingtonpost.com/world/2026/12/12/major-irregularities-were-found-taylor-farms-plant-linked-cyclospora-outbreak/",
    "published": "Sat, 12 Dec 2026 10:00:00 +0000",
+   "subcategory": "其他"
+  },
+  {
+   "source": "BBC",
+   "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+   "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 14 Dec 2026 01:45:17 GMT",
+   "subcategory": "其他"
+  },
+  {
+   "source": "卫报",
+   "title": "‘Grave allegations’ about Mick Gatto’s role on Big Build projects to be probed at inquiry",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
+   "published": "Mon, 14 Dec 2026 03:01:50 GMT",
+   "subcategory": "其他"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Earthquake in northwest China kills at least 39",
+   "link": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+   "published": "Mon, 14 Dec 2026 03:02:15 +0000",
    "subcategory": "其他"
   }
  ],
