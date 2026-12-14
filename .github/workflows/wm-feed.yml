@@ -1,13 +1,11 @@
-# wm-feed v2 · 境外 RSS 线索池（GitHub Actions）
-# 放到仓库：.github/workflows/wm-feed.yml（覆盖原文件即可）
+# wm-feed v3 · 境外 + 台湾 RSS 线索池（GitHub Actions）
+# 覆盖仓库里的 .github/workflows/wm-feed.yml
 #
-# 设计口径（省额度、防膨胀、去重）：
-#   1) 公开仓的 Actions 分钟数不收费：单次约 40–60 秒、每小时 1 次，月耗约 700 分钟，成本 0，无需降频；
-#      真正会「浪费」的是空跑与重复提交，所以每次跑完若无新增就退出、不产生 commit。
-#   2) 存档有上限：每日文件只留 14 天，另维护一份 48 小时窗口的 latest.json 供云主机一次拉取；
-#      全仓 data/ 稳定在 1MB 以内，不随时间膨胀。
-#   3) 三层去重：同链接、标题归一化后完全相同、标题相似度 0.85 以上（近似同题）；跨天也去重，
-#      已见过的标题记在 seen.json（保留 30 天）。
+# 相对 v2 的改动：
+#   1) 台湾本地源单独成池（data/taiwan-latest.json）：中央社政治/两岸、自由时报、ETtoday、联合报、三立、TVBS。
+#      —— 台湾站点在国内出口直连超时，只能由海外 runner 抓；某家挂掉不影响其他家，日志逐家打 ok/FAIL。
+#   2) 路透社原 feed 已废，改用 Google News 检索式（site:reuters.com），链接为转链，标 link_type 供下游回原站。
+#   3) 两池共用一套去重与存档上限（每池每日文件留 14 天、latest 48 小时窗口、seen 30 天）。
 
 name: wm-feed
 
@@ -26,11 +24,11 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch RSS (dedupe + bounded archive)
+      - name: Fetch RSS (intl + taiwan, dedupe, bounded archive)
         run: |
           python3 - <<'PY'
           import json, os, re, glob, hashlib, urllib.request, difflib
@@ -40,27 +38,35 @@ jobs:
           CST = timezone(timedelta(hours=8))
           NOW = datetime.now(CST)
           UA = {"User-Agent": "Mozilla/5.0 (compatible; brief-center/1.0)"}
-          KEEP_DAYS = 14          # 每日文件保留天数
-          WINDOW_HOURS = 48       # latest.json 窗口
-          SEEN_KEEP_DAYS = 30     # 去重记忆保留天数
-          PER_FEED_CAP = 40       # 单源单次最多取多少条，防爆量
-          SIM_RATIO = 0.85        # 标题相似度阈值
+          KEEP_DAYS, WINDOW_HOURS, SEEN_KEEP_DAYS = 14, 48, 30
+          PER_FEED_CAP, SIM_RATIO = 40, 0.85
 
-          FEEDS = [
-              ("https://feeds.bbci.co.uk/news/world/rss.xml", "BBC"),
-              ("https://www.theguardian.com/world/rss", "卫报"),
-              ("https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "纽约时报"),
-              ("https://www.aljazeera.com/xml/rss/all.xml", "半岛电视台"),
-              ("https://feeds.washingtonpost.com/rss/world", "华盛顿邮报"),
-              ("https://www.reuters.com/arc/outboundfeeds/rss/category/world/?outputType=xml", "路透社"),
+          INTL = [
+              ("https://feeds.bbci.co.uk/news/world/rss.xml", "BBC", False),
+              ("https://www.theguardian.com/world/rss", "卫报", False),
+              ("https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "纽约时报", False),
+              ("https://www.aljazeera.com/xml/rss/all.xml", "半岛电视台", False),
+              ("https://feeds.washingtonpost.com/rss/world", "华盛顿邮报", False),
+              ("https://news.google.com/rss/search?q=site%3Areuters.com+world&hl=en-US&gl=US&ceid=US:en", "路透社（GoogleNews转链）", True),
           ]
-          SUBCAT = [("台海", ["taiwan", "taipei", "taiwanese"]),
-                    ("中东", ["hormuz", "red sea", "houthi", "iran", "israel", "gaza", "saudi", "yemen", "lebanon"]),
-                    ("黑海欧洲", ["ukraine", "russia", "nato", "kyiv", "moscow", "serbia", "belarus"])]
+          TW = [
+              ("https://feeds.feedburner.com/rsscna/politics", "中央社", False),
+              ("https://feeds.feedburner.com/rsscna/crossstrait", "中央社（两岸）", False),
+              ("https://news.ltn.com.tw/rss/politics.xml", "自由时报", False),
+              ("https://feeds.feedburner.com/ettoday/realtime", "ETtoday", False),
+              ("https://udn.com/rssfeed/news/2/6638?ch=news", "联合报", False),
+              ("https://www.setn.com/rss/politics", "三立", False),
+              ("https://news.tvbs.com.tw/rss", "TVBS", False),
+          ]
 
-          def sub(t):
+          SUB_INTL = [("中东", ["hormuz", "red sea", "houthi", "iran", "israel", "gaza", "saudi", "yemen", "lebanon"]),
+                      ("黑海欧洲", ["ukraine", "russia", "nato", "kyiv", "moscow", "serbia", "belarus"])]
+          SUB_TW = [("台海", ["兩岸", "两岸", "台海", "cross-strait", "中共", "北京", "解放军"]),
+                    ("选情", ["選舉", "选举", "民調", "民调", "初選", "初选", "補選", "补选", "提名", "參選", "参选"])]
+
+          def sub(t, table):
               low = t.lower()
-              for n, ks in SUBCAT:
+              for n, ks in table:
                   if any(k in low for k in ks):
                       return n
               return "其他"
@@ -69,9 +75,8 @@ jobs:
               t = re.sub(r"^\[[^\]]*\]\s*", "", t)
               return re.sub(r"[^0-9a-z\u4e00-\u9fff]+", "", t.lower())
 
-          def hkey(i):
-              p = i["link"].split("?")[0].rstrip("/")
-              return hashlib.sha1(p.encode()).hexdigest()[:16]
+          def hkey(link):
+              return hashlib.sha1(link.split("?")[0].rstrip("/").encode()).hexdigest()[:16]
 
           os.makedirs("data", exist_ok=True)
           seen = {}
@@ -80,98 +85,98 @@ jobs:
                   seen = json.load(open("data/seen.json", encoding="utf-8")).get("hashes", {})
               except Exception:
                   seen = {}
-          cutoff_seen = (NOW - timedelta(days=SEEN_KEEP_DAYS)).strftime("%Y-%m-%d")
-          seen = {k: v for k, v in seen.items() if v >= cutoff_seen}
-
-          # 已入库（含前几天）的标题，用于跨天近似去重
-          pool = []
-          for p in sorted(glob.glob("data/international-leads-*.json")):
-              try:
-                  pool += json.load(open(p, encoding="utf-8")).get("items", [])
-              except Exception:
-                  pass
-
-          fresh, skipped = [], 0
-          for url, pub in FEEDS:
-              try:
-                  raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25).read()
-                  root = ET.fromstring(raw)
-              except Exception as e:
-                  print("skip", pub, type(e).__name__)
-                  continue
-              n = 0
-              for it in root.iter():
-                  if it.tag.split("}")[-1] not in ("item", "entry"):
-                      continue
-                  if n >= PER_FEED_CAP:
-                      break
-                  ti = li = pu = ""
-                  for ch in it:
-                      t = ch.tag.split("}")[-1]
-                      if t == "title" and ch.text:
-                          ti = ch.text.strip()
-                      elif t == "link":
-                          li = (ch.get("href") or (ch.text or "")).strip()
-                      elif t in ("pubDate", "published", "updated") and ch.text:
-                          pu = ch.text.strip()
-                  if not (ti and li):
-                      continue
-                  n += 1
-                  item = {"source": pub, "title": re.sub(r"\s+", " ", ti)[:200],
-                          "link": li, "published": pu, "subcategory": sub(ti)}
-                  k = hkey(item)
-                  if k in seen:
-                      skipped += 1
-                      continue
-                  nt = norm(item["title"])
-                  if any(norm(x["title"]) == nt for x in pool):
-                      skipped += 1
-                      continue
-                  if any(difflib.SequenceMatcher(None, nt, norm(x["title"])).ratio() >= SIM_RATIO for x in pool[-250:]):
-                      skipped += 1
-                      continue
-                  seen[k] = NOW.strftime("%Y-%m-%d")
-                  pool.append(item)
-                  fresh.append(item)
+          cutoff = (NOW - timedelta(days=SEEN_KEEP_DAYS)).strftime("%Y-%m-%d")
+          seen = {k: v for k, v in seen.items() if v >= cutoff}
 
           def dump(path, obj):
               json.dump(obj, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-          day = NOW.strftime("%Y-%m-%d")
-          dpath = "data/international-leads-%s.json" % day.replace("-", "")
-          today = []
-          if os.path.exists(dpath):
-              try:
-                  today = json.load(open(dpath, encoding="utf-8")).get("items", [])
-              except Exception:
-                  today = []
-          today += fresh
-          dump(dpath, {"date": day, "fetched_at": NOW.strftime("%Y-%m-%d %H:%M:%S"),
-                       "total": len(today), "items": today,
-                       "notice": "线索层，不得直接入编；须回落原出版方页面。"})
+          def run(feeds, family, subtable):
+              pool = []
+              for p in sorted(glob.glob("data/%s-leads-*.json" % family))[-2:]:
+                  try:
+                      pool += json.load(open(p, encoding="utf-8")).get("items", [])
+                  except Exception:
+                      pass
+              fresh, skipped, fails = [], 0, []
+              for url, pub, gnews in feeds:
+                  try:
+                      raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25).read()
+                      root = ET.fromstring(raw)
+                  except Exception as e:
+                      fails.append("%s:%s" % (pub, type(e).__name__))
+                      print("FAIL", family, pub, type(e).__name__)
+                      continue
+                  n = got = 0
+                  for it in root.iter():
+                      if it.tag.split("}")[-1] not in ("item", "entry"):
+                          continue
+                      if n >= PER_FEED_CAP:
+                          break
+                      ti = li = pu = ""
+                      for ch in it:
+                          t = ch.tag.split("}")[-1]
+                          if t == "title" and ch.text:
+                              ti = ch.text.strip()
+                          elif t == "link":
+                              li = (ch.get("href") or (ch.text or "")).strip()
+                          elif t in ("pubDate", "published", "updated") and ch.text:
+                              pu = ch.text.strip()
+                      if not (ti and li):
+                          continue
+                      n += 1
+                      title = re.sub(r"\s+", " ", ti)[:200]
+                      if gnews:
+                          title = re.sub(r"\s+-\s+[^-]{2,30}$", "", title).strip()
+                      item = {"source": pub, "title": title, "link": li, "published": pu,
+                              "link_type": "google_news_redirect" if gnews or "news.google.com" in li else "original",
+                              "subcategory": sub(title, subtable)}
+                      k = hkey(li)
+                      nt = norm(title)
+                      if k in seen or any(norm(x["title"]) == nt for x in pool) or any(
+                              difflib.SequenceMatcher(None, nt, norm(x["title"])).ratio() >= SIM_RATIO for x in pool[-250:]):
+                          skipped += 1
+                          continue
+                      seen[k] = NOW.strftime("%Y-%m-%d")
+                      pool.append(item)
+                      fresh.append(item)
+                      got += 1
+                  print("ok  ", family, pub, "fresh=%d" % got)
 
-          # 48 小时窗口
-          win_start = NOW - timedelta(hours=WINDOW_HOURS)
-          recent = []
-          for p in sorted(glob.glob("data/international-leads-*.json"))[-2:]:
-              try:
-                  recent += json.load(open(p, encoding="utf-8")).get("items", [])
-              except Exception:
-                  pass
-          dump("data/latest.json", {"updated_at": NOW.strftime("%Y-%m-%d %H:%M:%S"),
-                                    "window_hours": WINDOW_HOURS, "total": len(recent),
-                                    "items": recent,
-                                    "notice": "线索层，不得直接入编；须回落原出版方页面。"})
+              day = NOW.strftime("%Y-%m-%d")
+              dpath = "data/%s-leads-%s.json" % (family, day.replace("-", ""))
+              today = []
+              if os.path.exists(dpath):
+                  try:
+                      today = json.load(open(dpath, encoding="utf-8")).get("items", [])
+                  except Exception:
+                      today = []
+              today += fresh
+              dump(dpath, {"date": day, "fetched_at": NOW.strftime("%Y-%m-%d %H:%M:%S"),
+                           "family": family, "total": len(today), "items": today,
+                           "fails": fails,
+                           "notice": "线索层，不得直接入编；须回落原出版方页面。"})
 
-          dump("data/seen.json", {"updated": day, "hashes": seen})
+              recent = []
+              for p in sorted(glob.glob("data/%s-leads-*.json" % family))[-2:]:
+                  try:
+                      recent += json.load(open(p, encoding="utf-8")).get("items", [])
+                  except Exception:
+                      pass
+              dump("data/%s-latest.json" % family,
+                   {"updated_at": NOW.strftime("%Y-%m-%d %H:%M:%S"), "window_hours": WINDOW_HOURS,
+                    "family": family, "total": len(recent), "items": recent, "fails": fails,
+                    "notice": "线索层，不得直接入编；须回落原出版方页面。"})
 
-          # 存档清理：每日文件只留 KEEP_DAYS 天
-          for p in sorted(glob.glob("data/international-leads-*.json"))[:-KEEP_DAYS]:
-              os.remove(p)
-              print("pruned", p)
+              for p in sorted(glob.glob("data/%s-leads-*.json" % family))[:-KEEP_DAYS]:
+                  os.remove(p)
+                  print("pruned", p)
+              print("SUMMARY", family, "fresh", len(fresh), "skipped(dup)", skipped,
+                    "today_total", len(today), "window", len(recent), "fails", fails)
 
-          print("fresh", len(fresh), "skipped(dup)", skipped, "today_total", len(today),
-                "window", len(recent), "seen", len(seen))
+          run(INTL, "international", SUB_INTL)
+          run(TW, "taiwan", SUB_TW)
+          dump("data/seen.json", {"updated": NOW.strftime("%Y-%m-%d"), "hashes": seen})
           PY
 
       - name: Commit only when changed
