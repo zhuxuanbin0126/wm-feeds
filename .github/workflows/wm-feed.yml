@@ -2,8 +2,16 @@
 # 覆盖仓库里的 .github/workflows/wm-feed.yml
 #
 # 相对 v2 的改动：
-#   1) 台湾本地源单独成池（data/taiwan-latest.json）：中央社政治/两岸、自由时报、ETtoday、联合报、三立、TVBS。
-#      —— 台湾站点在国内出口直连超时，只能由海外 runner 抓；某家挂掉不影响其他家，日志逐家打 ok/FAIL。
+#   1) 台湾本地源单独成池（data/taiwan-latest.json）。
+#      2026-12-14 首跑实测：中央社(政治) ok 20、自由时报 ok 40、ETtoday ok 40 存活；
+#      中央社(两岸)/三立/TVBS HTTPError、联合报 ok 但 0 条 → 四家已裁掉，不再每小时空跑。
+#      待复核清单（有新版 feed 再挂回）：rsscna/crossstrait、setn.com/rss/politics、news.tvbs.com.tw/rss、udn.com/rssfeed/news/2/6638
+#   2) v3.2 起每条新线索附带正文摘要（summary，260 字上限）：台湾/境外站点国内不可达，
+#      没有摘要则云主机侧只能拿标题入编，双源交叉退化为标题比对。摘要只抓 48h 内新条目，
+#      每池上限 60 条、8 线程、单请求 8s，失败只记 summary_status 不影响入池。
+#      资源审查（2026-12-14）：仓库为 Public → 标准 runner 分钟数不计费、不占私有额度；
+#      仓库体积上限 100GB（建议 <5GB），本方案稳态约 6–12MB 保留 + 每小时增量提交，
+#      估算月增 20–30MB，远低于阈值。若日后仓库转私有，1,800 分钟/月会撞 2,000 分钟免费额度，须降频。
 #   2) 路透社原 feed 已废，改用 Google News 检索式（site:reuters.com），链接为转链，标 link_type 供下游回原站。
 #   3) 两池共用一套去重与存档上限（每池每日文件留 14 天、latest 48 小时窗口、seen 30 天）。
 
@@ -31,15 +39,17 @@ jobs:
       - name: Fetch RSS (intl + taiwan, dedupe, bounded archive)
         run: |
           python3 - <<'PY'
-          import json, os, re, glob, hashlib, urllib.request, difflib
+          import json, os, re, glob, hashlib, urllib.request, difflib, html
+          import concurrent.futures as futures
           from datetime import datetime, timezone, timedelta
           import xml.etree.ElementTree as ET
 
           CST = timezone(timedelta(hours=8))
           NOW = datetime.now(CST)
           UA = {"User-Agent": "Mozilla/5.0 (compatible; brief-center/1.0)"}
-          KEEP_DAYS, WINDOW_HOURS, SEEN_KEEP_DAYS = 14, 48, 30
+          KEEP_DAYS, WINDOW_HOURS, SEEN_KEEP_DAYS = 7, 48, 30
           PER_FEED_CAP, SIM_RATIO = 40, 0.85
+          SUMMARY_CHARS, SUMMARY_MAX, SUMMARY_TIMEOUT, SUMMARY_WORKERS = 260, 60, 8, 8
 
           INTL = [
               ("https://feeds.bbci.co.uk/news/world/rss.xml", "BBC", False),
@@ -51,13 +61,12 @@ jobs:
           ]
           TW = [
               ("https://feeds.feedburner.com/rsscna/politics", "中央社", False),
-              ("https://feeds.feedburner.com/rsscna/crossstrait", "中央社（两岸）", False),
               ("https://news.ltn.com.tw/rss/politics.xml", "自由时报", False),
               ("https://feeds.feedburner.com/ettoday/realtime", "ETtoday", False),
-              ("https://udn.com/rssfeed/news/2/6638?ch=news", "联合报", False),
-              ("https://www.setn.com/rss/politics", "三立", False),
-              ("https://news.tvbs.com.tw/rss", "TVBS", False),
           ]
+          # ETtoday 聚合 feed 会混进娱乐/体育/生活版块，与台湾维度无关，直接丢弃
+          NOISE_HOSTS = ("star.ettoday.net", "sports.ettoday.net", "fashion.ettoday.net",
+                         "house.ettoday.net", "travel.ettoday.net")
 
           SUB_INTL = [("中东", ["hormuz", "red sea", "houthi", "iran", "israel", "gaza", "saudi", "yemen", "lebanon"]),
                       ("黑海欧洲", ["ukraine", "russia", "nato", "kyiv", "moscow", "serbia", "belarus"])]
@@ -74,6 +83,46 @@ jobs:
           def norm(t):
               t = re.sub(r"^\[[^\]]*\]\s*", "", t)
               return re.sub(r"[^0-9a-z\u4e00-\u9fff]+", "", t.lower())
+
+          def clean(t):
+              t = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", t, flags=re.S | re.I)
+              t = re.sub(r"<[^>]+>", " ", t)
+              t = html.unescape(t)
+              return re.sub(r"[ \t\r\n\u3000]+", " ", t).strip()
+
+          def grab(li):
+              """抓正文前 260 字：按 h1 截掉导航，按 token 跳过标题重复段。失败只返回状态。"""
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(li, headers=UA),
+                                             timeout=SUMMARY_TIMEOUT)
+                  raw = r.read()
+              except Exception as e:  # noqa: BLE001
+                  return "", type(e).__name__
+              cs = r.headers.get_content_charset()
+              if not cs:
+                  m = re.search(rb'charset=["\']?([a-zA-Z0-9_-]+)', raw[:4096])
+                  cs = m.group(1).decode("ascii", "ignore").lower() if m else ""
+              page = raw.decode("utf-8", "ignore")
+              for enc in [cs, "utf-8", "gb18030", "big5"]:
+                  if not enc:
+                      continue
+                  try:
+                      page = raw.decode(enc)
+                      break
+                  except Exception:  # noqa: BLE001
+                      continue
+              m = re.search(r"</h1\s*>", page, re.I)
+              if m:
+                  page = page[m.end():]
+              b = clean(page)
+              toks = b.split(" ")
+              st = 0
+              for i, x in enumerate(toks[:40]):
+                  if len(x) >= 15 and any(c in x for c in "，。；"):
+                      st = i
+                      break
+              out = " ".join(toks[st:])[:SUMMARY_CHARS]
+              return (out, "ok") if out else ("", "empty")
 
           def hkey(link):
               return hashlib.sha1(link.split("?")[0].rstrip("/").encode()).hexdigest()[:16]
@@ -124,6 +173,8 @@ jobs:
                               pu = ch.text.strip()
                       if not (ti and li):
                           continue
+                      if any(nh in li for nh in NOISE_HOSTS):
+                          continue
                       n += 1
                       title = re.sub(r"\s+", " ", ti)[:200]
                       if gnews:
@@ -142,6 +193,21 @@ jobs:
                       fresh.append(item)
                       got += 1
                   print("ok  ", family, pub, "fresh=%d" % got)
+
+              todo = [x for x in fresh if x["link_type"] == "original"][:SUMMARY_MAX]
+              okc = 0
+              if todo:
+                  with futures.ThreadPoolExecutor(max_workers=SUMMARY_WORKERS) as ex:
+                      futs = {ex.submit(grab, x["link"]): x for x in todo}
+                      for fu in futures.as_completed(futs):
+                          txt, st = fu.result()
+                          futs[fu]["summary"], futs[fu]["summary_status"] = txt, st
+                          okc += 1 if st == "ok" else 0
+              for x in fresh:
+                  x.setdefault("summary", "")
+                  x.setdefault("summary_status", "skip")
+              print("sum ", family, "ok=%d fail=%d skip=%d"
+                    % (okc, len(todo) - okc, len(fresh) - len(todo)))
 
               day = NOW.strftime("%Y-%m-%d")
               dpath = "data/%s-leads-%s.json" % (family, day.replace("-", ""))
@@ -163,6 +229,19 @@ jobs:
                       recent += json.load(open(p, encoding="utf-8")).get("items", [])
                   except Exception:
                       pass
+              # 存量补摘要：v3.2 上线前的条目没有 summary，每轮补 20 条，两三次运行补齐
+              need = [x for x in recent if x.get("link_type") == "original"
+                      and not x.get("summary") and x.get("link")][:20]
+              bfill = 0
+              if need:
+                  with futures.ThreadPoolExecutor(max_workers=SUMMARY_WORKERS) as ex:
+                      futs = {ex.submit(grab, x["link"]): x for x in need}
+                      for fu in futures.as_completed(futs):
+                          txt, st = fu.result()
+                          futs[fu]["summary"], futs[fu]["summary_status"] = txt, st
+                          bfill += 1 if st == "ok" else 0
+                  print("back", family, "ok=%d/%d" % (bfill, len(need)))
+
               dump("data/%s-latest.json" % family,
                    {"updated_at": NOW.strftime("%Y-%m-%d %H:%M:%S"), "window_hours": WINDOW_HOURS,
                     "family": family, "total": len(recent), "items": recent, "fails": fails,
@@ -172,7 +251,8 @@ jobs:
                   os.remove(p)
                   print("pruned", p)
               print("SUMMARY", family, "fresh", len(fresh), "skipped(dup)", skipped,
-                    "today_total", len(today), "window", len(recent), "fails", fails)
+                    "today_total", len(today), "window", len(recent),
+                    "summary_ok", okc, "summary_fail", len(todo) - okc, "fails", fails)
 
           run(INTL, "international", SUB_INTL)
           run(TW, "taiwan", SUB_TW)
