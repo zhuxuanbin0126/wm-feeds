@@ -22,6 +22,8 @@
 #      v3.5：加 fit() 图注清洗。自由时报每篇正文前是「标题式图说＋（社名）」，直接截前 260 字会拿到
 #      「圖為韓俊鎬。（法新社） 南韓總統…」这类重复导语，实测 67 条摘要里 15 条带（…社）、20 条带圖為/資料照、
 #      17 条带〔財經頻道／綜合報導〕电头、4 条从半句起头。清洗后残留 1/67、均长 235 字。
+#      v3.6：上一轮 42 条新料走的是 fit()，125 条旧摘要仍是老版（开头带图注/电头）。加回洗：
+#      旧料不重抓，直接把存量 summary 再过一遍 fit()，一次性把脏摘要洗掉。
 #   2) 路透社原 feed 已废，改用 Google News 检索式（site:reuters.com），链接为转链，标 link_type 供下游回原站。
 #   3) 两池共用一套去重与存档上限（每池每日文件留 14 天、latest 48 小时窗口、seen 30 天）。
 
@@ -149,10 +151,10 @@ jobs:
               out = out[:SUMMARY_CHARS].strip()
               return (out, "ok") if out else ("", "empty")
 
-          CAP_IN = re.compile(r"（(?:圖由[^（）]{0,20}提供|圖擷取自[^（）]{0,30}|本報合成[^（）]{0,30}"
-                              r"|記者[^（）]{0,12}攝|資料照|示意圖|翻攝[^（）]{0,18}"
-                              r"|(?:歐新社|法新社|美聯社|路透|彭博|Getty|Reuters|AP|AFP)[^（）]{0,10}"
-                              r"|(?:圖|示意圖|照片)／[^（）]{0,26})）")
+          CAP_IN = re.compile(r"[（(](?:圖由[^（）()]{0,20}提供|圖擷取自[^（）()]{0,30}|本報合成[^（）()]{0,30}"
+                              r"|記者[^（）()]{0,12}攝|資料照|示意圖|翻攝[^（）()]{0,18}"
+                              r"|(?:歐新社|法新社|美聯社|路透|彭博|Getty|Reuters|AP|AFP)[^（）()]{0,10}"
+                              r"|(?:圖|示意圖|照片)／[^（）()]{0,26})[）)]")
           CAP_HINT = re.compile(r"圖|攝|合成|擷取|翻拍|示意|社|通訊|提供|資料照|彭博|路透|美聯|法新|歐新|紐時")
 
           def fit(out):
@@ -160,13 +162,14 @@ jobs:
               都排在导语前，直接截 260 字会重复导语并占掉前 40–80 字。"""
               o = re.sub(r"^〔[^〕]{1,30}〕\s*", "", out)          # 〔財經頻道／綜合報導〕式电头
               o = re.sub(r"[ \t]+", " ", o).strip()
+              o = re.sub(r"^[^。！？]{0,20}電[）)]\s*", "", o)      # 旧料电头被截成「…日電）」的尾巴
               while True:                                          # 句首整段图注括注
-                  m = re.match(r"^（[^（）]{0,60}）\s*", o)
+                  m = re.match(r"^[（(][^（）()]{0,60}[）)]\s*", o)
                   if not m or not CAP_HINT.search(m.group(0)):
                       break
                   o = o[m.end():]
               cut = 0                                              # 句内图注：取前 90 字内最后一个带图注特征的括注
-              for m in re.finditer(r"（[^（）]{0,60}）", o[:90]):
+              for m in re.finditer(r"[（(][^（）()]{0,60}[）)]", o[:90]):
                   if CAP_HINT.search(m.group(0)):
                       cut = m.end()
               if cut:
@@ -184,7 +187,7 @@ jobs:
                   if any(k in p for k in ("圖為", "資料照", "示意圖", "圖由", "本報", "攝）", "取自", "擷取")) \
                           and len(p) <= 80:
                       continue
-                  if re.search(r"（[^（）]{0,18}）\s*$", p) and len(p) <= 80:
+                  if re.search(r"[（(][^（）()]{0,18}[）)]\s*$", p) and len(p) <= 80:
                       continue                                     # 短句尾带括注＝图注行
                   kept.append(p)
               if not kept:
@@ -290,6 +293,19 @@ jobs:
                   except Exception:
                       today = []
               today += fresh
+              DIRTY = ("資料照", "圖為", "示意圖", "本報合成", "圖／", "▲", "〔", "（記者",
+                       "（歐新社", "（法新社", "（美聯社", "（彭博", "（路透", "電）")
+              fixed = 0
+              for x in today:                                       # 存量回洗：不重抓，只把旧摘要再过一遍 fit()
+                  s = x.get("summary") or ""
+                  if s and any(k in s[:45] for k in DIRTY):
+                      n2 = fit(s)
+                      if n2 and n2 != s:
+                          x["summary"] = n2
+                          fixed += 1
+              if fixed:
+                  print("reclean", family, "fixed=%d" % fixed)
+
               dump(dpath, {"date": day, "fetched_at": NOW.strftime("%Y-%m-%d %H:%M:%S"),
                            "family": family, "total": len(today), "items": today,
                            "fails": fails,
