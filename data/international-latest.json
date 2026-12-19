@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-20 02:29:20",
+ "updated_at": "2026-12-20 06:12:30",
  "window_hours": 48,
  "family": "international",
- "total": 201,
+ "total": 225,
  "items": [
   {
    "source": "BBC",
@@ -2009,6 +2009,246 @@
    "title": "Death toll rises to 42 from India coal mine blast",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1RHcEk2bHdrRUYtc2RQQXYza1RnSVRxVl9KX2dteEI4YVF6Ry1yUGhTZmZ6THBhYnpKTHhMSjBfcktIOFJtMWNvMG4wX1JmQW1XMDZrdFFmVnFEakRNaXB1elU1RHI5NmhpbVZYeVFtREFSMU5aQW5fS2lzZmFhQzc1c211b2s3VFplT2pMR0RHdzQ?oc=5",
    "published": "Fri, 18 Dec 2026 05:16:29 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 19 Dec 2026 19:12:38 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Image source, Getty Images Image caption, Democratic Congressman Gregory Meeks By Kwasi Gyamfi Asiedu Reporting from Washington Published 2 hours ago US President Donald Trump's administration has drawn congressional criticism after announcing a multi-billion",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 19 Dec 2026 19:07:20 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Bloomberg via Getty Images Image caption, The Los Bronces copper mine is around 65km (40 miles) east of Chile's capital Santiago By Hafsa Khalil Published 3 hours ago Chile's environmental watchdog has ordered one of the country's main copper min",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 19 Dec 2026 20:38:17 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images By Ana Faguy Washington DC Published 1 hour ago First Lady Melania Trump said a US lawmaker who has long criticised the president was spreading \"lies\" after he speculated that Donald Trump did not want the release of additional files",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+   "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+   "published": "Sat, 19 Dec 2026 18:33:08 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Associated Press in Quito Sat 19 Dec 2026 13.33 EST Last modified on Sat 19 Dec 2026 13.48 EST Share Prefer the Guardian on Google Resc",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+   "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+   "published": "Sat, 19 Dec 2026 19:00:45 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email , free app or daily news podcast Graham Readfearn Sat 19 Dec 20",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Police and courts crack down on France’s pre-Christmas protests",
+   "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+   "published": "Sat, 19 Dec 2026 19:19:10 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators AFP in Paris Sat 19 Dec 2026 14.19 EST Last modified on Sat 19 Dec 2026 16.13 EST Share Prefer the Guardian on Google French police using tea",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+   "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+   "published": "Sat, 19 Dec 2026 18:33:48 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia AP in Kyiv Sat 19 Dec 2026 13.33 EST Last modified on Sat 19 Dec 2026 16.25 EST Share Prefer the Guardian on Google Ukraine’s security service h",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+   "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+   "published": "Sat, 19 Dec 2026 20:11:49 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Press Association Sat 19 Dec 2026 15.11 EST Last modified on Sat 19 Dec 2026 17.06 EST Share Prefer the Guardian on Google Andy B",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 22:00:39 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest, killing five people and injuring 61 in the districts of Gopalganj and Madaripur. Published On 19 Dec 2026 19 Dec 2026 Save Share Bangladeshi forces kill five and",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Police fire tear gas as anti-government protests sweep France",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 21:53:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France over the rising cost of living. An estimated 73,000 people took to the streets despite protest bans, prompting the deployment of 70,000 police officers. Published On 19",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Three survivors rescued after US boat strike in Pacific",
+   "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 21:10:29 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Three men were rescued after a US military strike on a vessel allegedly linked to drug trafficking in Pacific waters. Listen Listen (2 mins) Save Share Three survivors rescued after US boat strike in Pacific on social media share-nodes Share facebook x whatsap",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+   "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 20:56:48 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself. Listen Listen (2 mins) Save Share Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise on social media share-nodes Share facebook x whatsapp-stroke copyl",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israel imposes sweeping movement restrictions across West Bank",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 20:52:16 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints and restricting movement across the territory, claiming unspecified ‘security threats’. Published On 19 Dec 2026 19 Dec 2026 Save Share Israel imposes sw",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+   "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 20:24:59 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Renfe hasn’t confirmed how many people have been affected but has asked users to take precautionary measures. Listen Listen (2 mins) Save Share Spain’s rail operator hit by cyberattack, compromising personal data on social media share-nodes Share facebook x wh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 20:02:06 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies. Listen Listen (4 mins) Save Share Houthis claim strikes on Saudi power stations, urge port evacuations on social media share-nodes Share facebook x whatsapp-str",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Spotify Wrapped: How much does it know about you?",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 20:00:48 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Every December, millions of people share their Spotify Wrapped. How did a music streaming platform turn personal data into one of the world’s most successful marketing campaigns? And what else can our listening habits reveal about us? Published On 19 Dec 2026",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+   "link": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 19:53:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing. Listen Listen (3 mins) Save Share Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace on social media share-nodes Share facebook x whats",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why does London say Wallahi?",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 19:52:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi, habibi and yallah. Why? Al Jazeera’s Marah Rayan tries to get to the bottom of it. Published On 19 Dec 2026 19 Dec 2026 Save Share Why does London s",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why Nigeria’s battleground state is split ahead of January elections",
+   "link": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 19:33:09 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Kano State tends to swing one way in presidential elections but a split has put voters on opposing sides. Listen Listen (7 mins) Save Share Why Nigeria’s battleground state is split ahead of January elections on social media share-nodes Share facebook x whatsa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 19:28:57 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City, saying the international community has failed Gaza and urging action to address the situation. He called for patience and perseverance in the pursuit of just",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "France deploys 70,000 police to stanch protests over high costs",
+   "link": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+   "published": "Sat, 19 Dec 2026 21:45:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Netanyahu rallies protesters against Israel’s new government",
+   "link": "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/",
+   "published": "Sat, 19 Dec 2026 20:30:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+   "published": "Sat, 19 Dec 2026 02:15:49 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US retailers must identify origins of some beef under farm bill",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN0hqRGQ2OTJtYVNxaXpKZGFDN0YwLTVSYy03ckd2NllHdWhMTUtDRjR1M0pPeGhUN0ZneUlMdUthX21rakJtTGlGZmQteWRWYlJ1VGJCTDIwMlJsT28tRmkxT3pIU3J5eTB3MWZqUHE5c3dDcVZEeWVJWGZuVGh0cTFZYkU0R0FCcFhLSXRIWHlPUjZVVXJYMVJPeEx2dGt0QTl0RC1SQUk?oc=5",
+   "published": "Fri, 18 Dec 2026 19:45:43 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
    "summary": "",
