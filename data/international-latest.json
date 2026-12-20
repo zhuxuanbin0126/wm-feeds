@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-21 02:25:33",
+ "updated_at": "2026-12-21 06:26:04",
  "window_hours": 48,
  "family": "international",
- "total": 185,
+ "total": 202,
  "items": [
   {
    "source": "BBC",
@@ -1849,6 +1849,176 @@
    "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
    "published": "Sat, 19 Dec 2026 13:12:12 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "卫报",
+   "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+   "published": "Sun, 20 Dec 2026 19:53:55 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Australian Associated Press Sun 20 Dec 2026 14.53 EST Last modified on Sun 20 Dec",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+   "published": "Sun, 20 Dec 2026 14:00:09 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking news email , free app or daily news podcast Krishani Dhanji Sun 20 Dec 2026 09.00 EST Last modified on",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+   "link": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
+   "published": "Sun, 20 Dec 2026 19:24:32 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priority Denis Campbell and Kiran Stacey Sun 20 Dec 2026 14.24 EST Last modified on Sun 20 Dec 2026 17.21 EST Share Prefer the Guardian on Google",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+   "link": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+   "published": "Sun, 20 Dec 2026 19:09:32 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Rowena Mason Whitehall editor PM’s ambition to scrap the Lords has provoked a fierce row with the establishment – but perhaps that’s exactly what Burnham wants Sun 20 Dec 2026 14.09 EST Last modified on Sun 20 Dec 2026 15.35 EST Share Keir Starmer started call",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "A Deadly Virus Nears a Megacity",
+   "link": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
+   "published": "Sun, 20 Dec 2026 20:22:25 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "What will the end of the UN mission in Lebanon mean?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 21:16:55 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended. Read more The United Nations peacekeeping mission in Lebanon, known as UNIFIL, is due to end — but the one in Syria has been extended. Both",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 20:47:08 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Jerusalem’s Latin Patriarch Cardinal Pizzaballa led Gaza’s pre-Christmas Mass, calling for international action as the strip’s Christian community marks the festive season amid war, loss and displacement. Published On 20 Dec 2026 20 Dec 2026 Save Share Jerusal",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Local New York governments sue Trump over Lake Ontario name change",
+   "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 20:40:02 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century. Listen Listen (3 mins) Save Share Local New York governments sue Trump over Lake Ontario name change on social media share-nodes Share facebook x w",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 20:19:08 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Iran’s parliament approves Hamid Bovard as oil minister amidst mounting US sanctions and energy pressures. Listen Listen (6 mins) Save Share Who is Iran’s new oil minister, Hamid Bovard? on social media share-nodes Share facebook x whatsapp-stroke copylink goo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+   "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 20:01:23 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Lawmakers rejects the $1.15 trillion defence bill, marking its fourth congressional defeat this month. Listen Listen (2 mins) Save Share US Senate fails to pass defence policy budget maybe breaking 65-year streak on social media share-nodes Share facebook x wh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 19:32:57 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and several others wounded. Al Jazeera’s Ali Hashem reports on the shooting and the tensions behind the protests. Published On 20 Dec 2026 20 Dec 2026 Save Share Beir",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+   "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 18:37:44 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns ‘acts of terror’. Listen Listen (2 mins) Save Share More than 60 Palestinians arrested in Israeli raids on occupied West Bank on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+   "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 18:33:17 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of league as Pochettino’s side sink to the bottom. Listen Listen (1 min) Save Share Manchester United go bottom of Premier League table after defeat to Arsenal on social media share-nodes Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 18:25:29 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Protests in Israel against Gadi Eisenkot’s new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway. Meanwhile overnight Israeli strikes across Gaza killed at least 12 people. Al Jazeera’s Mohammad Saleh has the latest. Published",
+   "summary_status": "ok"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5",
+   "published": "Sun, 20 Dec 2026 14:30:11 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
+   "published": "Sat, 19 Dec 2026 20:21:06 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
+   "published": "Sun, 20 Dec 2026 19:55:10 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "黑海欧洲",
    "summary": "",
