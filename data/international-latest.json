@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-20 06:12:30",
+ "updated_at": "2026-12-20 09:00:26",
  "window_hours": 48,
  "family": "international",
- "total": 225,
+ "total": 243,
  "items": [
   {
    "source": "BBC",
@@ -2253,6 +2253,186 @@
    "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 19 Dec 2026 23:05:29 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Lee Jin-woo/Instagram Image caption, Lee Jin-woo styled himself as a revision expert and even released a self-help book of study tips By Jake Kwon ,  Seoul correspondent   and   Leehyun Choi Published 1 hour ago Lee Jin-woo sold himself as a man",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 20 Dec 2026 00:49:44 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image caption, The prisoners are \"really respectful with my daughter and treat her like their little sister,\" says Debbie By Alex Collins People Fixing the World, BBC World Service Published 10 minutes ago It's 8am and five-year-old Naomi (not her real name) i",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "published": "Sun, 20 Dec 2026 00:29:45 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast Kat Wong and Josh Taylor Sat 19 Dec 2026 19.29 EST Last modified",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+   "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+   "published": "Sat, 19 Dec 2026 23:39:51 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Australian Associated Press Sat 19 Dec 2026 18.39 EST Last modified on Sat 19 Dec 202",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+   "link": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+   "published": "Sat, 19 Dec 2026 22:46:48 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices AFP in Tel Aviv Sat 19 Dec 2026 17.46 EST Last modified on Sat 19 Dec 2026 18.44 EST Share Prefer the Guardian on Google Twenty-nine Israeli police office",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "King Charles to give Christmas message from Highgrove home for first time",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+   "published": "Sat, 19 Dec 2026 23:16:17 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public Nadeem Badshah Sat 19 Dec 2026 18.16 EST Last modified on Sat 19 Dec 2026 18.27 EST Share Prefer the Guardian on Google The king’s Christmas messa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+   "link": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+   "published": "Sun, 20 Dec 2026 00:46:51 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+   "link": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+   "published": "Sat, 19 Dec 2026 23:59:51 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+   "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+   "published": "Sat, 19 Dec 2026 23:53:20 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Jordan to execute three men for deadly church attack, state media say",
+   "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 00:54:42 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November. Listen Listen (2 mins) Save Share Jordan to execute three men for deadly church attack, state media say on social media share-nodes Share facebook x whatsapp-stroke",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 00:05:33 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Cuban President Miguel Diaz-Canel says he does not want a military confrontation with the US, but warns there will be ‘Hell on Earth’ if anyone attacks. President Donald Trump has repeatedly bragged that the US could ‘take’ Cuba, ending more than six decades o",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Anti-govt protests erupt in Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 00:04:24 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv by livestream, as protests erupted calling for the downfall of the new Eisenkot government. An eight year old was among those caught up in the violen",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 00:00:26 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers in the occupied Golan Heights. play video play video Video Duration 26 minutes 00 seconds play-arrow 26:00 Why have sanctions failed to make Iran",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why has Nigeria’s national power grid crashed again?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 23:48:26 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Electricity cuts hit Africa’s most populous nation and largest oil producer.  Read more Nigeria has experienced nationwide power cuts. Its electricity grid crashed twice this week. President Bola Tinubu, who had promised to fix the problem, is running for anot",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+   "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 23:46:30 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "More than 70 also injured after security forces open fire to disperse protesters blocking highways in central Bangladesh. Listen Listen (2 mins) Save Share Seven killed as Hasina’s supporters clash with Bangladeshi security forces on social media share-nodes S",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran claims the US is arming dissidents. Is it true?",
+   "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 23:44:32 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month. Listen Listen (7 mins) Save Share Iran claims the US is arming dissidents. Is it true? on social media share-nodes Share facebook x whatsap",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "UN set for caretaker leader: Here’s what we know",
+   "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 23:11:19 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader. Listen Listen (5 mins) Save Share UN set for caretaker leader: Here’s what we know on social media share-nodes Share facebook x whatsapp-stroke copylink go",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+   "link": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 22:11:36 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated. Listen Listen (8 mins) Save Share Man Utd face Arsenal but Arteta says rivals won’t go down: All to know on social media share-nodes Share f",
+   "summary_status": "ok"
   }
  ],
  "fails": [],
