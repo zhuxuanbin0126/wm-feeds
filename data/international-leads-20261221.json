@@ -1,8 +1,8 @@
 {
  "date": "2026-12-21",
- "fetched_at": "2026-12-21 06:26:04",
+ "fetched_at": "2026-12-21 10:09:16",
  "family": "international",
- "total": 57,
+ "total": 75,
  "items": [
   {
    "source": "BBC",
@@ -571,6 +571,186 @@
    "published": "Sun, 20 Dec 2026 19:55:10 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "卫报",
+   "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+   "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+   "published": "Sun, 20 Dec 2026 23:07:02 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Robert Mackey Sun 20 Dec 2026 18.07 EST Last modified on Sun 20 Dec 2026 18.09 EST Share Prefer the Guardian on Google Two local governments in upstate",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "published": "Mon, 21 Dec 2026 00:19:42 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips Reuters Sun 20 Dec 2026 19.19 EST Share Prefer the Guardian on Google The US Senate passed export-control legislation early ⁠on Sunday after pressure mo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+   "published": "Mon, 21 Dec 2026 01:18:53 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast Cait Kelly and Benita Kolovos Sun 20 Dec 2026 20.18 EST First published on",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+   "published": "Sun, 20 Dec 2026 23:31:20 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Despite an inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast Kat Wong Sun 20 Dec 2",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+   "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+   "published": "Mon, 21 Dec 2026 02:00:16 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Agence France-Presse Sun 20 Dec 2026 21.00 EST Share Prefer the Guardian on Google Hezbollah’s protest against the Lebanese authorities has “no li",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
+   "published": "Mon, 21 Dec 2026 00:01:19 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Traditional heavy pud thought to be in steady decline in Britain but Waitrose is reporting strong sales growth Zoe Wood Consumer affairs correspondent Sun 20 Dec 2026 19.01 EST Share Prefer the Guardian on Google Like sending cards and going carolling, it was",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+   "link": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+   "published": "Sun, 20 Dec 2026 23:39:24 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+   "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 01:19:57 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January. Listen Listen (2 mins) Save Share US Senate confirms more than 100 Trump nominees before GOP loses majority on social media share-nodes Share facebook x wh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 00:51:23 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years, because of Israeli attacks on Lebanon. He defended Hezbollah’s right to weapons, accusing the Lebanese state of failing to protect its territor",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Cyberattack targets Libya’s government websites, disrupts services",
+   "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 00:37:47 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Technical teams are investigating the cyberattack on Libya’s servers as its origins and full impact remain unclear. Listen Listen (2 mins) Save Share Cyberattack targets Libya’s government websites, disrupts services on social media share-nodes Share facebook",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+   "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 00:10:26 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods. Listen Listen (7 mins) Save Share Uprooted after generations: Mahamid Arabs flee Niger for Nigeria on social media share-nodes Share facebook x whatsapp-st",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 00:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Top diplomat’s comments come as Iranian forces said two more tankers had hit mines and caught fire in the Strait of Hormuz on Sunday. play video play video Video Duration 25 minutes 00 seconds play-arrow 25:00 Trump's Iran dilemma: Is 'no war, no peace' workin",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Students narrowly escape university fire in Hama, Syria",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 23:46:22 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria. Authorities say at least 20 people suffered from smoke inhalation, but thanks to the fire escape there were no deaths. Published On 20 Dec 2026 20 Dec 2026 Save Sh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 23:32:15 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Lebanese Prime Minister Nawaf Salam has called for national unity after shots were fired at Hezbollah supporters in Beirut, killing one person. In a televised address, Salam called for those responsible to be held accountable and urged an end to bloodshed. Pub",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+   "link": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 23:31:06 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.  Listen Listen (1 min) Save Share Lula names close adviser Audo Faleiro as Brazil’s next foreign minister on social media share-nodes Share facebook x whats",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+   "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 22:28:58 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Authorities urged families of missing miners to prepare for the worst a week after a coal mine explosion in West Bengal. Listen Listen (3 mins) Save Share Indian mine blast death toll rises to 50 as rescue enters final phase on social media share-nodes Share f",
+   "summary_status": "ok"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Yemen's Houthis hit Saudi gas company with drone",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+   "published": "Sun, 20 Dec 2026 18:20:37 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Costa Rica extradites suspected drug trafficking ringleader to US",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVloYUlfRG5sT0xlOXhGdVR2b3E4NUdlaVl3SFZKbG5RLWlfWTlRVzBraTk3M1YyUS1WUUo2TGhnVGROWWhpVDREVDJGVVg1U214WEstbTlLMjZBZG5wcUNibTVlUVRkcGJ0ME1kTXBRNl9vZkl1TEZjTlZlcm9JenNRbnhORVc1dUNqb1YyQ21mNXEtcmswTkFJTU8xOEdaczR1bXExSWFzV3JBbXNWS1JuUQ?oc=5",
+   "published": "Sat, 19 Dec 2026 18:51:47 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
   }
