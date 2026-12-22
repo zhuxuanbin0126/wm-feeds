@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22 03:00:03",
+ "updated_at": "2026-12-22 09:27:59",
  "window_hours": 48,
  "family": "international",
- "total": 202,
+ "total": 244,
  "items": [
   {
    "source": "BBC",
@@ -2021,6 +2021,426 @@
    "published": "Mon, 21 Dec 2026 09:22:35 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 21 Dec 2026 22:52:24 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images By Ana Faguy Washington DC Published 21 December 2026 The US Congress has passed export legislation imposing controls on countries building equipment with American-made AI chips, and requiring firms to track semiconductors to prevent",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 21 Dec 2026 18:35:49 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Image source, EPA Image caption, Last week a Russian strike destroyed one of Zaporizhzhia's churches By Paul Adams Diplomatic correspondent, Kyiv Published 6 hours ago Ukraine's President Volodymyr Zelensky calls it a tormented city. Since the start of Decembe",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 21 Dec 2026 17:59:27 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Greek Ministry of Culture Image caption, Four gold-adorned fairies - half women and half flowers - appear in the corners of the mosaic, the Greek culture ministry said By Jack Burgess Published 7 hours ago A mosaic dating back to the 4th Century",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 21 Dec 2026 22:44:35 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Image source, Reuters Image caption, Unrwa said two shells struck the second floor of one of its closed office buildings in Gaza City By David Gritten Published 21 December 2026 Israeli strikes in Gaza have killed at least seven Palestinians, first responders",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 21 Dec 2026 18:58:37 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, LightRocket via Getty Images Image caption, Polar bears are not native to Iceland (stock image) By Wedaeli Chibelushi Published 6 hours ago Authorities in Iceland have shot dead two polar bears, thought to be a mother and her cub who may have rea",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Why Canada is asking citizens to keep cash on hand",
+   "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 21 Dec 2026 23:02:47 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images Image caption, Prime Minister Mark Carney says Canadians should keep \"a modest amount\" of cash on hand in case of temporary digital disruptions By Nadine Yousif Senior Canada reporter Published 2 hours ago Canada is scrambling to rea",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 21 Dec 2026 23:06:49 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, BBC Marathi Image caption, Nearly 2,000 trees were felled for a hydropower project near a village in Karjat, sparking protests By Janhavee Moole BBC News Marathi Published 2 hours ago \"These trees gave us free oxygen for generations. I cannot bea",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Sydney Swans players foreshadow defamation action against lawyers of women accusing them of sexual assault",
+   "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+   "published": "Mon, 21 Dec 2026 21:41:01 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Australian Associated Press Mon 21 Dec 2026 16.41 EST Last modified on Mon 21 Dec 2026 19.51 EST Share Pr",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
+   "published": "Mon, 21 Dec 2026 20:43:50 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Police allege the boy suffered head injury following incident at Seven Hills home on Bulah Way Get our breaking news email , free app or daily news podcast Guardian staff Mon 21 Dec 2026 15.43 EST Last modified on Mon 21 Dec 2026 17.31 EST Share Prefer the Gua",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+   "published": "Mon, 21 Dec 2026 22:27:16 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Health and Safety Executive attended Irn-Bru Carnival day before ride cart reportedly overturned on to people Harry Cockburn Mon 21 Dec 2026 17.27 EST Last modified on Mon 21 Dec 2026 17.41 EST Share Prefer the Guardian on Google Safety inspectors shut down tw",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+   "link": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+   "published": "Mon, 21 Dec 2026 20:00:57 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Escalation follows investigation into alleged sexual misconduct of kissing a student in 2018 Sally Weale Education correspondent Mon 21 Dec 2026 15.00 EST Last modified on Mon 21 Dec 2026 15.40 EST Share Prefer the Guardian on Google The University of Cambridg",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+   "link": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+   "published": "Mon, 21 Dec 2026 22:51:03 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
+   "published": "Mon, 21 Dec 2026 20:26:17 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
+   "link": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
+   "published": "Mon, 21 Dec 2026 22:25:39 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "America’s New Grip on Cuba",
+   "link": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
+   "published": "Mon, 21 Dec 2026 21:01:43 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Sirens sound as Kuwait comes under Iranian attack",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 00:20:07 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats. Iran’s Revolutionary Guard said it targeted a Kuwaiti base where US troops are stationed and US Patriot missile positions in response to alleged violations of Iranian air",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 00:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad. play video play video Video Duration 00 minutes 35 seconds play-arrow 00:35 Four people killed in drone attack on Iraq highway By Adam Hancock and",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+   "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 23:43:42 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Leader Kim Jong Un reaffirms stance that North’s nuclear status is ‘irreversible’. Listen Listen (3 mins) Save Share North Korea adopts new measures to strengthen nuclear arsenal on social media share-nodes Share facebook x whatsapp-stroke copylink google Add",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+   "link": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 23:42:12 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Son of powerful commander of Libya’s eastern military forces eyes presidency amid intensified push to reunify country. Listen Listen (8 mins) Save Share Who is Saddam Haftar, eastern Libya’s new military commander? on social media share-nodes Share facebook x",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iraq condemns drone strike amid suspicion of assassination",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 23:38:01 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq, which killed three Iranian nationals and a member of the Iraqi armed group. Al Jazeera’s Mahmoud Abdelwahed explains. Published On 21 Dec 2026 21 Dec 202",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+   "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 23:35:31 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Iraq’s PM al-Zaidi called the attack a ‘flagrant violation’ of international law and ordered an investigation. Listen Listen (3 mins) Save Share Iraq orders probe after ‘flagrant violation’ drone strike kills four on social media share-nodes Share facebook x w",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 22:07:32 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running along the coastline. The landing follows a series of suspected maritime crossings off the Southern California coast. Published On 21 Dec 2026 21 Dec",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 21:55:59 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips. Listen Listen (4 mins) Save Share US House votes to tighten AI chip exports to China amid Nvidia scandal on social media share-nodes Share f",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Famine threatens South Sudan as millions face worsening hunger",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 21:41:29 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger. Renewed fighting, displacement, and insecurity are worsening the crisis, leaving families surviving on wild fruits and struggling to feed their childre",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 21:37:11 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars. Despite acting President Delcy Rodriguez’s recent pardon, rights groups say hundreds remain detained, as relatives demand the release of all those held for p",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Manchester United go rock bottom of the Premier League",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 21:28:35 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "From chasing trophies to fighting relegation, protests against the owners and yet another coach, Manchester United’s fortunes have changed dramatically. Al Jazeera’s Ahmed Ghoneim joins fans in Washington DC, as they slumped to rock bottom of the Premier Leagu",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+   "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 21:21:22 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits. Listen Listen (5 mins) Save Share Israel orders Palestinians near Jerusalem to demolish their own homes on social media share-nodes Share fa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Four people killed in drone attack on Iraq highway",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 21:05:29 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq. The Iraqi government confirmed that this was a drone attack and announced an investigation to determine responsibility. Published On 21 Dec 2026 21 Dec 2026 Save Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+   "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 20:59:07 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward. Listen Listen (2 mins) Save Share British court sentences man to life for raping ex-wife in Pelicot-like case on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Egyptian music legend Mohamed Mounir dies at 72",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 20:50:13 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72. With a musical career spanning almost 50 years, rooted in political solidarity and challenging racial stereotypes, here’s a glimpse into his life. Published On 21 Dec 2026",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+   "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 20:27:31 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The authority says citizens’ information was protected, just days after a cyberattack on Spain’s rail operator. Listen Listen (2 mins) Save Share Spain’s traffic authority hit by cyberattack, services disrupted on social media share-nodes Share facebook x what",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+   "link": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 20:00:50 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group. Listen Listen (3 mins) Save Share US issues travel restrictions on four members of UK-based Palestine Action on social media share-nodes Share facebook x whats",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+   "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 19:35:52 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya. Listen Listen (8 mins) Save Share Survivors return to Sudan town amid allegations of RSF water poisoning on social media share-nodes Share facebook x whatsap",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "U.N. agrees to temporarily appoint Guyana’s Catherine Pollard as ‘caretaker’ chief",
+   "link": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/",
+   "published": "Mon, 21 Dec 2026 22:53:06 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Greenland leader feared being seized by U.S. like Venezuela’s Maduro",
+   "link": "https://www.washingtonpost.com/world/2026/12/21/greenland-leader-feared-being-seized-by-us-like-venezuelas-maduro/",
+   "published": "Mon, 21 Dec 2026 22:23:35 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "U.S. forces launch strike in Iraq against Iranian-backed militia, official says",
+   "link": "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
+   "published": "Mon, 21 Dec 2026 19:09:08 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Greenland's leader says he feared US military capture amid Trump interest",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVp1YVFmYW5pTmw4UHp6eDFBT1dPdXFvSTR4VUpSeVBXSnNEUEtYX2lPWnFaWGJONkdVQ2x0T3FTVE5MdGZ5NU9KVGlSZldYelRWUndzd2VWSzRvY0RkWkEtY1h2bTY1MUlrOURSY3gwTVpkdWtZTjlmZF9NSlVUdmtiLWpsNDM3VkFFTUR4RVlVTjhqX3QxTkQ1VWxsU2NFRjM2UnZyTFd5dVRCN2JhNjZueE1vek04ZnM2YWo4Y2M?oc=5",
+   "published": "Mon, 21 Dec 2026 11:35:43 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
+   "published": "Tue, 22 Dec 2026 00:42:20 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5",
+   "published": "Mon, 21 Dec 2026 11:43:46 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "UN Security Council recommends insider for caretaker leader after deadlock",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E?oc=5",
+   "published": "Mon, 21 Dec 2026 22:16:27 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "published": "Mon, 21 Dec 2026 21:36:03 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US House approves broad chips export-control legislation, sends bill to Trump",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+   "published": "Tue, 22 Dec 2026 00:16:25 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
   }
