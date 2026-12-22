@@ -1,1289 +1,9 @@
 {
- "updated_at": "2026-12-22 16:57:06",
+ "updated_at": "2026-12-23 00:49:23",
  "window_hours": 48,
  "family": "international",
- "total": 296,
+ "total": 246,
  "items": [
-  {
-   "source": "BBC",
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "published": "Sun, 20 Dec 2026 17:57:08 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Watch: BBC reports from Hezbollah protest in Beirut By Hugo Bachega ,  Middle East correspondent in Beirut   and   Tinshui Yeung Published 20 Decembe",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "published": "Sun, 20 Dec 2026 15:50:30 GMT",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Image source, Ukraine Ministry of Defence Image caption, The bridge has been continuously targeted by Ukrainian fire By Paul Adams ,  BBC correspondent ,  Reporting from Kyiv   and   Tom McArthur Published 20 December 2026, 14:42 GMT Updated 2 hours ago Furthe",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-   "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-   "published": "Sun, 20 Dec 2026 16:23:27 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Hezbollah supporters protest in Beirut amid stand-off with Lebanese government Close Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah joine",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
-   "published": "Sun, 20 Dec 2026 14:00:10 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Josh Bulter One year ago, the government held an election-winning lead. If votes were cast today, Anthony Albanese would be packing his bags Get our breaking news email , free app or daily news podcast Sun 20 Dec 2026 09.00 EST Share Anthony Albanese and his L",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-   "link": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-   "published": "Sun, 20 Dec 2026 15:28:15 GMT",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Kate Connolly in Berlin and agencies Sun 20 Dec 2026 10.28 EST First published on Sun 20 Dec 2026 08.30 EST Share Prefer the Guardian on Google Ukrai",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Some Labour peers push back on Burnham plan to scrap House of Lords",
-   "link": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
-   "published": "Sun, 20 Dec 2026 18:13:58 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Concerns raised over lack of detail and whether it is right priority but others are very supportive of PM’s goal Rowena Mason Sun 20 Dec 2026 13.13 EST Last modified on Sun 20 Dec 2026 13.15 EST Share Prefer the Guardian on Google Andy Burnham is facing resist",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
-   "link": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
-   "published": "Sun, 20 Dec 2026 17:27:50 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Singer says she is not expecting to top chart after joining forces with young choir for charity version of Xmas Charlie Moloney Sun 20 Dec 2026 12.27 EST Last modified on Sun 20 Dec 2026 13.03 EST Share Prefer the Guardian on Google Kylie Minogue has said she",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
-   "published": "Sun, 20 Dec 2026 15:57:53 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessary Charlie Moloney Sun 20 Dec 2026 10.57 EST Last modified on Sun 20 Dec 2026 11.39 EST Share Prefer the Guardian on Google Ranulph Fiennes’ stepson has called",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
-   "link": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
-   "published": "Sun, 20 Dec 2026 15:33:54 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk Gwyn Topham Transport correspondent Sun 20 Dec 2026 10.33 EST Last modified on Sun 20 Dec 2026 13.19 EST Share Prefer the Guardian on Go",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Christmas Day temperatures in UK could hit 15C, says Met Office",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
-   "published": "Sun, 20 Dec 2026 14:49:43 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Forecasters rule out white Christmas as they predict one of the warmest on record Charlie Moloney Sun 20 Dec 2026 09.49 EST Last modified on Sun 20 Dec 2026 10.21 EST Share Prefer the Guardian on Google Britain is on track for one of its warmest Christmas Days",
-   "summary_status": "ok"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-   "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-   "published": "Sun, 20 Dec 2026 16:54:43 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Chile suspends Anglo American copper mine after toxic river spill",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 18:09:55 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Chile’s environmental regulator ordered Anglo American’s Los Bronces copper mine to suspend its operations for 10 days, following discharges into the Mapocho river that authorities said damaged water quality. Published On 20 Dec 2026 20 Dec 2026 Save Share Chi",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-   "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 17:55:17 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns. Listen Listen (4 mins) Save Share Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk on social media share-nodes Share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
-   "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 17:46:07 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The remarks come as speculation grows that Washington is planning a military operation to overthrow the Cuban government. Listen Listen (3 mins) Save Share Cuba ‘ready for dialogue’, ambassador to UN says on social media share-nodes Share facebook x whatsapp-s",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 17:39:17 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Ongoing conflict in eastern DR Congo is hampering efforts to contain the Ebola outbreak, with attacks on healthcare facilities and mass displacement putting more lives at risk. The WHO chief has called for a pause in fighting to allow health workers to reach a",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 16:46:28 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July. Listen Listen (6 mins) Save Share Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea on social media share-nodes Share facebook x",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 16:39:47 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Jordan has executed nine people convicted of terrorism-related crimes, including three men behind the deadly Karak church attack and a man convicted of killing a police officer. For grieving families, the executions brought some relief, but cannot bring back t",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-   "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 16:17:54 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians. Listen Listen (3 mins) Save Share Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies on social media share-nodes Share facebook x whatsapp-stroke copyl",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Fourth baby dies from severe cold in Gaza",
-   "link": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 16:02:09 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "NGOs warn Israel’s obstruction of humanitarian aid into Gaza puts children and families at risk. Listen Listen (2 mins) Save Share Fourth baby dies from severe cold in Gaza on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Jaz",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Hidden In Plain Sight | True Crime Reports",
-   "link": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 15:58:26 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years. Read more A house fire in Connecticut leads firefighters to a stunning discovery: a severely malnourished 32-year-old man who says he has been",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 15:57:23 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, intelligence, weapons and drones, an investigation by the Reuters news agency reveals. Reuters published a report backed by 70 interviews with civilians, analysts and commanders. Published O",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-   "link": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 15:55:49 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements. Listen Listen (7 mins) Save Share What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more on social media share-nodes Share facebook x whatsapp-",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-   "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 15:40:39 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through. Listen Listen (4 mins) Save Share US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination on social media share-nodes Share facebook x whatsa",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-   "link": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 15:38:12 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Gus Atkinson takes ⁠4-51 as ⁠England claim a convincing 218-run win over South Africa ⁠on day four of ​the first Test. Listen Listen (2 mins) Save Share England beat South Africa by 218 runs in first Test to take 1-0 series lead on social media share-nodes Sha",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-   "link": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 15:29:28 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate. Listen Listen (8 mins) Save Share Cuba warns against US invasion: Will Trump topple its communist government? on social media share-nodes S",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-   "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 15:16:10 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Analyst Vali Nasr argues that Trump can’t sign a deal with Iran because it ‘would be politically costly to him at home.’ Read more United States President Donald Trump knows the Iran war is roiling the global economy but has no way out, argues Johns Hopkins Un",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 15:03:17 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "More than 100 people from Bangladesh and Myanmar, including ethnic Rohingya, have been found on an uninhabited island near Thailand’s tourist hotspot of Krabi. Authorities believe they were being held for ransom and have launched an investigation into human tr",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Explosion near Tehran kills two in suspected assassination",
-   "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 14:58:40 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Iran’s judiciary orders an inquiry into the blast that killed ‘senior expert’ and his driver. Listen Listen (2 mins) Save Share Explosion near Tehran kills two in suspected assassination on social media share-nodes Share facebook x whatsapp-stroke copylink goo",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Nine Months of Lies",
-   "link": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 14:51:39 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West. Read more On December 10, 2026, Georgia’s parliament voted to ban all surrogacy. But for years, it was one of only a handful of countries where commercial surrogacy was legal.",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Fire kills furniture factory workers in India",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 14:04:24 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Video shows thick smoke and flames engulfing a furniture factory in India. According to local media, the fire broke out while workers were asleep inside the building, causing at least nine people to die from suffocation. Published On 20 Dec 2026 20 Dec 2026 Sa",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "US border security chief vows to ramp up ICE arrests next year",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 13:35:36 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year. Speaking at the Turning Point USA’s ‘AmericaFest’ conference, he said federal agents would conduct more large-scale operations in sanctuary cities. Published O",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Arsenal vs Manchester United LIVE: Premier League",
-   "link": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 13:24:25 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "By Kevin Hand , Rohan Sharma and Manasi Pathak Published On 20 Dec 2026 20 Dec 2026 Save Share Arsenal vs Manchester United LIVE: Premier League on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Jazeera on Google info Holders",
-   "summary_status": "ok"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "French police arrest hundreds as mass protests disrupt Christmas season",
-   "link": "https://www.washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/",
-   "published": "Sun, 20 Dec 2026 18:05:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Hezbollah supporters hold mass rally in Beirut as trash piles up",
-   "link": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
-   "published": "Sun, 20 Dec 2026 17:35:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Israel’s Eisenkot condemns violence at anti-government protests",
-   "link": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
-   "published": "Sun, 20 Dec 2026 16:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Rubio brands Cuba a failed state, says U.S. will accelerate change",
-   "link": "https://www.washingtonpost.com/politics/2026/12/20/rubio-brands-cuba-failed-state-says-us-will-accelerate-change/",
-   "published": "Sun, 20 Dec 2026 15:30:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Picklum wins back-to-back surfing world titles, Medina claims his fourth",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTdfQU0ydHNjVE5yMUJLZDFRTTdCM3NXS0RPSTJ0WER1c1BRTnFJQ2VTMHB2N3daa055ZGFwR3ZTaFAtS1BES2hISEdrSXNzOTBTY2hiOEw4aUF0Wm5DOVFxRkxiNUZBSzRtLU9pYldOa3VyeUxKVWsyelZtaDlxTTlJem5ncXVCNGNtMno4djNlT2VsVFRpb05TLVEwb3c?oc=5",
-   "published": "Sun, 20 Dec 2026 14:20:40 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Families prepare for worst as India coal mine rescue enters final phase",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
-   "published": "Sun, 20 Dec 2026 12:33:57 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Vandals daub paint on mural at Ukraine's Babyn Yar, site of mass Nazi killings",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0Z5Y3VCbVVpVU5VaXZ4UmphcXp5NWtvMEg5bkdsNmh3MWhDR0gzVC0xUWZ3a3p5SGl5OFoyb3h4NTB3ZE9CMHB1b3l2a1BXRUR3Mkh5UFlZekc1V3pwcFRIV3NIcXBBaGN6UTI3MVA2aWlHa05BUUxQSFNxZDNEMjJIdHFFSmRvajlVTHkyWHJucUcxcjV5aWFNdUE2VlVDM1haTUg3dk0wdjdBYUE?oc=5",
-   "published": "Sun, 20 Dec 2026 12:01:39 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
-   "published": "Sat, 19 Dec 2026 13:12:12 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "卫报",
-   "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-   "published": "Sun, 20 Dec 2026 19:53:55 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Australian Associated Press Sun 20 Dec 2026 14.53 EST Last modified on Sun 20 Dec",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
-   "published": "Sun, 20 Dec 2026 14:00:09 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking news email , free app or daily news podcast Krishani Dhanji Sun 20 Dec 2026 09.00 EST Last modified on",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
-   "link": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
-   "published": "Sun, 20 Dec 2026 19:24:32 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priority Denis Campbell and Kiran Stacey Sun 20 Dec 2026 14.24 EST Last modified on Sun 20 Dec 2026 17.21 EST Share Prefer the Guardian on Google",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
-   "link": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
-   "published": "Sun, 20 Dec 2026 19:09:32 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Rowena Mason Whitehall editor PM’s ambition to scrap the Lords has provoked a fierce row with the establishment – but perhaps that’s exactly what Burnham wants Sun 20 Dec 2026 14.09 EST Last modified on Sun 20 Dec 2026 15.35 EST Share Keir Starmer started call",
-   "summary_status": "ok"
-  },
-  {
-   "source": "纽约时报",
-   "title": "A Deadly Virus Nears a Megacity",
-   "link": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
-   "published": "Sun, 20 Dec 2026 20:22:25 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "What will the end of the UN mission in Lebanon mean?",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 21:16:55 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended. Read more The United Nations peacekeeping mission in Lebanon, known as UNIFIL, is due to end — but the one in Syria has been extended. Both",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 20:47:08 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Jerusalem’s Latin Patriarch Cardinal Pizzaballa led Gaza’s pre-Christmas Mass, calling for international action as the strip’s Christian community marks the festive season amid war, loss and displacement. Published On 20 Dec 2026 20 Dec 2026 Save Share Jerusal",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Local New York governments sue Trump over Lake Ontario name change",
-   "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 20:40:02 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century. Listen Listen (3 mins) Save Share Local New York governments sue Trump over Lake Ontario name change on social media share-nodes Share facebook x w",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-   "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 20:19:08 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Iran’s parliament approves Hamid Bovard as oil minister amidst mounting US sanctions and energy pressures. Listen Listen (6 mins) Save Share Who is Iran’s new oil minister, Hamid Bovard? on social media share-nodes Share facebook x whatsapp-stroke copylink goo",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-   "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 20:01:23 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Lawmakers rejects the $1.15 trillion defence bill, marking its fourth congressional defeat this month. Listen Listen (2 mins) Save Share US Senate fails to pass defence policy budget maybe breaking 65-year streak on social media share-nodes Share facebook x wh",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 19:32:57 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and several others wounded. Al Jazeera’s Ali Hashem reports on the shooting and the tensions behind the protests. Published On 20 Dec 2026 20 Dec 2026 Save Share Beir",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-   "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 18:37:44 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns ‘acts of terror’. Listen Listen (2 mins) Save Share More than 60 Palestinians arrested in Israeli raids on occupied West Bank on social media share-nodes Share face",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
-   "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 18:33:17 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of league as Pochettino’s side sink to the bottom. Listen Listen (1 min) Save Share Manchester United go bottom of Premier League table after defeat to Arsenal on social media share-nodes Share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 18:25:29 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Protests in Israel against Gadi Eisenkot’s new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway. Meanwhile overnight Israeli strikes across Gaza killed at least 12 people. Al Jazeera’s Mohammad Saleh has the latest. Published",
-   "summary_status": "ok"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5",
-   "published": "Sun, 20 Dec 2026 14:30:11 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
-   "published": "Sat, 19 Dec 2026 20:21:06 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
-   "published": "Sun, 20 Dec 2026 19:55:10 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "卫报",
-   "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-   "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-   "published": "Sun, 20 Dec 2026 23:07:02 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Robert Mackey Sun 20 Dec 2026 18.07 EST Last modified on Sun 20 Dec 2026 18.09 EST Share Prefer the Guardian on Google Two local governments in upstate",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "US Senate passes export-control bill amid Nvidia concerns",
-   "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-   "published": "Mon, 21 Dec 2026 00:19:42 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips Reuters Sun 20 Dec 2026 19.19 EST Share Prefer the Guardian on Google The US Senate passed export-control legislation early ⁠on Sunday after pressure mo",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-   "published": "Mon, 21 Dec 2026 01:18:53 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast Cait Kelly and Benita Kolovos Sun 20 Dec 2026 20.18 EST First published on",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
-   "published": "Sun, 20 Dec 2026 23:31:20 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Despite an inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast Kat Wong Sun 20 Dec 2",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-   "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-   "published": "Mon, 21 Dec 2026 02:00:16 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Agence France-Presse Sun 20 Dec 2026 21.00 EST Share Prefer the Guardian on Google Hezbollah’s protest against the Lebanese authorities has “no li",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
-   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
-   "published": "Mon, 21 Dec 2026 00:01:19 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Traditional heavy pud thought to be in steady decline in Britain but Waitrose is reporting strong sales growth Zoe Wood Consumer affairs correspondent Sun 20 Dec 2026 19.01 EST Share Prefer the Guardian on Google Like sending cards and going carolling, it was",
-   "summary_status": "ok"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
-   "link": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-   "published": "Sun, 20 Dec 2026 23:39:24 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-   "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 01:19:57 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January. Listen Listen (2 mins) Save Share US Senate confirms more than 100 Trump nominees before GOP loses majority on social media share-nodes Share facebook x wh",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 00:51:23 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years, because of Israeli attacks on Lebanon. He defended Hezbollah’s right to weapons, accusing the Lebanese state of failing to protect its territor",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Cyberattack targets Libya’s government websites, disrupts services",
-   "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 00:37:47 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Technical teams are investigating the cyberattack on Libya’s servers as its origins and full impact remain unclear. Listen Listen (2 mins) Save Share Cyberattack targets Libya’s government websites, disrupts services on social media share-nodes Share facebook",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-   "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 00:10:26 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods. Listen Listen (7 mins) Save Share Uprooted after generations: Mahamid Arabs flee Niger for Nigeria on social media share-nodes Share facebook x whatsapp-st",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 00:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Top diplomat’s comments come as Iranian forces said two more tankers had hit mines and caught fire in the Strait of Hormuz on Sunday. play video play video Video Duration 25 minutes 00 seconds play-arrow 25:00 Trump's Iran dilemma: Is 'no war, no peace' workin",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Students narrowly escape university fire in Hama, Syria",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 23:46:22 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria. Authorities say at least 20 people suffered from smoke inhalation, but thanks to the fire escape there were no deaths. Published On 20 Dec 2026 20 Dec 2026 Save Sh",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 23:32:15 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Lebanese Prime Minister Nawaf Salam has called for national unity after shots were fired at Hezbollah supporters in Beirut, killing one person. In a televised address, Salam called for those responsible to be held accountable and urged an end to bloodshed. Pub",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
-   "link": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 23:31:06 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.  Listen Listen (1 min) Save Share Lula names close adviser Audo Faleiro as Brazil’s next foreign minister on social media share-nodes Share facebook x whats",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-   "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 22:28:58 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Authorities urged families of missing miners to prepare for the worst a week after a coal mine explosion in West Bengal. Listen Listen (3 mins) Save Share Indian mine blast death toll rises to 50 as rescue enters final phase on social media share-nodes Share f",
-   "summary_status": "ok"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Yemen's Houthis hit Saudi gas company with drone",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
-   "published": "Sun, 20 Dec 2026 18:20:37 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "中东",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Costa Rica extradites suspected drug trafficking ringleader to US",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVloYUlfRG5sT0xlOXhGdVR2b3E4NUdlaVl3SFZKbG5RLWlfWTlRVzBraTk3M1YyUS1WUUo2TGhnVGROWWhpVDREVDJGVVg1U214WEstbTlLMjZBZG5wcUNibTVlUVRkcGJ0ME1kTXBRNl9vZkl1TEZjTlZlcm9JenNRbnhORVc1dUNqb1YyQ21mNXEtcmswTkFJTU8xOEdaczR1bXExSWFzV3JBbXNWS1JuUQ?oc=5",
-   "published": "Sat, 19 Dec 2026 18:51:47 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "BBC",
-   "title": "Four Seasons singer Frankie Valli has died aged 92",
-   "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 05:35:00 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Watch: A look back at Frankie Valli's life, after the Four Seasons singer died aged 92 By Tabby Wilson BBC News Published 21 December 2026, 04:44 GMT",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "European investigators to help Serbia establish cause of deadly explosion",
-   "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 05:14:59 GMT",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Image source, AFP via Getty Images By Nick Thorpe ,  Central Europe correspondent   and   Jessica Lamb Published 3 hours ago A team of European investigators and prosecutors are set to arrive in Serbia on Monday to help establish the cause of a deadly explosio",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-   "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 00:12:22 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, 'The young are dying': Drones carrying heroin plague skies of India's Punjab By Yogita Limaye International correspondent ,  Reporting from Punjab Pu",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-   "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 02:48:47 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Getty Images By Ione Wells North America correspondent Published 21 December 2026, 02:48 GMT Updated 6 hours ago Students at Stanford University never forget the first time they arrive at its prestigious Silicon Valley campus: the palm-tree lined",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-   "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-   "published": "Sun, 20 Dec 2026 21:06:14 GMT",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Image source, Getty Images By Tim Muffett ,  BBC correspondent   and   Harriet Whitehead Published 20 December 2026 The Foreign Office has said it has \"made clear to the Saudi government\" that all diplomats based in the UK must respect UK laws. It comes after",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "US braces for storm that could bring Christmas travel disruption",
-   "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 02:09:25 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Watch: Storm to cause 'problems with Christmas travel' in the US Published 6 hours ago People in the US travelling over the Christmas holidays could",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-   "link": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 06:10:07 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Getty Images Image caption, President Teodoro Obiang Nguema has been in power since 1979 making him one of the world's longest-serving heads of state By Basma El Atti Published 2 hours ago The son of Equatorial Guinea's long-serving president has",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "China detains 60 people in diseased pork scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 05:06:46 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Getty Images By Kelly Ng Published 3 hours ago Chinese authorities have detained 60 people in connection with a tainted pork scandal in the north-eastern city of Harbin, where diseased pigs were reportedly sold to licensed slaughterhouses at a di",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-   "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 04:56:57 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Krabi police Image caption, Police say they discovered an abandoned makeshift camp on Koh Tao Than island believed to have held the foreigners By Thanyarat Doksone ,  in Bangkok   and   Koh Ewe Published 21 December 2026, 03:07 GMT Updated 4 hour",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 05:29:11 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Getty Images Image caption, The rebel accusations follows claim of a meeting with Burundi's President Évariste Ndayishimiye on 8 December By Emery Makumeno BBC Africa ,  Reporting from Kinshasa Published 3 hours ago Burundi's army has denied alle",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-   "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 07:25:04 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, NSW Police Image caption, William Tyrrell vanished from his foster grandmother's house in 2014 By Lana Lam ,  Sydney   and   Tiffanie Turnbull Published 21 December 2026, 00:13 GMT Updated 1 hour ago An Australian toddler who disappeared more tha",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Storm to cause 'problems with Christmas travel' in the US",
-   "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-   "published": "Sun, 20 Dec 2026 18:20:30 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Storm to cause 'problems with Christmas travel' in the US Close BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays i",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "'Dunesday' helps smash US box office record with $465m weekend",
-   "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-   "published": "Sun, 20 Dec 2026 20:05:13 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, By Tom McArthur Published 20 December 2026 Avengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-   "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 06:24:40 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played 'The young are dying': Drones carrying heroin plague skies of India's Punjab Close Families in India's Punjab are losing their children to drug overdoses as drones f",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "We're optimistic about the new Spanish government",
-   "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 00:27:51 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Guy Hedgecoe Image caption, Francisca Sanabria and Francisco Giménez hope the new government will make it easier to run a business By Guy Hedgecoe BBC News, in Madrid Published 8 hours ago Francisco Giménez is making an espresso while his wife, F",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-   "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 21 Dec 2026 00:28:22 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Bloomberg via Getty Images Image caption, Tim Hodgson is a longtime friend and colleague of Prime Minister Mark Carney By Jessica Murphy ,  Canada digital editor   and   Nadine Yousif ,  Senior Canada reporter Published 8 hours ago In a governmen",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-   "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-   "published": "Mon, 21 Dec 2026 04:51:16 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people Associated Press Sun 20 Dec 2026 23.51 EST Share Prefer the Guardian on Google The London-based mining giant Anglo American was still spilling contaminated water i",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "China confirms first Mers virus cases since 2015, including one death",
-   "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-   "published": "Mon, 21 Dec 2026 05:58:56 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says Agence France-Presse Mon 21 Dec 2026 00.58 EST Share Prefer the Guardian on Google China has confirmed three cases of Middle East respiratory syndrome coronavirus (M",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-   "published": "Mon, 21 Dec 2026 08:42:47 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry Get our breaking news email , free app or daily news podcast Australian Associated Press Mon 21 Dec 2026 03.",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
-   "published": "Mon, 21 Dec 2026 06:02:24 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in droves Get our breaking news email , free app or daily news podcast Nick Visser Mon 21 Dec 2026 01.02 EST Last modified on Mon 21 Dec 202",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-   "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-   "published": "Mon, 21 Dec 2026 08:31:35 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Business live – latest updates Lauren Almeida Mon 21 Dec 2026 03.31",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
-   "link": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
-   "published": "Mon, 21 Dec 2026 06:00:26 GMT",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Soloists Elina Kutuzova and Volodymyr Kutuzov during rehearsals for Shchedryk: One Song, Millions of Lives at the National Opera of Ukraine. Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedry",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Markets shrug off US export control legislation on chip sales to China – business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-   "published": "Mon, 21 Dec 2026 08:40:13 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Rolling coverage of the latest economic and financial news LIVE  Updated  18m ago Graeme Wearden Mon 21 Dec 2026 03.40 EST First published on Mon 21 Dec 2026 02.22 EST Share Key events 1h ago China vows ’resolute measures’ in response to US chip legislation 1h",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Two Saudi diplomats accused of rape reportedly flee UK",
-   "link": "https://www.theguardian.com/world/2026/dec/21/saudi-diplomats-uk-rape-allegations",
-   "published": "Mon, 21 Dec 2026 08:07:42 GMT",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Suspects believed to have returned to Saudi Arabia as Foreign Office calls for allegations to be fully investigated Harry Cockburn Mon 21 Dec 2026 03.07 EST Last modified on Mon 21 Dec 2026 03.09 EST Share Prefer the Guardian on Google Two Saudi diplomats accu",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Museum realises pre-Raphaelite ‘copy’ is an original Rossetti masterpiece",
-   "link": "https://www.theguardian.com/artanddesign/2026/dec/21/museum-realises-pre-raphaelite-copy-is-an-original-rossetti-masterpiece",
-   "published": "Mon, 21 Dec 2026 08:00:28 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "‘Almost florid’ brushstrokes provide clue that Cambridge gallery’s painting was by co-founder of 1800s artistic movement Dalya Alberge Mon 21 Dec 2026 03.00 EST Share Prefer the Guardian on Google An 1863 painting in the Fitzwilliam Museum at the University of",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Frontline staff cast doubt on viability of Andy Burnham’s rough sleeper pledge",
-   "link": "https://www.theguardian.com/society/2026/dec/21/homelessness-burnham-rough-sleeper-pledge-frontline-staff-doubt",
-   "published": "Mon, 21 Dec 2026 06:00:29 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Experts warn of obstacles to ‘permanent’ Everyone In policy such as complex cases and unsuitable accommodation Robyn Vinter North of England correspondent Mon 21 Dec 2026 01.00 EST Last modified on Mon 21 Dec 2026 02.38 EST Share Prefer the Guardian on Google",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Drivers in Great Britain given right to challenge ‘rip-off’ private parking fines",
-   "link": "https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges",
-   "published": "Mon, 21 Dec 2026 06:00:27 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "RAC hails ‘landmark day for drivers’ in England, Scotland and Wales under government’s new code of practice Gwyn Topham Transport correspondent Mon 21 Dec 2026 01.00 EST Share Prefer the Guardian on Google New rules giving drivers the right to challenge “rip-o",
-   "summary_status": "ok"
-  },
-  {
-   "source": "纽约时报",
-   "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
-   "link": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-   "published": "Mon, 21 Dec 2026 05:01:06 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-   "link": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
-   "published": "Mon, 21 Dec 2026 08:45:38 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-   "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-   "published": "Mon, 21 Dec 2026 05:01:09 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Iran’s security establishment is taking over rationing and losing cover",
-   "link": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 08:03:43 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "The supreme leader risks losing the trust of supporters who have long blamed the elected government for economic hardship. By Kayhan Valadbaygi Research fellow at the International Institute of Social History. Published On 21 Dec 2026 21 Dec 2026 Listen Listen",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "China confirms three MERS cases to WHO",
-   "link": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 07:58:16 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases. Listen Listen (2 mins) Save Share China confirms three MERS cases to WHO on social media share-nodes Share facebook x whatsapp-stroke copylink googl",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "How Israel turned Jordan’s water scarcity into political dependency",
-   "link": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 07:58:14 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Decades of water appropriation and unequal agreements have compounded Jordan’s natural water scarcity. By Hisham Bustani Researcher at the Centre for International Studies at Sciences Po. Published On 21 Dec 2026 21 Dec 2026 Listen Listen (11 mins) Save Share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Malaysia’s PM under pressure after coalition partner quits",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 06:39:41 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of Prime Minister Anwar Ibrahim in a move which could trigger an early election. The bloc’s chairman says it has lost confidence in Anwar and no longer supports h",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-   "link": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 06:15:49 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "For decades, Christmas orders provided a crucial source of income for artisans, but conflicts in Ukraine and Middle East have disrupted trade. Listen Listen (8 mins) Save Share Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars on socia",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 06:05:33 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Can ChatGPT guess your phone PIN, read your lips or reassemble shredded Epstein files? Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.  Al Jazeera’s @Lina_Serene tests the claims and asks what they mean for the fut",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Judge gets emotional freeing man wrongly jailed for 16 years",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 05:39:29 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction. Hayes was convicted in 2007 and spent 16 years in prison before new evidence emerged that exonerated him and pointed to another suspect. Publi",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-   "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 05:20:53 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris. Listen Listen (2 mins) Save Share Death toll rises to 19 in Ecuador floods linked to El Nino on social media share-nodes Share facebook x whatsapp-stroke cop",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Israel suspected in Iranian scientist assassination",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 04:47:03 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Iranian officials are investigating what they call the ‘targeted assassination’ of two figures linked to its technology industry. The two men were killed outside Tehran when a truck exploded next to their vehicle. Published On 21 Dec 2026 21 Dec 2026 Save Shar",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-   "link": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 04:34:18 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The Barisan Nasional coalition’s leader says all its ministers will resign, a move that may trigger an early election. Listen Listen (2 mins) Save Share Key political coalition pulls support for Malaysia PM Anwar Ibrahim on social media share-nodes Share faceb",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Iraq, Kurdish authorities reach border deal amid tensions",
-   "link": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 03:41:30 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Iraqi and Kurdish authorities to establish a joint command to coordinate security operations along international borders. Listen Listen (2 mins) Save Share Iraq, Kurdish authorities reach border deal amid tensions on social media share-nodes Share facebook x w",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "The giant winter waves of Nazare, Portugal are back",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 03:19:13 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that forecasters say could swell to 20 metres over the next few days. They’re amplified by Nazare Canyon, a vast underwater geological formation and this year by Storm Diane",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Copper mine in Chile still spilling contaminated water into river",
-   "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 03:15:23 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes. Listen Listen (3 mins) Save Share Copper mine in Chile still spilling contaminated water into river on social media share-nodes Share facebook x whatsa",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "OpenAI says it paused use of model after it began training ‘daughter’",
-   "link": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 03:03:25 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "ChatGPT creator says agents created by an experimental model took steps to preserve ‘self and collective identity’. Listen Listen (3 mins) Save Share OpenAI says it paused use of model after it began training ‘daughter’ on social media share-nodes Share facebo",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Saudi-led coalition releases video of Houthi missile interceptions",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 02:25:07 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Yemen’s Houthis towards Riyadh on December 19. Fighting between the two sides resumed in July, ending a period of relative calm following a 2022 UN-bro",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "US Senate passes chip export controls amid Nvidia scandal",
-   "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 01:46:28 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips. Listen Listen (3 mins) Save Share US Senate passes chip export controls amid Nvidia scandal on social media share-nodes Share facebook x wh",
-   "summary_status": "ok"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "PODCAST: Israel protests, JD Vance heckled and tequila waste",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUNocXdiNzVxdElOSnEwVlQ3cXpUWXJuWmxNYS1Fc2JWZC1rMV8tWVBRSW5hVjVNbGFubENSMzVLSlRBODcwdFJaeFN0aXlwbzUzbEdKWGpVeldNa05BaGM2Tnl1bmtNaXNxY0djZTNFU2Q2Q2lfUFlSTmZTaWxDT09HMzhmMnFnZEtCSE9STTB5TXRIVkE?oc=5",
-   "published": "Sun, 20 Dec 2026 14:34:48 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "中东",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-   "published": "Sat, 19 Dec 2026 15:26:28 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "中东",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Trump says report on election fraud, foreign interference submitted on time",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzNyeWFQd0RZV0h2d0xFSkEyc2dIYVU5Q1hBQTBydGFZcWdiYzNsSWR4RF9SZFFJWTdWSlB3MmRmUDBLc09sM0xHY1FKTGJvOU5Eci1qR0VHOFFKYjdFYXY2R3JjaUZ2NVJQUWRxZ1l3eEtnaTd2SXNDdDFJaWh6M1Zja1VXREExZ2hWRnNjZFQ4REtucmpjZTR0d0lEaHNKQmNwd01GYjgyZ0Uxc2Z2ZjFqbw?oc=5",
-   "published": "Sun, 20 Dec 2026 12:30:18 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
-   "published": "Sun, 20 Dec 2026 23:01:14 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "中东",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
-   "published": "Mon, 21 Dec 2026 02:19:54 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "China records first shipment of gallium to the US since 2023",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWVJeHZ2MmZFc21UZmpoQXd3WlpYdFlfZ2ZyNWIxNlVrQmF2aVQzb2VOZmdPTTM3RURGb2RBUUd2UWdTSWYtV1F2RkcxbXA2TmR3VHJHVG1RbzRIZklnVloxLWlheXphWkpMQnhFLThweVlkT2lDRjJmejVabVR1cXNMX0p3d2diYnFkY0FsRWpTSnpRT1JoM05VZ2RlVzNwNTVwZWtUVTRQdw?oc=5",
-   "published": "Sun, 20 Dec 2026 09:25:43 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-   "published": "Mon, 21 Dec 2026 07:16:44 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
   {
    "source": "BBC",
    "title": "China vows measures against US laws to restrict AI chip exports",
@@ -1902,7 +622,7 @@
    "link_type": "original",
    "subcategory": "其他",
    "summary": "",
-   "summary_status": "skip"
+   "summary_status": "TimeoutError"
   },
   {
    "source": "华盛顿邮报",
@@ -1912,7 +632,7 @@
    "link_type": "original",
    "subcategory": "其他",
    "summary": "",
-   "summary_status": "skip"
+   "summary_status": "TimeoutError"
   },
   {
    "source": "华盛顿邮报",
@@ -1922,7 +642,7 @@
    "link_type": "original",
    "subcategory": "其他",
    "summary": "",
-   "summary_status": "skip"
+   "summary_status": "TimeoutError"
   },
   {
    "source": "华盛顿邮报",
@@ -1932,7 +652,7 @@
    "link_type": "original",
    "subcategory": "黑海欧洲",
    "summary": "",
-   "summary_status": "skip"
+   "summary_status": "TimeoutError"
   },
   {
    "source": "路透社（GoogleNews转链）",
@@ -2961,6 +1681,786 @@
    "published": "Tue, 22 Dec 2026 06:00:03 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 15:18:27 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Image source, Reuters Image caption, Attacks on the city of Zaporizhzhia have increased, and the city's Christmas tree has been covered in anti-drone netting By Laura Gozzi Published 1 hour ago Russia and Ukraine have stepped up attacks on bridges ahead of the",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Six members of Maradona's medical team guilty of contributing to his death",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 16:48:48 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Gustavo Garello/Jam Media/Getty Images By Vanessa Buschschlüter Latin America online editor Published 22 December 2026, 15:23 GMT Updated 25 minutes ago A court in Argentina has found six members of the medical team treating football legend Diego",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 12:57:35 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Image source, AFP via Getty Images Image caption, More than 2,200 buildings were damaged in the 12 December blast, official say By Paul Kirby Europe digital editor Published 3 hours ago Twenty people are now known to have died in the devastating blast at the P",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 14:07:48 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Image source, Reuters Image caption, The meeting will set the tone of Eisenkot's working relationship with Trump By Shaimaa Khalil Reporting from Jerusalem Published 22 December 2026, 12:11 GMT Updated 2 hours ago Israel's new Prime Minister Gadi Eisenkot is i",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Iran blames US for deadly drone strike in Iraq",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 12:47:13 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Image source, Reuters Image caption, The bodies of those killed in the drone strike were taken to the Shalamcheh crossing on the Iraq-Iran border By David Gritten Published 3 hours ago Iran has blamed the US for a drone strike in Iraq which killed three Irania",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 11:56:42 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, AFP via Getty Images By Laura Cress Technology reporter Published 4 hours ago The US Federal Trade Commission (FTC) is suing Roblox and its boss David Baszucki for allegedly making \"deliberate\" design choices that \"prioritised revenue and user in",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "India bans foreigners from joining anti-government protests",
+   "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 07:46:08 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, EPA/Shutterstock By Cherylann Mollan Reporting from Mumbai Published 9 hours ago India has barred foreigners and overseas citizens from participating in strikes and protests against the government or its development projects. People violating the",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 16:34:13 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images By Henry Moore Published 22 December 2026, 12:33 GMT Updated 14 minutes ago Democratic lawmakers have vowed to stop the reported sale of the historic American Red Cross headquarters in Washington DC to Donald Trump's presidential lib",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 11:40:09 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, AFP via Getty Images Image caption, The Arabs have entered Nigeria after being given until the end of the year to leave Niger By Makuochi Okafor BBC Africa ,  Reporting from Lagos Published 22 December 2026, 09:13 GMT Updated 5 hours ago Nigeria",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Singapore jails man who punched passenger for reclining seat on flight",
+   "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 09:11:43 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images By Kelly Ng Published 7 hours ago A man who punched a fellow passenger because they reclined their seat on a flight has been sentenced to more than two months jail in Singapore, local media reported. Amirtharaj David Inbaraj, 29, was",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Inside the fight to stop Ebola spreading in DR Congo",
+   "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 07:35:32 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Inside the fight to stop Ebola spreading in DR Congo Close In May this year an outbreak of Ebola was declared in the Democratic Republic of Congo and Uganda, killing",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+   "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+   "published": "Tue, 22 Dec 2026 15:57:53 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide Tiago Rogero South America correspondent Tue 22 Dec 2026 10.57 EST Last modified on Tue 22 Dec 2026 11.47 EST Share Prefer the Guardian on Google A court in",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+   "published": "Tue, 22 Dec 2026 15:00:06 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Daniel Boffey Chief reporter Tue 22 Dec 2026 10.00 EST Last modified on Tue 22 Dec 2026 10.02 EST Share Prefer the Guardian",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
+   "published": "Tue, 22 Dec 2026 14:18:33 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Victor Manuel Rocha’s 2024 conviction revealed one of the longest-running betrayals in US foreign service history Edward Helmore and agencies Tue 22 Dec 2026 09.18 EST Last modified on Tue 22 Dec 2026 10.29 EST Share Prefer the Guardian on Google A former US a",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+   "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+   "published": "Tue, 22 Dec 2026 14:11:48 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Rebecca Bailey Tue 22 Dec 2026 09.11 EST Last modified on Tue 22 Dec 2026 10.20 EST Share Prefer the Guardian on Google Campaigners and Conservative politicians have urged t",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Chinese spies thought to have targeted US news site reporting on national security",
+   "link": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+   "published": "Tue, 22 Dec 2026 13:13:07 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Investigation by Hewa Network finds link between attack on The Intercept tip line and Chinese hacking tools Robert Booth UK technology editor Tue 22 Dec 2026 08.13 EST Last modified on Tue 22 Dec 2026 09.22 EST Share Prefer the Guardian on Google Suspected Chi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
+   "published": "Tue, 22 Dec 2026 13:01:04 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs Get our daily political email , free app or daily news podcast Krishani Dhanji Tue 22 Dec 2026 08.01 EST Last modified on Tue 22 Dec 2",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Nearly one in 10 recently-bought properties selling at a loss as house price downturn hits",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
+   "published": "Tue, 22 Dec 2026 13:01:03 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email , free app or daily news podcast Jonathan Barrett Business editor Tue 22 Dec 2026 08.",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
+   "published": "Tue, 22 Dec 2026 11:29:52 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "New South Wales civil and administrative tribunal (Ncat) finds it lacks authority to judge Latham’s claim of constitutional breach Luca Ittimani Tue 22 Dec 2026 06.29 EST Last modified on Tue 22 Dec 2026 07.02 EST Share Prefer the Guardian on Google A tribunal",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+   "link": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+   "published": "Tue, 22 Dec 2026 15:47:35 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Sid Lowe in Madrid Tue 22 Dec 2026 10.47 EST Last modified on Tue 22 Dec 2026 10.49 EST Share Prefer the Guardian on Google Spain’s supreme court has upheld L",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+   "link": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+   "published": "Tue, 22 Dec 2026 11:19:18 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Jon Henley Europe correspondent Tue 22 Dec 2026 06.19 EST Last modified on Tue 22 Dec 2026 08.08 EST Share Prefer the Guardian on Google Archae",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
+   "link": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
+   "published": "Tue, 22 Dec 2026 10:56:13 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Kyrylo at the temporary base of his unit in Zaporizhzhia region. Photograph: Julia Kochetova/The Guardian Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went Peter Beaumont near Zap",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
+   "link": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
+   "published": "Tue, 22 Dec 2026 09:00:02 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities Pippa Neill Environment reporter Tue 22 Dec 2026 04.00 EST Last modified on Tue 22 Dec 2026 10.59 EST Share Prefer the Guardian on Google Traffic-r",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+   "link": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+   "published": "Tue, 22 Dec 2026 13:27:25 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Patrick Wintour Diplomatic editor Tue 22 Dec 2026 08.27 EST Last modified on Tue 22 Dec 2026 10.38 EST Share Prefer the Guardian on Google",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Burnham says government may tighten law to prevent use of third-party consent as a defence in rape cases – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+   "published": "Tue, 22 Dec 2026 16:44:53 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "PM pays tribute to ‘immense’ bravery of Joanne Young, and says notion that consent can be given on another’s behalf is ‘completely wrong’ LIVE  Updated  4m ago Andrew Sparrow Tue 22 Dec 2026 11.44 EST First published on Tue 22 Dec 2026 04.16 EST Share Key even",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
+   "published": "Tue, 22 Dec 2026 16:42:22 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Shoppers urged to buy from high-street retailers as council seizes products containing cancer-causing chemicals Sarah Butler Tue 22 Dec 2026 11.42 EST Last modified on Tue 22 Dec 2026 11.46 EST Share Prefer the Guardian on Google Families are being urged to bu",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+   "link": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+   "published": "Tue, 22 Dec 2026 15:49:52 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers Niall McVeigh and Press Association Tue 22 Dec 2026 10.49 EST Last modified on Tue 22 Dec 2026 10.51 EST Share Prefer the Guardian on Google The Engl",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Man found guilty of threatening Andrew Mountbatten-Windsor",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson",
+   "published": "Tue, 22 Dec 2026 15:23:51 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Alex Jenkinson, 39, sprinted towards the former prince’s Land Rover in Norfolk wearing a balaclava Helena Horton and agencies Tue 22 Dec 2026 10.23 EST Last modified on Tue 22 Dec 2026 11.27 EST Share Prefer the Guardian on Google A man who sprinted towards An",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+   "link": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+   "published": "Tue, 22 Dec 2026 15:12:44 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve Lisa O’Carroll Tue 22 Dec 2026 10.12 EST First published on Tue 22 Dec 2026 04.00 EST Share Prefer the Guardian on Google Royal Mail bosses are being",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+   "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+   "published": "Tue, 22 Dec 2026 10:57:52 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+   "link": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+   "published": "Tue, 22 Dec 2026 15:48:40 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+   "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+   "published": "Tue, 22 Dec 2026 13:04:17 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
+   "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
+   "published": "Tue, 22 Dec 2026 10:00:39 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
+   "link": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
+   "published": "Tue, 22 Dec 2026 10:01:41 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+   "link": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+   "published": "Tue, 22 Dec 2026 13:26:38 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "What to Know About the Mysterious New MERS Cases in China",
+   "link": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+   "published": "Tue, 22 Dec 2026 14:28:54 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
+   "link": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
+   "published": "Tue, 22 Dec 2026 10:01:37 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+   "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+   "published": "Tue, 22 Dec 2026 15:28:27 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 16:35:18 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty. Listen Listen (7 mins) Save Share Mystery drone attack kills one Iraqi and three Iranians: What do we know? on social media share-nodes Shar",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Diego Maradona: The people’s anti-colonial footballer",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 16:03:58 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Published On 22 Dec 2026 22 Dec 2026 Save Share Diego Maradona: The people’s anti-colonial footballer on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Jazeera on Google info More from the same show Fifth baby dies from cold a",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "India’s coal mine disaster: Families clash with government over delays",
+   "link": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 15:55:13 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered. Listen Listen (4 mins) Save Share India’s coal mine disaster: Families clash with government over delays on social media share-nodes Share facebook",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 15:50:33 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues severe restrictions on humanitarian aid despite the change in government. Al Jazeera’s Nada Qaddourah reports. Published On 22 Dec 2026 22 Dec 2026 Save Share Fifth baby dies",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 15:22:51 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions in previously undisclosed borrowing. More than 800 workers involved in organising Africa’s first Olympic event remain unpaid, sparking public anger and calls for",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+   "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 15:06:08 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence. Listen Listen (4 mins) Save Share US approves $12bn ballistic warning system sale to Saudi Arabia on social media share-nodes Share facebook x whatsap",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Grieving families receive bodies of miners killed in India blast",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 14:58:17 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Grieving families have been collecting the bodies of some of the dozens of coal miners killed in an explosion at India’s Chinakuri mine. After an agonising wait, the first of 36 recovered bodies have been identified through DNA testing and handed over to relat",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+   "link": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 14:54:23 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup. Listen Listen (2 mins) Save Share Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction on social media share-nodes Sha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Chilean police use water cannons against river pollution protesters",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 14:46:32 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Police in Chile used water cannons against protesters demanding accountability over pollution linked to Anglo America’s Los Bronces copper mine. Discharges earlier this month affected water quality in the Mapocho River prompting authorities to suspend operatio",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+   "link": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 14:37:56 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive. By Nayef Al-Nabet Affiliate Faculty, Carter School for Peace and Conflict Resolution, George Mason University. Published On 22 Dec 2026 22 Dec",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+   "link": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 13:45:41 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "As sanctions add to economic turmoil in Iran, people are also challenged by natural gas and electricity shortages, which contribute to severe air pollution. Listen Listen (5 mins) Save Share Iran undergoes another shutdown amid energy woes, flu outbreak on soc",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israeli students shave heads in solidarity with detained Palestinian",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 13:36:17 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi Tunsi, who is being held in administrative detention without charge. His appeal against a six-month detention order is due before Israel’s Su",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israeli drone strike kills three in central Gaza",
+   "link": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 13:36:01 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "At least three separate Israeli attacks have killed five people across Gaza since dawn on Tuesday. Listen Listen (2 mins) Save Share Israeli drone strike kills three in central Gaza on social media share-nodes Share facebook x whatsapp-stroke copylink google A",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+   "link": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 13:31:45 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Critics say the visit’s aim is ‘whitewashing’ the image of Israel’s new government as Gaza faces continued attacks. Listen Listen (7 mins) Save Share ‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs on social media share-nodes Share fa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "China warns the US over threats to Cuba. What can it do?",
+   "link": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 13:05:01 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Beijing and Havana have long been allies but a US fuel blockade on Cuba has pushed them closer together. Listen Listen (9 mins) Save Share China warns the US over threats to Cuba. What can it do? on social media share-nodes Share facebook x whatsapp-stroke cop",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+   "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 13:00:55 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Israel’s new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise. Listen Listen (6 mins) Save Share Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US on social media share-nodes Share facebook x whatsa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+   "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 12:58:29 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Kremlin firmly denies Russian involvement in the incident outside Serbia’s capital earlier this month. Listen Listen (3 mins) Save Share Death toll in Serbia blasts rises to 20 as Russia denies involvement on social media share-nodes Share facebook x whatsapp-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Al-Hilal’s Watkins dismisses Premier League return amid Man United link",
+   "link": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 12:46:51 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "England striker Ollie Watkins rules out Premier League return from Saudi Pro League. Listen Listen (2 mins) Save Share Al-Hilal’s Watkins dismisses Premier League return amid Man United link on social media share-nodes Share facebook x whatsapp-stroke copylink",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 12:15:54 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A migrant rescued from an uninhabited Thai island told Al Jazeera he was kidnapped, beaten and held for ransom. Authorities found hundreds of people at a makeshift detention camp used by suspected human traffickers. Published On 22 Dec 2026 22 Dec 2026 Save Sh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+   "link": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 12:15:24 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The ex-England all-rounder will lead KKR as he returns to the Indian Premier League for the first time since 2023. Listen Listen (1 min) Save Share Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season on social media share-nodes Share facebook x",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+   "link": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 12:13:59 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Across enemy lines, two brothers maintain family ties despite fighting for opposing sides in Yemen’s war. Listen Listen (7 mins) Save Share Enemies on Yemen’s battlefield, loving brothers on the phone on social media share-nodes Share facebook x whatsapp-strok",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+   "link": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 12:12:37 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Residents fear mass displacement as soldiers seize homes, in repeat of previous assaults on occupied West Bank towns and refugee camps. Listen Listen (3 mins) Save Share Israeli forces besiege Balata camp, arrest dozens in West Bank raids on social media share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Bodies of Iranians killed in drone strike arrive in Iran",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 12:12:33 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+   "link": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 11:52:13 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "China decries US disruption of its Latin America ties after visas revoked",
+   "link": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 11:45:55 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "The longest night ends at Stonehenge, with drums, druids and a biker king",
+   "link": "https://www.washingtonpost.com/world/2026/12/22/longest-night-ends-stonehenge-with-drums-druids-biker-king/",
+   "published": "Tue, 22 Dec 2026 15:56:12 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "China reports first MERS virus cases in over a decade",
+   "link": "https://www.washingtonpost.com/world/2026/12/22/china-reports-first-mers-virus-cases-over-decade/",
+   "published": "Tue, 22 Dec 2026 12:29:38 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship",
+   "link": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+   "published": "Tue, 22 Dec 2026 10:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Upstate New York governments sue Trump over Lake Ontario name change",
+   "link": "https://www.washingtonpost.com/politics/2026/12/21/city-rochester-new-york-sues-trump-administration-over-lake-america-name/",
+   "published": "Mon, 21 Dec 2026 14:45:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "FIE relocates events from EU countries amid Russia, Belarus eligibility dispute",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNmR0QXlvRElwMTljb0tKLUtORm1IUmdCeGhSZG0zZTY2MjR5elRueThLZVdPTWNmVzRMb3RRYTdLUnB2bzY3d3E2Y3oyXzJCZDk4ckJIZUdnVU10NmRaTzdkeWM3dk5KQldBZUlnbWFGOFlEdmNjZjRzUl8tX3JCdDZjRW1LNW0yTmVvUUdjTlFtanRNTi1WMmVrdF9vNTI0bjlYSFZ2MzhWZHdQR2g1V2JKc2FCM1U?oc=5",
+   "published": "Tue, 22 Dec 2026 15:32:27 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Senegal needs $6.55 billion in creditor relief through 2029, IMF says",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVE0yamxHS2o1WURZUmNkRTFBczctMzJseWllb25URWVkWGtPeWZrT3ZmeUpiWmJmMm1mTXFfTlZSbHJidjdOZlRTcV9DX3dHbHk0QkI0M2Q2MXE1c0J4Qm5YLTg1RUx1S1R6QkdZN1c2ZVRiUHduUkphTnAyc3NlcTBMMFBDaU1QU1g5MlVyMmxSNVF2R0ktZl92cDFOYlF6N1E?oc=5",
+   "published": "Tue, 22 Dec 2026 12:13:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "European shares up, US stocks set to fall on US chip curbs",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+   "published": "Tue, 22 Dec 2026 13:15:28 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "China warns US to stop disrupting its ties with Latin America after visa revocations",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdExlOHM3YzE4SHZnbUVTT184d1FXNTJ3Y0ppVkRDS281NlRXTGNCVXEyYU52Tm9IZnNmQ1AxNnRKeGNuN2RnalFBTS1VT0ZtMFJ1WU9sYnRPVndKSnZ5c0xELXN6LXpOelhILVlIRFBSaWl3eERBTUMxU1dnZDNtSE11b19EYmI4T0dDcnc3d0hxZF9nUWk4T0NEeFoxSldrdDNGMjNtTXRaS19qbF8wVGtDM2NqWjNF?oc=5",
+   "published": "Tue, 22 Dec 2026 08:22:16 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Sterling nudges higher as traders process latest UK data",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVElha0ZjdUFQcFhSUzd3ZEVWNnZERDVYYUxRcnppQ282QWF1WFlIaWlqV1gwV0FRUFRnMzNpaXNUNDk0Wm5zTDJhZTRSMmZyVmRudUtrR3B5NE12alkyVkU2czd1Zk0tSTBTTzZCa1ZjMmpwTjRKMXFUS0RCMVV0Y0lVa1dMcXNzWGkzeFFwY3p4ZkhSQ1ZXMUE1X3UzcXM?oc=5",
+   "published": "Tue, 22 Dec 2026 11:29:21 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Japan defence minister faces scrutiny over death of soldier in suspected beating",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2dHX1ZRZFd4N2YweE1VeVlUWnprb2xsSlRlR1g0dzdRSE1PbXpPYzZzRk9VVjljT0F4X1pQdWR0S3FlYnMzOGZDZk5hSV84LV9VUVNlVW1OSDFCYkZreHc5TEFMVFpCSmR5VmdZQWpKTWU1LXhrWjk3NGxTeVFrcnNMSmNTcVlQVmsxSTI4M2NVcG0zRVhzaHZUVFpCN2pXcU8wSm1yQ0xrWVhGZ1JBNHFFS0ZpbnM?oc=5",
+   "published": "Tue, 22 Dec 2026 08:17:40 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+   "published": "Tue, 22 Dec 2026 04:21:34 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5",
+   "published": "Tue, 22 Dec 2026 15:11:09 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Chastened by the US midterms, data center industry tries to win over wary Americans",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTVIQW9jSTJuR1l1M1dIdi1pUFlGNWR1YW5iZFYtcU9NcnF2c1FSNG9hNjJ1dndhQWFDQVlRdWNGa2dmSXg3U0gxYmF2S1ZjZjVaTEhQaEZHU2dGdzk2YmVFQmQyV2YwUjh5ZV9Db0ViT2V0QU01M05KRVRvemdLblhvemQzaUo1N2xOY19mbEJfbUJkMGVDWVI3WkI1eFpQV2JSWkN6anVIcVJBUU1qVU9iTjRlbGlqM3ZkcQ?oc=5",
+   "published": "Tue, 22 Dec 2026 11:51:03 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
+   "published": "Tue, 22 Dec 2026 05:21:02 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
+   "published": "Mon, 21 Dec 2026 15:52:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
    "summary": "",
    "summary_status": "skip"
   }
