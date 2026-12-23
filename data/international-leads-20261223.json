@@ -1,8 +1,8 @@
 {
  "date": "2026-12-23",
- "fetched_at": "2026-12-23 05:59:52",
+ "fetched_at": "2026-12-23 10:24:19",
  "family": "international",
- "total": 131,
+ "total": 153,
  "items": [
   {
    "source": "BBC",
@@ -1311,6 +1311,226 @@
    "published": "Tue, 22 Dec 2026 17:19:08 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "卫报",
+   "title": "US homeland security orders Somali refugees to leave country or be deported",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+   "published": "Wed, 23 Dec 2026 00:55:17 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave Cecilia Nowell Tue 22 Dec 2026 19.55 EST Last modified on Tue 22 Dec 2026 19.58 EST Share Prefer the Guardian on Google The Department of Homeland Security has ordered So",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Chile charges Anglo American executives over copper mine river spill",
+   "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "published": "Wed, 23 Dec 2026 00:44:34 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Agence France-Presse Tue 22 Dec 2026 19.44 EST Share Prefer the Guardian on Google Chile has filed criminal charges against two executives of An",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+   "published": "Wed, 23 Dec 2026 02:12:44 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Corporate regulator Asic apologises for disruption to business activities while federal treasury closes foreign investment portal Luca Ittimani Tue 22 Dec 2026 21.12 EST Last modified on Tue 22 Dec 2026 21.14 EST Share Prefer the Guardian on Google Australia’s",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
+   "published": "Tue, 22 Dec 2026 23:00:15 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email , free app or daily news podcast Tess Ikonomou Tue 22 Dec 2026 18.00 EST Last modified on Tue 22 Dec 2026 19.18 EST Share Prefer the G",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+   "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+   "published": "Wed, 23 Dec 2026 00:57:38 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Andrew Roth in Washington Tue 22 Dec 2026 19.57 EST First published on Tue 22 Dec 2026 17.55 EST Share Prefer the Guardian",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+   "published": "Wed, 23 Dec 2026 00:14:09 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Rescue plan would have slashed 43 constabularies to nine, but Burnham now expected to compromise on 20 or more Vikram Dodd and Priya Bharadia Tue 22 Dec 2026 19.14 EST Last modified on Tue 22 Dec 2026 19.33 EST Share Prefer the Guardian on Google Senior police",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+   "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 01:49:45 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "US president meets Israel’s Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming. Listen Listen (2 mins) Save Share Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran on social media share-nodes Share fa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Anti-Eisenkot government protests in Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 01:48:47 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government. Demonstrations have been held almost every night since Eisenkot took power unseating the government of Benjamin Netanyahu. Published On 23 Dec 2026 23 Dec",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 01:20:45 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Israel’s new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump’s support for the country during ’war and peace time’. Eisenkot made the comments at Mar-a-Lago after their first face-to-face meeting. Trump also spoke about the A",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+   "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 01:08:42 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital. Listen Listen (3 mins) Save Share Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast on social media share-nodes Share f",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "SpaceX completes historic double-catch of orbital rocket",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 00:47:26 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft. It’s the first full recovery of an orbital rocket system, advancing the company’s push for fully reusable rockets. Published On 23 Dec 2026 23 Dec 2026 Save Share SpaceX co",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+   "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 00:33:28 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan. Listen Listen (5 mins) Save Share Senegal gets IMF billions as Olympic workers wait for wage on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Jaz",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 00:18:25 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia. Listen Listen (3 mins) Save Share Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire on social media share-nodes Share fac",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 00:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "play video play video Video Duration 00 minutes 57 seconds play-arrow 00:57 Bodies of Iranians killed in drone strike arrive in Iran By Kristina Harazim Published On 23 Dec 2026 23 Dec 2026 Save Share IRGC says four Iranians killed in Iraq attack, vows ‘harsh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 22:55:17 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate in Palm Beach, Florida. It’s their first face-to-face meeting since Eisenkot replaced Benjamin Netanyahu. Published On 22 Dec 2026 22 Dec 2026 Save Shar",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+   "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 22:36:31 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Listen Listen (7 mins) Save Share US approves $12bn ballistic warning system for Saudi Arabia: What we know on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Jazeera on Google info Saudi Defence Minister Khalid bin Salman, fro",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Crane falls onto six-storey apartment building in Istanbul",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 22:17:06 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district. No one was killed or injured. Published On 22 Dec 2026 22 Dec 2026 Save Share Crane falls onto six-storey apartment building in Istanbul on social media share-nod",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 22:13:39 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales in US ICE custody, bringing the number of Mexicans who have died in custody or during its migration raids to 19. Published On 22 Dec 2026 22 Dec 2026 Save",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+   "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 22:06:12 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "More than 350 people in Switzerland, France and Germany contact-traced after three cases were found in Basel last week. Listen Listen (2 mins) Save Share More than 70 quarantined in Swiss border city after measles outbreak on social media share-nodes Share fac",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Maradona’s medical team sentenced over football legend’s death",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 21:34:26 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020. Fans celebrated the verdict, saying the football legend was neglected and treated as an object before he died. Al Jazeera’s Teresa Bo reports fr",
+   "summary_status": "ok"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Dollar slips ahead of PCE inflation data",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+   "published": "Tue, 22 Dec 2026 00:49:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt?oc=5",
+   "published": "Tue, 22 Dec 2026 16:14:54 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
    "summary": "",
    "summary_status": "skip"
   }
