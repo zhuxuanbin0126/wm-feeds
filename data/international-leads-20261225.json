@@ -1,8 +1,8 @@
 {
  "date": "2026-12-25",
- "fetched_at": "2026-12-25 02:45:52",
+ "fetched_at": "2026-12-25 07:28:26",
  "family": "international",
- "total": 60,
+ "total": 86,
  "items": [
   {
    "source": "BBC",
@@ -599,6 +599,266 @@
    "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
    "published": "Thu, 24 Dec 2026 15:31:32 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 20:56:02 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, 'The silence frightens us': Ceasefire calm unsettles residents of front-line Ukrainian city By Paul Adams Diplomatic correspondent ,  Reporting from",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 23:14:29 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images Image caption, Streets flood in the Howard Beach neighbourhood of New York City. By Kayla Epstein Published 24 December 2026, 21:22 GMT Updated 6 minutes ago Winter storms across the US are wreaking havoc on holiday travel as thousan",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 19:16:27 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images By Ana Faguy   and   Nardine Saad Published 4 hours ago Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banki",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 20:54:43 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Nasa: Christmas Eve spacewalk crew ran into \"repeated issues\" By Nardine Saad Published 2 hours ago A Christmas Eve spacewalk meant to replace a faul",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+   "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 19:53:56 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played 'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians Close The BBC has visited the city of Sumy as an uneasy calm settles over Ukraine o",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+   "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+   "published": "Wed, 23 Dec 2026 13:35:13 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 Associated Press Wed 23 Dec 2026 08.35 EST Last modified on Wed 23 Dec 2026 12.00 EST Share Prefer the Guardian on Google The US military said",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+   "published": "Thu, 24 Dec 2026 20:47:19 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Man declared dead at scene of collision in Hayes Lane, Bromley Priya Bharadia Thu 24 Dec 2026 15.47 EST Last modified on Thu 24 Dec 2026 16.29 EST Share Prefer the Guardian on Google An 18-year-old man has died after being hit by a police car in south London,",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
+   "published": "Thu, 24 Dec 2026 18:55:36 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash Priya Bharadia Thu 24 Dec 2026 13.55 EST Last modified on Thu 24 Dec 2026 14.01 EST Share Prefer the Guardian on Google A 19-year-old man has been arr",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+   "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+   "published": "Wed, 23 Dec 2026 15:47:29 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+   "link": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
+   "published": "Wed, 23 Dec 2026 18:31:57 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+   "published": "Wed, 23 Dec 2026 10:19:19 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+   "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
+   "published": "Tue, 22 Dec 2026 18:08:41 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "What’s behind the $1 trillion US holiday shopping spree?",
+   "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 22:08:21 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "US holiday spending surges to record high despite persistent concerns about affordability and inflation. Listen Listen (6 mins) Save Share What’s behind the $1 trillion US holiday shopping spree? on social media share-nodes Share facebook x whatsapp-stroke cop",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 21:29:16 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The top ten contributors to UN peacekeeping missions are all countries from the Global South. Al Jazeera’s Ahmed Ghoneim explains who funds these missions and who bears the human cost. Published On 24 Dec 2026 24 Dec 2026 Save Share The UN’s blue helmets: Who",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 20:30:39 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Palestinians mark a muted Christmas Eve under occupation. An Israeli strike kills two parents in Khan Younis. And chaos erupts in Israel’s Knesset as Ahmad Tibi is approved to chair its health committee. Al Jazeera’s Nour Hegazy has the latest. Published On 24",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+   "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 20:24:59 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide. Listen Listen (4 mins) Save Share Raging storm leaves more than 250,000 US homes powerless before Christmas on social media share-nodes Sha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 20:19:29 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Zelenskyy and EU call for short pauses to become long-term peace. Read more European Union leaders back Ukrainian calls to extend the temporary holiday ceasefires with Russia. But there’s little sign of Europe’s worst conflict since World War II ending anytime",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 19:52:23 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem as marching bands with drums and bagpipes parade through the occupied West Bank. Published On 24 Dec 2026 24 Dec 2026 Save Share Al Jazeera reporter shares Christmas Eve in her ho",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+   "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 19:36:19 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Iraqi army reports ‘explosion’ in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed. Listen Listen (2 mins) Save Share Explosions rock former Kataib Hezbollah stronghold in Iraq on social media share-nodes Share facebook x whatsapp-stro",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Three killed, several injured in Damascus taxi explosion",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 19:28:18 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint in a neighbourhood that is home to embassies and UN offices in Syria’s capital, Damascus. Authorities have launched an investigation into the incident. P",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+   "link": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 19:17:56 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFOs. Listen Listen (7 mins) Save Share UFO transparency or political distraction? Critics doubt Trump’s disclosure on social media share-nodes Share faceboo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+   "link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 18:51:14 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems. Listen Listen (3 mins) Save Share Astronauts spacewalk to fix International Space Station cooling equipment on social media share-nodes Sha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "published": "Thu, 24 Dec 2026 19:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "China launches maritime enforcement east of Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
+   "published": "Thu, 24 Dec 2026 16:41:42 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "published": "Thu, 24 Dec 2026 21:50:57 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Smart glasses face growing global privacy pushback",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaG9GaDU1NjBVbUg1TXM4STZnbE9LRkJZb05SWUpFelNUZUFMcS1TdkxEbWE4OU1CQUh6V1FsTlJyZnRzSUE3cWZHMzQwMFJKaC1wTHpmRDhPV3BwSDhwZWd0enVRZXFxNWRpTEVGVDY0OXZOaG91ME9RSEZOSUxfdVJwMDluVDYyOGxPQ3NPQ2RiNUFocmFR?oc=5",
+   "published": "Wed, 23 Dec 2026 13:59:00 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
    "summary": "",
