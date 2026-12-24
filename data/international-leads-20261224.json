@@ -1,8 +1,8 @@
 {
  "date": "2026-12-24",
- "fetched_at": "2026-12-24 11:17:48",
+ "fetched_at": "2026-12-24 19:30:21",
  "family": "international",
- "total": 141,
+ "total": 202,
  "items": [
   {
    "source": "BBC",
@@ -1409,6 +1409,616 @@
    "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl2YkR5M0JHVzZZLUl5VjZPb1FPR3BnODJoREI4LXlyMmFpa2VTYnBSblNZZUVDUkhqUDljSkVkWnFJdzZybHc4ZTg0bTFFRUhGNmhTb0NBa09MX1RqR2hxNHBoZG9TelVmUWIyOGNnZ2psbUxUdkFtUTdNSTBVS2ctTzFKdnVGdVh1N0UyMDk2dHpUSFBVMEpFRGwtd2ZITFpLU2ZnN3dDVUYxT1BUazRqZEN2cjFwTFFPUm1wUUN3MlNR?oc=5",
    "published": "Wed, 23 Dec 2026 20:49:50 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 10:53:36 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Image source, AFP via Getty Images Image caption, In Zaporizhzhia, residents discussed whether they should use the silence to take children to the park, visit the municipal Christmas tree or sleep By Hafsa Khalil Published 36 minutes ago Ukraine and several of",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 03:20:17 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images Image caption, Chey Tae-won and his ex-wife Roh Soh-yeong By Osmond Chia Business reporter Published 8 hours ago A bitter divorce battle involving the chairman of one of South Korea's largest firms has come to an end after the countr",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 04:06:39 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images Image caption, File photo of an expressway in Singapore By Koh Ewe Published 24 December 2026, 02:01 GMT Updated 7 hours ago A private bus driver in Singapore has died after being shot by police during a chase that involved him rammi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 03:38:18 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Watch: Buses and cars buried in mud after landslide hit southern Peru By Toby Mann Published 7 hours ago At least 54 people have been killed and 60 m",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "The complicated politics of Clint Eastwood",
+   "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 23 Dec 2026 22:56:45 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played The complicated politics of Clint Eastwood Close Beyond his Oscar-winning career as an actor, director and producer, Clint Eastwood carved out a political life that",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+   "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+   "published": "Thu, 24 Dec 2026 04:17:18 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Agence France-Presse Wed 23 Dec 2026 23.17 EST Share Prefer the Guardian on Google Singapore police fatally shot a driver who ploughed his e",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
+   "published": "Thu, 24 Dec 2026 08:50:31 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcast Guardian reporters Thu 24 Dec 2026 03.50 EST First published on Thu 24 Dec 202",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+   "link": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+   "published": "Thu, 24 Dec 2026 06:59:34 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli Achol Arok Thu 24 Dec 2026 01.59 EST Last modified on Thu 24 Dec 2026 02.01 EST Share Prefer the Guardian on Google In one Woolworths store, crates of milk are cr",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
+   "published": "Thu, 24 Dec 2026 06:17:25 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Prime minister also thanks emergency services, military, healthcare and charity workers Get our breaking news email , free app or daily news podcast Tess Ikonomou Thu 24 Dec 2026 01.17 EST Last modified on Thu 24 Dec 2026 02.21 EST Share Prefer the Guardian on",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
+   "published": "Thu, 24 Dec 2026 05:32:10 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say Get our breaking news email , free app or daily news podcast Kat Wong Thu 24 Dec 2026 00.32 EST Last modified on Thu 24 Dec 2026 0",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+   "published": "Thu, 24 Dec 2026 11:19:09 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire LIVE  Updated  8m ago Taz Ali Thu 24 Dec 2026 06.22 EST First published on Thu 24 Dec 2026 04.4",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+   "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "published": "Thu, 24 Dec 2026 10:10:38 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks Ukraine-Russia ceasefire – latest updates Sam Jones and agencies Thu 24 Dec 2026 05.10 EST First published on Thu 24 Dec 2026 04.18",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+   "link": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+   "published": "Thu, 24 Dec 2026 07:55:50 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Business live – latest updates Lauren Almeida Thu 24 Dec 2026 02.55 EST Last modified on Thu 24 Dec 2026 05.41 EST Share Prefer the Guardian on Google Imperial Brands",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+   "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+   "published": "Thu, 24 Dec 2026 06:00:54 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt Ajit Niranjan Europe environment correspondent Thu 24 Dec 2026 01.00 EST Last modified on Thu 24 Dec 2026 01.02 EST Share Prefer the Guardian on Go",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "It should be easier for women to have more babies, says minister – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
+   "published": "Thu, 24 Dec 2026 11:14:15 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families LIVE  Updated  16m ago Andrew Sparrow Thu 24 Dec 2026 06.27 EST First published on Thu 24 Dec 2026 04.16 EST Share Key events 1",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
+   "link": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
+   "published": "Thu, 24 Dec 2026 11:00:04 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees Matthew Pearce Thu 24 Dec 2026 06.00 EST Share Prefer the Guardian on Google A wooded ravine in Exmoor national park could",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Labour MP hopes ‘justice will descend’ on thieves who stole his military service medals",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
+   "published": "Thu, 24 Dec 2026 10:10:41 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Former minister Al Carns hits out at ‘scum of the earth’ criminals as Tory peer offers £50,000 reward Ben Quinn Political correspondent Thu 24 Dec 2026 05.10 EST First published on Thu 24 Dec 2026 04.21 EST Share Prefer the Guardian on Google The Labour MP and",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
+   "link": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+   "published": "Thu, 24 Dec 2026 10:00:02 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Jarrolds of Norwich works with local businesses to boost their profiles and offer unusual products and services Sarah Butler Thu 24 Dec 2026 05.00 EST Share Prefer the Guardian on Google T he restaurants and coffee shops are buzzing, there’s a crowd in the bas",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Russia summons former UK defence secretary Ben Wallace to military court",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
+   "published": "Thu, 24 Dec 2026 09:55:17 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Wallace says charge of ‘assisting terrorism’ is part of ‘rather desperate’ attempt to intimidate political opponents UK politics live – latest updates Ben Quinn Political correspondent Thu 24 Dec 2026 04.55 EST Last modified on Thu 24 Dec 2026 04.57 EST Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
+   "link": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
+   "published": "Thu, 24 Dec 2026 10:00:12 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "published": "Thu, 24 Dec 2026 10:00:51 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+   "published": "Thu, 24 Dec 2026 10:27:31 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
+   "link": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
+   "published": "Thu, 24 Dec 2026 10:00:21 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught",
+   "link": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
+   "published": "Thu, 24 Dec 2026 10:03:23 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
+   "link": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 11:11:38 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Steve Smith’s base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say. Listen Listen (3 mins) Save Share PSL’s Multan Sultans retain Australian batter Steve Smith on social media share-nodes Share facebook x whatsa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+   "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 10:46:42 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say. Listen Listen (2 mins) Save Share Israeli strike kills two in Gaza as children’s hospital generator fails on social media share-nodes Share facebook",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "International Stabilisation Force to deploy in Gaza by February",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 10:44:22 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "An International Stabilisation Force is expected to deploy to Gaza by February 2027, Josh Gruenbaum, a senior adviser to the US-backed Board of Peace and former White House official, has told Al Jazeera. The force’s aim is to ‘demilitarise Hamas’. Published On",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+   "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 10:34:32 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine. Listen Listen (6 mins) Save Share Russia-Ukraine ceasefire begins: History suggests these deals rarely hold on social media share-nodes Share facebook x wha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Holiday travellers face delays as storms sweep across US",
+   "link": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 09:59:33 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday. Listen Listen (3 mins) Save Share Holiday travellers face delays as storms sweep across US on social media share-nodes Share facebook x whatsapp-stroke",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Death toll from Nepal flood disaster rises to 4,568",
+   "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 08:57:40 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods. Listen Listen (2 mins) Save Share Death toll from Nepal flood disaster rises to 4,568 on social media share-nodes Share facebook x whatsapp-stroke",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Suicide attack kills several at funeral in Pakistan",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 08:46:50 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan. At least 30 others have been injured. The attack happened a day after Pakistan and Afghanistan exchanged their latest cross-border strikes. Published On",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+   "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 08:25:13 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "President Zelenskyy lauds Ukraine’s FP-7 missile success as a pivotal advancement in the nation’s defence capabilities. Listen Listen (8 mins) Save Share What’s an FP-7, Ukraine’s first locally produced ballistic missile? on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Church vandalised ahead of Christmas in Syria",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 08:22:59 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Sectarian slogans threatening Syria’s Christians were spray-painted inside the Greek Orthodox Church of Saint George in Jdeidet Artouz, Rural Damascus. The Nativity scene was vandalised and the Christmas tree set on fire ahead of the Christmas holidays. Publis",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "South Korean students protest against chief justice’s impeachment",
+   "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 08:07:24 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The South Korean president’s popularity ratings have fallen in the wake of the impeachment. Listen Listen (4 mins) Save Share South Korean students protest against chief justice’s impeachment on social media share-nodes Share facebook x whatsapp-stroke copylin",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "The Arab world must tame the panther of identity",
+   "link": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 08:04:35 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Morocco’s experience shows why a shared sense of citizenship must transcend ethnic, linguistic and religious affiliations. By Hassan Aourid Moroccan writer and political scientist. Published On 24 Dec 2026 24 Dec 2026 Listen Listen (5 mins) Save Share The Arab",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Can India challenge China’s manufacturing dominance?",
+   "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 07:46:27 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "India’s trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain. Read more In just five days, India has redrawn its trade strategy, reaching a deal with Canada, an interim agreement with the United States",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+   "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 07:41:07 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Local official says attack in Qambar Khel village in Khyber Pakhtunkhwa province was a suicide bombing. Listen Listen (1 min) Save Share Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan on social media share-nodes Share facebook x wha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+   "link": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 07:33:27 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The survivor-advocates collected testimonies of Myanmar’s atrocities and travelled from Bangladeshi camps to The Hague to secure the verdict. Listen Listen (8 mins) Save Share ‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling on social",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+   "link": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 07:13:41 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The Barisian Nasional faction’s exit is PM Anwar’s greatest test since he took office in 2022. Listen Listen (3 mins) Save Share Malaysia king orders ministers who resigned to stay on amid political row on social media share-nodes Share facebook x whatsapp-str",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Chilean police clash with protestors over copper mine spill",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 06:55:16 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago over copper mine spills. Authorities accuse the mining giant of causing serious environmental damage. Published On 24 Dec 2026 24 Dec 2026 Save Shar",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why I find little comfort in the Christmas truce in Ukraine",
+   "link": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 06:46:27 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next. By Sergey Maidukov Ukrainian writer. Published On 24 Dec 2026 24 Dec 2026 Listen Listen (6 mins) Save Share Why I find little comfort in the Christmas tr",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+   "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 06:29:52 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Gaza reading campaign gives children space to express themselves, reconnect with learning and find moments of joy. Listen Listen (7 mins) Save Share ‘He wants to tell stories again’: How reading sessions help Gaza children on social media share-nodes Share fac",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+   "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 05:45:04 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to ‘fully honour their commitments’. Listen Listen (3 mins) Save Share Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes on social media share-nodes Share facebook x",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+   "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 05:21:14 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Student movement that won October’s election names Soskic its prime minister-designate. Listen Listen (3 mins) Save Share Serbia’s ex-central bank chief Dejan Soskic asked to form next government on social media share-nodes Share facebook x whatsapp-stroke cop",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+   "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 04:36:40 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa and provinces of al-Jawf, Taiz, Saada, Ibb, Dhale and Lahj. Listen Listen (4 mins) Save Share Saudi forces intercept Houthi missile as fighting rages in Yemen’s Taiz on social medi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Finland shoots down flying object, probes suspected airspace violation",
+   "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 03:46:57 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile. Listen Listen (4 mins) Save Share Finland shoots down flying object, probes suspected airspace violation on social media share-nodes Share facebook x",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump signs $1.4 trillion farm bill into law",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 03:43:41 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law on Wednesday providing certainty for farmers and food programs through 2031. Trump hailed the legislation as a historic victory for American farmers and ranchers. Published On 24 Dec 20",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 03:25:47 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Residents in Bolivia’s La Joya community are searching through mud and debris after a river overflowed and destroyed homes. The flooding comes as heavy rains linked to an exceptionally strong El Nino trigger flash floods and landslides across South America. Pu",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "‘Earthrise,’ the unplanned snapshot that changed how we see ourselves",
+   "link": "https://www.washingtonpost.com/world/2026/12/24/earthrise-unplanned-snapshot-that-changed-how-we-see-ourselves/",
+   "published": "Thu, 24 Dec 2026 11:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Documenting West Bank violence, a Post photojournalist became a target",
+   "link": "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
+   "published": "Thu, 24 Dec 2026 10:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Built around an energy plant, this Ukrainian town faces winter without heat",
+   "link": "https://www.washingtonpost.com/world/2026/12/24/built-around-an-energy-plant-this-ukrainian-town-faces-winter-without-heat/",
+   "published": "Thu, 24 Dec 2026 10:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Woods to use career money exemption for PGA Tour access in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3RNR2hlekhSdDMtRm9VNmFiYUg3QkdocXprdUUyNWVadkNUWERoRDVhNUZOdDN4cW1QWlFGUEJpb2NmSXF0ejhHZWt1SDJ6R24xMVcwM0RsTlduUFhZYzRoU201ZF94Q3FTYjlOLU5sZVFEUHVQekJyVGpKUHROMFJrQ196WUJKNlFQMDJkQTdzcnJTX0ZOSE5rRTJ0RzhxdmNv?oc=5",
+   "published": "Wed, 23 Dec 2026 22:41:47 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Afghan forces carry out strikes in Pakistan, ministry says",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5",
+   "published": "Wed, 23 Dec 2026 21:46:53 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US, China trade truce lends Christmas lift to stocks",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+   "published": "Thu, 24 Dec 2026 04:48:52 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Wall Street gains, oil dips after US inflation report",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+   "published": "Wed, 23 Dec 2026 21:43:38 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Europe bets on factory know-how in AI robot race against US, China",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
+   "published": "Wed, 23 Dec 2026 17:16:50 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US-China trade truce gives stocks Christmas lift",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+   "published": "Thu, 24 Dec 2026 08:57:22 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+   "published": "Thu, 24 Dec 2026 03:08:34 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Canada says Russian drone strike damaged diplomatic accommodation in Kyiv",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnRvZ0g5TUt1bHpPUFRsLW5uMEFWby1nV2liZ1FPOGhSN2JZdVVTeW4tR3I5ZEpReC1QUUR3QTY3SU9nWHJ5dlFVcTVERDNLWElYalc1YmRBTU12QUVfRXIzVFJYR19uMmhHblFjcHZ4Q01PMklBREtjMjI2NnhsMGpCYkc5Q2V0V3FyX1A3YWdSd1JNb0RCMGh4OEdTeWtmMks0eWxONVFmUE51bkkwNTVEaVU5eGxqaVNGbWl3?oc=5",
+   "published": "Wed, 23 Dec 2026 17:08:31 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
+   "published": "Thu, 24 Dec 2026 00:08:37 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US new home sales drop to more than four-year low in November",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNk5FMnhOMTNuZ2V1UDBOTlN2ZWktWVlQNUswaElEVDUwa09tQ1ExNW1vS1FLWEdFWGJFU3hJVzhOZjcxb3o0UThIQzM1UXE1NUFVaktXN3hfUjdDdW8ybFA1YVdrX3R4UVdaQkgyamdmWWVjSmtKZktmcTlYdnZ4SDNWRzdTOG1haXZxNk1ieFdvZEF0enIzQUx5bUpzRDhrVkE?oc=5",
+   "published": "Wed, 23 Dec 2026 15:51:44 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
    "summary": "",
