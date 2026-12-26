@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-26 03:51:42",
+ "updated_at": "2026-12-26 08:02:01",
  "window_hours": 48,
  "family": "international",
- "total": 204,
+ "total": 220,
  "items": [
   {
    "source": "BBC",
@@ -2041,6 +2041,166 @@
    "published": "Thu, 24 Dec 2026 20:52:38 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 25 Dec 2026 23:21:36 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Image source, AFP via Getty Images Image caption, The truce was the first of three which are meant to take effect over the next two weeks By Raffi Berg   and   Jaroslav Lukiv Published 25 December 2026 Russia launched a ballistic missile attack on Ukraine a li",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+   "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 25 Dec 2026 00:02:53 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Published 24 December 2026 Updated 25 December 2026 By John Simpson World affairs editor If there's one overriding thing I've learned during the 60 years I've been covering international affairs for the BBC, it's not to assume that tomorrow will necessarily be",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "published": "Fri, 25 Dec 2026 22:54:57 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Jane Clinton Fri 25 Dec 2026 17.54 EST Last modified on Fri 25 Dec 2026 18.04 EST Share Prefer the Guardian on Google Nato has said it will continue",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+   "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+   "published": "Fri, 25 Dec 2026 23:55:27 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 23:50:58 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "This is the first time since 2019 that Northern Cyprus’s president and prime minister are aligned on reunification. Listen Listen (2 mins) Save Share Pro-unification parties agree to form Northern Cyprus government on social media share-nodes Share facebook x",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "AI Disaster Deadlines",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 23:31:32 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Four powerful people put a date on an AI disaster, all within two weeks. They agree something is coming, but not what or when. Al Jazeera’s Basel Ghazoghli checks what is actually on the record, and asks if these deadlines are a warning or a sales pitch. Publi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+   "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 23:08:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Sao Paulo, the country’s most populous city, is also under heat alert, recording the highest temperature in three years. Listen Listen (3 mins) Save Share Brazil swelters on Christmas Day as Rio hits its highest heat alert on social media share-nodes Share fac",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 22:13:39 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Iran’s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action. Listen Listen (7 mins) Save Share Iran threatens US AI infrastructure if war resumes. What is at stake? on social media share-nodes Share facebo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 21:58:09 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Imtiaz Gul of the Center for Research and Security Studies says Pakistan shutting down Al Jazeera’s Islamabad bureau ‘raises questions about how it deals with foreign media’. Published On 25 Dec 2026 25 Dec 2026 Save Share Analyst criticises closure of Al Jaze",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "UK homeless remain on streets despite PM’s festive pledge",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 20:56:10 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "People are still sleeping rough in central Manchester despite Prime Minister Andy Burnham’s pledge to offer everyone on the streets in England a route off them by Christmas Day. Published On 25 Dec 2026 25 Dec 2026 Save Share UK homeless remain on streets desp",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 20:51:52 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo. Local volunteers say the gesture offered support to families facing an outbreak that has killed more than 6,800 people and infected over 13,500 across the country. Published",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 20:18:38 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities, but residents in Kyiv say they remain wary as the ceasefire is due to end. Along the front line, reported violations and civilian injuries underline the uncertainty. Al Jazeera’",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 20:12:52 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions. Listen Listen (7 mins) Save Share As Trump again threatens Iran, what are the war’s prospects in 2027? on social media share-nodes Share facebook x",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 19:45:43 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "CCTV footage shows 15 police officers and security personnel taking part in the closure of Al Jazeera’s Islamabad bureau. Al Jazeera strongly condemns the move as an escalation against press freedom, following disruptions to its broadcasts and website since De",
+   "summary_status": "ok"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+   "published": "Fri, 25 Dec 2026 21:18:05 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US rare earth miners rally after Reuters report on China export curbs",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS21PdS0zUDRIelFtYjdkTHN3eWhfT09qVTc5SmJiNzNRS2tYbjI4cnpZUUg3NWpNVXcxb1JrQW1tN1hEdFA2dDZfUlFpMDdYOTZVUmt3TkJMbzV6VzVFd2dPZGN6MGpncGpwc3BtWFZRTkZjWDdKYUNOUTFMNWR1VlBwN0NFYjdEbnFXRm5yWE1tQmZhRlVBaTN2anpPVGJuNElBVlQzTkNfem9EVER3STdBeDc?oc=5",
+   "published": "Wed, 23 Dec 2026 18:44:44 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
   }
