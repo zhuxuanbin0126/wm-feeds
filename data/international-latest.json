@@ -1,1699 +1,9 @@
 {
- "updated_at": "2026-12-26 21:08:50",
+ "updated_at": "2026-12-27 02:06:35",
  "window_hours": 48,
  "family": "international",
- "total": 302,
+ "total": 162,
  "items": [
-  {
-   "source": "BBC",
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 15:31:12 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Reuters Image caption, Emergency services launched a search operation at the scene following the attack By Joe Coughlan Published 3 hours ago A suicide bombing at a funeral in northwest Pakistan has killed at least 19 people and wounded more than",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Belgium's king uses Christmas message to call for end to political crisis",
-   "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 16:58:08 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Photonews via Getty Images Image caption, King Philippe recorded his Christmas message at Laeken Castle By Tinshui Yeung Published 1 hour ago Belgium's King Philippe has called for a swift end to the country's political crisis in his Christmas Ev",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 16:40:54 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Getty Images By Imran Rahman-Jones Technology reporter Published 24 December 2026, 12:32 GMT Updated 2 hours ago Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled. The tech giant was \"responsible for offer",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-   "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 14:22:48 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, NASA/CXC/SAO/B Meincke/L Frattare Image caption, The cosmic formation is shown in \"false colour\", which helps scientists map invisible wavelengths By Angus Thompson Published 4 hours ago Nasa has leaned into the festive spirit by sharing an image",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Australian mainland set for first white Christmas in 20 years",
-   "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 11:29:05 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, 'Absolutely dumping': Australians revel in rare Christmas snowfall By Raffi Berg Published 7 hours ago A rare late-December snowfall in parts of sout",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-   "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 12:35:23 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Rutendo Matinyarare Image caption, Rutendo Matinyarare, 40, lived in South Africa with his family before his death By Ondiro Oganga Published 6 hours ago South African police have launched a double murder inquiry after prominent Zimbabwean politi",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-   "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 18:08:52 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Where's Santa? Follow his sleigh with US military's annual tracker Close With Christmas approaching, people can track Santa's progress around the globe with North Am",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-   "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 17:33:06 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played 'Absolutely dumping': Australians revel in rare Christmas snowfall Close Australia's Snowy Mountains has experienced an extremely rare summer snowfall on Christmas E",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Why talk of US military action against Cuba is growing",
-   "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 15:55:15 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Why talk of US military action against Cuba is growing Close The Trump administration has repeatedly suggested the possibility of military action to topple the commu",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-   "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 12:22:55 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire Close A two-day Christmas ceasefire between Russia and Ukraine appears to be holding after co",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-   "published": "Thu, 24 Dec 2026 15:23:55 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked Tiago Rogero South America correspondent Thu 24 Dec 2026 10.23 EST First published on Thu 24 Dec 2026 07.13 EST Share Prefer the Guardian on Google O",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-   "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-   "published": "Thu, 24 Dec 2026 14:00:27 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast Josh Taylor Technology reporter Thu 24 Dec 2026 09.00 EST Last modified",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
-   "link": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
-   "published": "Thu, 24 Dec 2026 14:00:26 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email , free app or daily news podcast Luca Ittimani Thu 24 Dec 2026",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-   "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-   "published": "Thu, 24 Dec 2026 14:01:14 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ Associated Press Thu 24 Dec 2026 09.01 EST Last modified on Thu 24 Dec 2026 09.55 EST Share Prefer the Guardian on Google A Dutch court on Thursday",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
-   "link": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
-   "published": "Thu, 24 Dec 2026 11:45:47 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Linda Geddes Thu 24 Dec 2026 06.45 EST Last modified on Thu 24 Dec 2026 06.47 EST Share Prefer the Guardian on Google L emmings",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Several UK festive swims cancelled over new water safety guidelines",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-   "published": "Thu, 24 Dec 2026 18:29:53 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Press Association Thu 24 Dec 2026 13.29 EST Last modified on Thu 24 Dec 2026 13.39 EST Share Prefer the Guardian on Google Several festive swims have been can",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Planned strike by tube workers on New Year’s Eve called off",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
-   "published": "Thu, 24 Dec 2026 18:16:54 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Union says it has secured ‘sufficient concessions’ from TfL amid dispute over a former worker’s dismissal Priya Bharadia Thu 24 Dec 2026 13.16 EST Last modified on Thu 24 Dec 2026 13.41 EST Share Prefer the Guardian on Google A planned strike by London Undergr",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-   "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-   "published": "Thu, 24 Dec 2026 17:00:28 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Ian Sample Science editor Thu 24 Dec 2026 12.00 EST Share Prefer the Guardian on Google Britain’s leading mental health cha",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
-   "link": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
-   "published": "Thu, 24 Dec 2026 16:00:27 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Ben Quinn Political correspondent Thu 24 Dec 2026 11.00 EST Last modified on Thu 24 Dec 2026 12.53 EST Share Prefer the Guardian on Google Refo",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "If the Commonwealth must change to survive, what could it become?",
-   "link": "https://www.theguardian.com/world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become",
-   "published": "Thu, 24 Dec 2026 15:00:27 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Visions for the future of the institution range from a shining example of reparative justice to an opportunity for shared buying power Aamna Mohdin Community affairs correspondent Thu 24 Dec 2026 10.00 EST Last modified on Thu 24 Dec 2026 10.02 EST Share Prefe",
-   "summary_status": "ok"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-   "published": "Thu, 24 Dec 2026 18:10:23 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-   "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-   "published": "Thu, 24 Dec 2026 14:43:45 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-   "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-   "published": "Thu, 24 Dec 2026 17:44:40 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
-   "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
-   "published": "Thu, 24 Dec 2026 13:11:49 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "The Big Climate Stories You May Have Missed",
-   "link": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
-   "published": "Thu, 24 Dec 2026 17:27:06 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-   "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 18:38:02 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Lebanese Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched. Listen Listen (3 mins) Save Share Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters on social media share-nodes Share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-   "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 18:01:52 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict. Listen Listen (4 mins) Save Share Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border on social media share-nodes Share facebook x",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
-   "link": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 17:56:22 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Sri Lanka stumble in pursuit of India’s 191-8 in second T20, as Tharindu and Kishan hit fifties respectively. Listen Listen (2 mins) Save Share Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0 on social media share-nodes Share facebook",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Yemen’s children take on the burden of feeding families as war rages",
-   "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 17:38:04 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Yemen’s war and economic struggles drive children into labour markets, becoming lifelines for their families. Listen Listen (6 mins) Save Share Yemen’s children take on the burden of feeding families as war rages on social media share-nodes Share facebook x wh",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-   "link": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 17:21:51 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial. Listen Listen (2 mins) Save Share Manchester United need ‘warriors’ in January transfer window: Pochettino on social media share-nodes Sha",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-   "link": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 17:00:29 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Meta says it will appeal after court finds smart glasses enable covert filming. Listen Listen (3 mins) Save Share Dutch court orders Meta to halt sales of smart glasses over privacy fears on social media share-nodes Share facebook x whatsapp-stroke copylink go",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
-   "link": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 16:57:21 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Addis Ababa accuses Cairo of blocking international funding for over 20 water projects, including Africa’s biggest hydroelectric plant. Listen Listen (6 mins) Save Share Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects? on social media share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 16:36:17 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in the flooded San Lorenzo de Luriacani gold mine. One miner died. Heavy rains tied to a record El Nino triggered the flooding, which has killed at least seven people across nort",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Two Indian crew missing after tankers struck off Oman coast",
-   "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 16:04:11 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Iran’s military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday. Listen Listen (2 mins) Save Share Two Indian crew missing after tankers struck off Oman coast on social media share-nodes Share facebook x whatsapp-str",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 15:55:10 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace while addressing the genocide in Gaza and restrictions in the occupied West Bank, ahead of Christmas celebrations in Bethlehem. Published On 24 Dec 2026 24 Dec 2026 Save Share Jerusa",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-   "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 15:00:34 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Syria’s Internal Security Forces say blast took place ‘in a taxi’ in the Mezzeh district. Listen Listen (3 mins) Save Share Three killed, seven injured in car explosion in Syria’s Damascus on social media share-nodes Share facebook x whatsapp-stroke copylink g",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
-   "link": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 14:47:19 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings. Listen Listen (5 mins) Save Share Man City, Arsenal footballers top list of most matches and minutes in 2026 on social media share-nodes Share facebook",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-   "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 14:39:19 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems. Listen Listen (7 mins) Save Share Turkiye drops S-400s for F-35s: Is Russia losing the global arms market? on social media share-nodes Share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-   "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 14:36:36 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against its peaceful use policy. Listen Listen (5 mins) Save Share Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract? on social media share-nodes",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 14:19:26 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "In an exclusive interview with Al Jazeera’s Marah Rayan, Africa CDC Director General Jean Kaseya says ongoing fighting between government forces and armed groups in eastern DRC is making it difficult to contain Ebola, warning that the outbreak could spread bey",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-   "link": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 13:54:46 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen ties with Washington risks turning Iraq into a more direct battleground in the war. Listen Listen (8 mins) Save Share From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq on socia",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-   "link": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 13:35:54 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who is due to lead Midnight Mass. Listen Listen (4 mins) Save Share Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations on social media share-nodes Share fa",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 13:24:29 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The imam who went viral for holding a rifle as he delivered a sermon in Baltimore tells Al Jazeera it’s the reality that Muslims face in the US. Imam Mustafa Brent highlighted how the killing of David Alston at a Milwaukee mosque earlier this month prompted th",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Huge fire rips through hundreds of homes in Cape Town",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 13:18:14 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "A massive fire has torn through an informal settlement in Cape Town, South Africa, destroying hundreds of homes and displacing residents. Published On 24 Dec 2026 24 Dec 2026 Save Share Huge fire rips through hundreds of homes in Cape Town on social media shar",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-   "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 13:00:19 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu. Listen Listen (7 mins) Save Share ‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot on social media share-nodes Share facebook x whatsapp-stroke co",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "How advertising and commerce shaped Christmas traditions",
-   "link": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 12:58:09 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless. Listen Listen (4 mins) Save Share How advertising and commerce shaped Christmas traditions on social media share-nodes Share facebook x whatsapp-stroke copyli",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 12:00:14 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance, amid worsening violence in the Sahel. They also announced a framework for engagement with ECOWAS, nearly two years after the three countries left",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
-   "link": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 11:49:04 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Boston Celtics beat Portland Trail Blazers in OT, as Neemias Queta stars; Atlanta Hawks and San Antonio Spurs also win. Listen Listen (11 mins) Save Share Celtics rally past Blazers in OT for 10th NBA win in a row on social media share-nodes Share facebook x w",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Turkiye begins transfer of Russian S-400 missile systems",
-   "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 11:43:44 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Ankara says the process of lifting US sanctions can take place once the transfer is completed. Listen Listen (2 mins) Save Share Turkiye begins transfer of Russian S-400 missile systems on social media share-nodes Share facebook x whatsapp-stroke copylink goog",
-   "summary_status": "ok"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "In south Lebanon, Santa arrives in a tank",
-   "link": "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
-   "published": "Thu, 24 Dec 2026 16:26:43 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "U.S. and Brazil end diplomatic standoff with deal on ambassador visas",
-   "link": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/",
-   "published": "Thu, 24 Dec 2026 15:47:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
-   "link": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/",
-   "published": "Thu, 24 Dec 2026 15:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Italian authorities say U.S. farm bill allows food identity theft",
-   "link": "https://www.washingtonpost.com/world/2026/12/24/italian-authorities-say-us-farm-bill-allows-food-identity-theft/",
-   "published": "Thu, 24 Dec 2026 14:15:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "U.K. expands list of military sites designated as no-drone zones",
-   "link": "https://www.washingtonpost.com/world/2026/12/24/uk-expands-list-military-sites-designated-no-drone-zones/",
-   "published": "Thu, 24 Dec 2026 12:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Ownership of logistics firm Access World reverts to Glencore, sources say",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3BXWU56ZVdOd0tXN3BUUldUZFpyZzdZOVhhcE5YOHg1RGtMc2RkTXhqLU11bTktRDZMQmE4akNUTWIwbkRFVzZTekRzSHJ0RWh2UmppWmhudklwY1ByQ1RCMGRtYmZrcjRjc3dJTVJweEpYaUNjZUZBUkI5WFdqUUoxMExHbzI3Ujc3MnF1bEJCdG9QdzZZcV9oQ1UxejhjYmQ3bkp5dlJfenpaNlhOdnJBaWhWMW93RmJmYUotdw?oc=5",
-   "published": "Thu, 24 Dec 2026 16:49:51 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
-   "published": "Thu, 24 Dec 2026 15:52:35 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-   "published": "Thu, 24 Dec 2026 18:02:45 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Trump lauds Clint Eastwood's conservative politics after actor's death",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTBpWWQ3X01OQ2FqRE40V1ZBT2U2bTIzU19QS1dZMk1mVzYyRENscnFoRWVnaHp3cXRLX3hUNVhGd05TNWNjNHBadzUycExxMXplbHBRVXMyRGt6QjMwZmM0VVI4cldrclQyTzdrSjNEQTE2aE9xd05hdW9uWlB1cnkyazFCU0NXWVVqU1NISW1GZVpQUkRHQkN2blhOS005YW1VeHpVazZjYi14M0IxNk1DVQ?oc=5",
-   "published": "Wed, 23 Dec 2026 16:05:37 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-   "published": "Thu, 24 Dec 2026 17:50:49 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
-   "published": "Thu, 24 Dec 2026 15:31:32 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "BBC",
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 20:56:02 GMT",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, 'The silence frightens us': Ceasefire calm unsettles residents of front-line Ukrainian city By Paul Adams Diplomatic correspondent ,  Reporting from",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 23:14:29 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Getty Images Image caption, Streets flood in the Howard Beach neighbourhood of New York City. By Kayla Epstein Published 24 December 2026, 21:22 GMT Updated 6 minutes ago Winter storms across the US are wreaking havoc on holiday travel as thousan",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 19:16:27 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Getty Images By Ana Faguy   and   Nardine Saad Published 4 hours ago Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banki",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-   "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 20:54:43 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Nasa: Christmas Eve spacewalk crew ran into \"repeated issues\" By Nardine Saad Published 2 hours ago A Christmas Eve spacewalk meant to replace a faul",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-   "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-   "published": "Thu, 24 Dec 2026 19:53:56 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played 'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians Close The BBC has visited the city of Sumy as an uneasy calm settles over Ukraine o",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-   "published": "Wed, 23 Dec 2026 13:35:13 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 Associated Press Wed 23 Dec 2026 08.35 EST Last modified on Wed 23 Dec 2026 12.00 EST Share Prefer the Guardian on Google The US military said",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
-   "published": "Thu, 24 Dec 2026 20:47:19 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Man declared dead at scene of collision in Hayes Lane, Bromley Priya Bharadia Thu 24 Dec 2026 15.47 EST Last modified on Thu 24 Dec 2026 16.29 EST Share Prefer the Guardian on Google An 18-year-old man has died after being hit by a police car in south London,",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
-   "published": "Thu, 24 Dec 2026 18:55:36 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash Priya Bharadia Thu 24 Dec 2026 13.55 EST Last modified on Thu 24 Dec 2026 14.01 EST Share Prefer the Guardian on Google A 19-year-old man has been arr",
-   "summary_status": "ok"
-  },
-  {
-   "source": "纽约时报",
-   "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
-   "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-   "published": "Wed, 23 Dec 2026 15:47:29 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
-   "link": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
-   "published": "Wed, 23 Dec 2026 18:31:57 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
-   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
-   "published": "Wed, 23 Dec 2026 10:19:19 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
-   "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
-   "published": "Tue, 22 Dec 2026 18:08:41 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "What’s behind the $1 trillion US holiday shopping spree?",
-   "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 22:08:21 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "US holiday spending surges to record high despite persistent concerns about affordability and inflation. Listen Listen (6 mins) Save Share What’s behind the $1 trillion US holiday shopping spree? on social media share-nodes Share facebook x whatsapp-stroke cop",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 21:29:16 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The top ten contributors to UN peacekeeping missions are all countries from the Global South. Al Jazeera’s Ahmed Ghoneim explains who funds these missions and who bears the human cost. Published On 24 Dec 2026 24 Dec 2026 Save Share The UN’s blue helmets: Who",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 20:30:39 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Palestinians mark a muted Christmas Eve under occupation. An Israeli strike kills two parents in Khan Younis. And chaos erupts in Israel’s Knesset as Ahmad Tibi is approved to chair its health committee. Al Jazeera’s Nour Hegazy has the latest. Published On 24",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-   "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 20:24:59 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide. Listen Listen (4 mins) Save Share Raging storm leaves more than 250,000 US homes powerless before Christmas on social media share-nodes Sha",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 20:19:29 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Zelenskyy and EU call for short pauses to become long-term peace. Read more European Union leaders back Ukrainian calls to extend the temporary holiday ceasefires with Russia. But there’s little sign of Europe’s worst conflict since World War II ending anytime",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 19:52:23 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem as marching bands with drums and bagpipes parade through the occupied West Bank. Published On 24 Dec 2026 24 Dec 2026 Save Share Al Jazeera reporter shares Christmas Eve in her ho",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-   "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 19:36:19 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Iraqi army reports ‘explosion’ in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed. Listen Listen (2 mins) Save Share Explosions rock former Kataib Hezbollah stronghold in Iraq on social media share-nodes Share facebook x whatsapp-stro",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Three killed, several injured in Damascus taxi explosion",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 19:28:18 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint in a neighbourhood that is home to embassies and UN offices in Syria’s capital, Damascus. Authorities have launched an investigation into the incident. P",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-   "link": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 19:17:56 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFOs. Listen Listen (7 mins) Save Share UFO transparency or political distraction? Critics doubt Trump’s disclosure on social media share-nodes Share faceboo",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
-   "link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 18:51:14 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems. Listen Listen (3 mins) Save Share Astronauts spacewalk to fix International Space Station cooling equipment on social media share-nodes Sha",
-   "summary_status": "ok"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-   "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "published": "Thu, 24 Dec 2026 19:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "China launches maritime enforcement east of Taiwan",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
-   "published": "Thu, 24 Dec 2026 16:41:42 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "published": "Thu, 24 Dec 2026 21:50:57 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Smart glasses face growing global privacy pushback",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaG9GaDU1NjBVbUg1TXM4STZnbE9LRkJZb05SWUpFelNUZUFMcS1TdkxEbWE4OU1CQUh6V1FsTlJyZnRzSUE3cWZHMzQwMFJKaC1wTHpmRDhPV3BwSDhwZWd0enVRZXFxNWRpTEVGVDY0OXZOaG91ME9RSEZOSUxfdVJwMDluVDYyOGxPQ3NPQ2RiNUFocmFR?oc=5",
-   "published": "Wed, 23 Dec 2026 13:59:00 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "BBC",
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "published": "Fri, 25 Dec 2026 05:56:40 GMT",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Image source, Reuters By Jaroslav Lukiv Published 25 December 2026, 03:16 GMT Updated 6 minutes ago Pope Leo XIV has prayed for the \"peace of Christmas\" all over the world, as he led a Christmas Eve Mass in the Vatican. \"May this peace of Christmas grow and sp",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-   "published": "Fri, 25 Dec 2026 00:22:28 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image caption, Nasima Khatun (L) and Mehraj Bappy (C) say they do not think it is the right time for Sheikh Hasina to return to Bangladesh, while Fariha Rahman says she is not particularly worried By Sanjana Chowdhury Reporting from Dhaka Published 5 hours ago",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-   "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-   "published": "Fri, 25 Dec 2026 05:00:46 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 Chris Baraniuk Fri 25 Dec 2026 00.00 EST Last modified on Fri 25 Dec 2026 00.02 EST Share Prefer the Guardian on Google In one picture, the dusk",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
-   "published": "Fri, 25 Dec 2026 05:24:13 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast Kat Wong Fri 25 Dec 2026 00.24 EST Last modified on Fri 25 Dec 2026",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-   "published": "Fri, 25 Dec 2026 04:15:30 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Ben Smee Thu 24 Dec 2026 23.15 EST First published on Thu 24 Dec 2026 1",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-   "published": "Fri, 25 Dec 2026 02:23:50 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email , free app or daily news podcast Ben Smee Thu 24 Dec 2026 21.23 EST First published on Thu 24 Dec 2026 20.24 EST Share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-   "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
-   "published": "Fri, 25 Dec 2026 05:00:43 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Hannah Ellis-Petersen in Delhi and Gaurav Pokharel in Devighat Fri 25 Dec 2026 00.00 EST Share Prefer the Guardian on Google T housand",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-   "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-   "published": "Fri, 25 Dec 2026 05:00:45 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Rowena Mason Whitehall editor Fri 25 Dec 2026 00.00 EST Last modified on Fri 25 Dec 2026 00.02 EST Share Prefer the Guardian on Google Whitehall needs",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Kate says need for connection ‘never greater’ in Christmas message",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
-   "published": "Thu, 24 Dec 2026 23:31:04 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Princess of Wales hails ‘greatest gift’ of supporting others during television broadcast of her annual carol service Press Association Thu 24 Dec 2026 18.31 EST Last modified on Thu 24 Dec 2026 18.54 EST Share Prefer the Guardian on Google The Princess of Wale",
-   "summary_status": "ok"
-  },
-  {
-   "source": "纽约时报",
-   "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-   "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-   "published": "Fri, 25 Dec 2026 05:01:31 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-   "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-   "published": "Fri, 25 Dec 2026 05:01:28 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "At a Mass Burial Site in Nepal, Some Families are Finding Closure",
-   "link": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html",
-   "published": "Fri, 25 Dec 2026 05:01:24 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
-   "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-   "published": "Fri, 25 Dec 2026 05:01:20 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
-   "link": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
-   "published": "Fri, 25 Dec 2026 05:01:17 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Photos: Christmas Celebrations Around the World",
-   "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-   "published": "Fri, 25 Dec 2026 05:01:08 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "What Nepal’s Flood Survivors Need to Rebuild",
-   "link": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
-   "published": "Fri, 25 Dec 2026 05:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Pope Calls for Peace During Christmas Eve Mass",
-   "link": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
-   "published": "Fri, 25 Dec 2026 01:34:37 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "A Ukrainian soldier prays for peace on Christmas",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 05:47:58 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "A 37-year-old Ukrainian soldier with the callsign “Loki” says his greatest Christmas wish is for the war to end so he can return to his wife and child. Published On 25 Dec 2026 25 Dec 2026 Save Share A Ukrainian soldier prays for peace on Christmas on social m",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
-   "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 05:28:55 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Scattered congregations make it hard for Christians returning to Sudan’s capital to worship together again. Listen Listen (6 mins) Save Share Khartoum’s Christians look to church for hope after years of Sudan war on social media share-nodes Share facebook x wh",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-   "link": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 04:58:44 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says. Listen Listen (5 mins) Save Share OpenAI reveals details about ‘wedding’ organised by its AI agents on social media share-nodes Share facebook x whatsapp-stroke copylink g",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-   "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 04:52:42 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Beijing’s embassy warns of ‘resolute countermeasures’ as Trump says he will sign a bill curbing AI chip sales to China. Listen Listen (3 mins) Save Share China accuses US of ‘weaponising’ trade as Trump to sign chip export bill on social media share-nodes Shar",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Christmas Eve flooding hits California’s Bay Area",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 04:23:51 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings. Published On 25 Dec 2026 25 Dec 2026 Save Share Christmas Eve flooding hits California’s Bay Area on social media share-nodes Share facebo",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
-   "link": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 04:16:29 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Cuba denounces Trinidad’s decision to downgrade ties, calling it ‘total submission’ to US policy. Listen Listen (2 mins) Save Share Trinidad and Tobago downgrades ties with Cuba as US tensions mount on social media share-nodes Share facebook x whatsapp-stroke",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 03:58:01 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "US President Donald Trump says he has spoken with Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin about a holiday ceasefire, expressing hope it will hold. Published On 25 Dec 2026 25 Dec 2026 Save Share Trump welcomes Russia-Ukrain",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 03:45:37 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Cars were swept away by floodwaters in DR Congo’s capital, Kinshasa, on Wednesday, as torrential rains triggered widespread flooding. At least 115 people have been killed, including 81 on Wednesday and Thursday alone. Published On 25 Dec 2026 25 Dec 2026 Save",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-   "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 03:31:33 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding. Listen Listen (2 mins) Save Share Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households on social media share-nodes Share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-   "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 03:07:41 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump’s 20-point plan for Gaza. Listen Listen (4 mins) Save Share Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel on social media share-nodes Share facebook x wh",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 02:37:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Over a thousand people blocked entrances to the Israeli city of Taybeh on Thursday after a right-wing protest was allegedly planned outside the home of Arab Knesset member Ahmad Tibi. An Israeli right-wing activist attributed to organising the protest has deni",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 02:30:55 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence and crashing into another vehicle during a snowstorm in North Bend, Washington State. Published On 25 Dec 2026 25 Dec 2026 Save Share ‘You’ve arrested",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Can Libya overcome its divisions and build a unified army?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 02:30:16 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Saddam Haftar’s appointment raises new questions about Washington’s push to unite the country’s rival forces. Listen Listen (9 mins) Save Share Libya’s military unification plan faces test amid political divisions on social media share-nodes Share facebook x w",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Gaza’s Christians mark fourth Christmas amid genocide",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 01:19:07 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Palestinian Christians gathered at Gaza City’s Holy Family Church for Christmas Eve Mass, praying for peace as the four year long genocide continues despite an October 2025 ceasefire. Published On 25 Dec 2026 25 Dec 2026 Save Share Gaza’s Christians mark fourt",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-   "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 01:15:21 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal. Listen Listen (4 mins) Save Share Libya reopens Tripoli International Airport after 12 years of closure on social media share-nodes Share facebook",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "A Christmas message from the International Space Station",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 00:36:09 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions and sent holiday greetings to Earth in a video released by NASA on Wednesday. Published On 25 Dec 2026 25 Dec 2026 Save Share A Christmas message",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-   "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 00:21:25 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve. Listen Listen (2 mins) Save Share Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’ on social media share-nodes Share facebook x whatsapp-stroke copylink",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 00:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "play video play video Video Duration 02 minutes 17 seconds play-arrow 02:17 Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem By Ahmad Elmouniery , Yashraj Sharma and Mariem Bah Published On 25 Dec 2026 25 Dec 2026 Save Share Iran says 14 vess",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-   "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 23:37:00 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "French President Macron urges Tehran to stop ‘hostile actions’ as Paris blames the IRGC for hacks on supermarket fridges. Listen Listen (2 mins) Save Share In call with Macron, Iranian president rejects cyberattack accusations on social media share-nodes Share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Libya’s eastern commander hands military command to son in succession move",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-   "published": "Thu, 24 Dec 2026 23:28:18 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Eastern Libya’s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar. Libya remains divided between rival eastern and western administrations, with the Tripoli-based parliament rejecting the appointment. Published",
-   "summary_status": "ok"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
-   "published": "Fri, 25 Dec 2026 03:03:01 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "IIHF says Canada free to wear Maple Leaf on World Juniors jerseys",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTTNpN1FXSmJpX0FUd2M2ZkZDTVF6WkpnRXJILURxRWt2YkVtTUVPV01iZWZ3RGduRnNUai1YQktWMkdidUpqc21zRkVQaEVwd3FVSF95V0tHTUlFRVFfNV9IQ3Y1Wm8xSTRWVmZiQi1KRUZpUFFENl8zcEU3WGtnaUxJZzlfd0JKZ1JXLU0tdlM3NVVWUjg2TGJhal9UZnhVUWUyLQ?oc=5",
-   "published": "Wed, 23 Dec 2026 00:40:00 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Kid Rock, golf and a pardon: Trump's clemency skirts rules, even for repeat lawbreaker",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQck1CbVl2SVoydjVPc09WeGVUd080ZmVxUkJtT2F1b216R3QyczRCT1RobWotNFN4RFlGdVVzTTBaQV8tLURJbW82R2pia1BkcTNDcmZDY01QMGpNZjQyOHI0YzI5dE5RckRiTnZKZm9oandCYkJabFNaS3l3dGlIeHYxVWJieU1MN0lWeWxteHItTjQ1U0xHQ1dISmpRVHBMWVdVaTh3RXU4U1oxRTlJOGx6d0VDRWNV?oc=5",
-   "published": "Thu, 24 Dec 2026 18:44:52 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "卫报",
-   "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-   "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-   "published": "Fri, 25 Dec 2026 08:50:57 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave Brendan Wood Fri 25 Dec 2026 03.50 EST Last modified on Fri 25 Dec 2026 04.26 EST Share Prefer the Guardian on Google While north-west Europe experiences one of i",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-   "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-   "published": "Fri, 25 Dec 2026 11:58:39 GMT",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Sam Jones and agencies Fri 25 Dec 2026 06.58 EST Last modified on Fri 25 Dec 2026 07.10 EST Share Prefer the Guardian on Google Russian attacks on U",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-   "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-   "published": "Fri, 25 Dec 2026 08:00:47 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Lauren Almeida Fri 25 Dec 2026 03.00 EST Last modified on Fri 25 Dec 2026 03.02 EST Share Prefer the Guardian on Google Calls to tax the rich ha",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
-   "link": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-   "published": "Fri, 25 Dec 2026 06:00:44 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Andrew Roth in Jerusalem Fri 25 Dec 2026 01.00 EST Last modified on Fri 25 Dec 2026 06.53 EST Share Prefer the Guardian on Google Israel has been engage",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
-   "link": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
-   "published": "Fri, 25 Dec 2026 13:00:54 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week Alexandra Topping Political correspondent Fri 25 Dec 2026 08.00 EST Last modified on Fri 25 Dec 2026 08.30 EST Share Prefer the Guardian on Google",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
-   "published": "Fri, 25 Dec 2026 10:51:45 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "King Charles expected to lead other members ​of the royal family at traditional service in Sandringham Press Association Fri 25 Dec 2026 05.51 EST First published on Fri 25 Dec 2026 05.30 EST Share Prefer the Guardian on Google The queen will miss this year’s",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-   "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-   "published": "Fri, 25 Dec 2026 08:00:47 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Joanna Partridge Fri 25 Dec 2026 03.00 EST Share Prefer the Guardian on Google Britain’s tax authority was owed £27bn in overdue payments this autumn desp",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
-   "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-   "published": "Fri, 25 Dec 2026 06:00:45 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops Robert Booth , UK technology editor Fri 25 Dec 2026 01.00 EST Share Prefer the Guardian on Google If you’re unwrapping a pair of smart glasses thi",
-   "summary_status": "ok"
-  },
-  {
-   "source": "纽约时报",
-   "title": "The Priest Who Became a D.J.",
-   "link": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
-   "published": "Fri, 25 Dec 2026 10:00:11 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
-   "link": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-   "published": "Fri, 25 Dec 2026 06:48:42 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
-   "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-   "published": "Fri, 25 Dec 2026 11:54:42 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
-   "link": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
-   "published": "Fri, 25 Dec 2026 10:01:01 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-   "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-   "published": "Fri, 25 Dec 2026 10:01:22 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Russia says ceasefire holding as both sides report thousands of violations",
-   "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 13:23:27 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of more than 3,000 Christmas truce violations. Listen Listen (2 mins) Save Share Russia says ceasefire holding as both sides report thousands of violations on social media share-nodes Sha",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 12:38:55 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Winter storms threaten holiday celebrations after heavy rain, snow and winds cause flight disruptions and flood roads. Listen Listen (5 mins) Save Share Christmas travel disrupted as storms, floods hit US: What’s the latest? on social media share-nodes Share f",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 12:20:19 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief to avoid deportation from the US after a federal judge blocked the implementation of the policy until January 8. Published On 25 Dec 2026 25 Dec",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-   "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 12:05:58 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Palestinian women who survived deadly Israeli attacks struggle to provide alone for their children alone while also coping with trauma themselves. Listen Listen (5 mins) Save Share Gaza’s widows: Between motherhood, trauma and endless responsibilities on socia",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 12:05:27 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif, followed by drone strikes in Blue Nile state. The escalation threatens key agricultural areas, risks further displacement and could worsen food insecurity across a co",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-   "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 11:32:57 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Gaza’s small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks. Listen Listen (3 mins) Save Share ‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty on social media share-nodes Share fac",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 11:17:31 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Police say 51 Russians associated with the $13bn Rooppur nuclear project have died since its launch in 2017 – three of them this month. Listen Listen (7 mins) Save Share What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant? on social media",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-   "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 10:48:41 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Political tensions mount as authorities reinforce border security and deploy thousands of personnel over possible return of ousted PM from India. Listen Listen (7 mins) Save Share Sandbags and diplomacy: Bangladesh on alert for possible Hasina return on social",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-   "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 10:37:24 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts. Listen Listen (9 mins) Save Share Anger after Israeli officers take selfie with unconscious Palestinian woman on social media share-nodes Share f",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 10:04:12 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Fighting in Gadarif comes a day after Ethiopian PM Abiy Ahmed’s pledge to bar attacks on Sudan from his country. Listen Listen (4 mins) Save Share Sudan says army clashing with RSF fighters who crossed border from Ethiopia on social media share-nodes Share fac",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Israel finds its military most likely killed captive soldier in Gaza",
-   "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 09:54:06 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces. Listen Listen (3 mins) Save Share Israel finds its military most likely killed captive soldier in Gaza on social media share-nodes Share facebook x w",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "The language of Jesus, on the lips of Syria’s children",
-   "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 09:28:42 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive. Children in Maaloula are learning Western Neo-Aramaic, a language once widely spoken throughout the town [Musa Barkil/Al Jazeera] Children in Maaloula are learning W",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Syrians celebrate Christmas amid instability",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 09:00:52 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability as the country continues to grapple with the aftermath of 15-years of civil war, sectarian violence and Israeli invasion. Published On 25 Dec 2026 25 Dec 2026 Save Share Syrians",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 08:54:51 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal. Listen Listen (4 mins) Save Share Trump set to sign bill seeking AI chip curbs on China: What we know on social media share-nodes Share facebook",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 08:49:21 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass, acknowledging the complicated circumstances facing the world while calling for the peace of Christmas to spread and grow. Published On 25 Dec 2026 25 Dec 2026 Save Share Pope Leo XIV",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "A Christmas of grief for Venezuela families six months after earthquake",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 08:46:24 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Six months after twin earthquakes killed thousands in Venezuela, families returned to the ruins of their homes on Christmas Eve to remember loved ones they lost. For many, the holiday is a painful reminder of lives changed forever. Published On 25 Dec 2026 25",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-   "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 08:15:01 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries. By Francisco Cantamutto Fiscal justice advisor at the Center for Economic and Social Rights. Published On 25 Dec 2026 25 Dec 2026 Listen Listen (6",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Christmas is becoming a luxury for too many Africans",
-   "link": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 08:06:18 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones. By Tafi Mhaka Al Jazeera columnist. Published On 25 Dec 2026 25 Dec 2026 Listen Listen (9 mins) Save Share Christmas is becoming a luxury for too man",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-   "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 07:47:58 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent. Listen Listen (2 mins) Save Share Japan boosts five-year spending on US troops to record $10.25bn on social media share-nodes Share facebook x whatsapp-st",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-   "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 07:26:31 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Russia launches large air attacks and a battalion-sized ground assault against Ukraine as its leaders claim gains. Listen Listen (6 mins) Save Share Russia launches blitz on Ukraine before ceasefire, insists it is winning on social media share-nodes Share face",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-   "link": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 07:11:28 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Richarlison, who had six months remaining on his Tottenham contract, was the club’s top scorer last season. Listen Listen (3 mins) Save Share Richarlison leaves Tottenham to join Trabzonspor, links up with Salah on social media share-nodes Share facebook x wha",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-   "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 06:55:02 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon. Listen Listen (2 mins) Save Share Peru landslide death toll climbs to 64 as rescue operations continue on social media share-nodes Share fac",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 06:47:54 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Advanced Nvidia chips have found their way into Iran, despite a US ban on semiconductor sales to Tehran, The New York Times has reported. Listen Listen (6 mins) Save Share Did Iran use smuggled Nvidia chips on its drones to target US bases? on social media sha",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Iraq’s prime minister says army to be deployed across country",
-   "link": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 06:40:04 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Ali al-Zaidi says gov’t working to bring all weapons under state control within six months amid efforts to uphold rule of law. Listen Listen (3 mins) Save Share Iraq’s prime minister says army to be deployed across country on social media share-nodes Share fac",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
-   "link": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 06:37:03 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne. Listen Listen (3 mins) Save Share Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand on social media share-nodes Share facebook x wh",
-   "summary_status": "ok"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Celebrating Christmas in the Holy Land, in a church scarred by arson",
-   "link": "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/",
-   "published": "Fri, 25 Dec 2026 08:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeG1idHlVVFZBYkJxeGFlanh4R0lYdTM4OUk5WFUtVW9tV0RLNWtUdDBPRVZlcl9SM19CV1NWcnpWSm41c2sxZk1tamktaGw0WTIwTzRyX192SkVQNy13Ujl5YlYtWFR4bDhtdjVvbWJaTHBIemNLcUl4V3h4MXR5QjFLVmplZ0dJWVYzSHRnUnRUbjJRQnpyWVIzUG5kYlhMTW02YVgtcGkyZmpFZHM4?oc=5",
-   "published": "Thu, 24 Dec 2026 09:17:09 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkhheW93cDJ5MEZyRVA2TVRRRndNV2w0emd2UldJdTR2RnZCeXFvZjJ4NHFnMUYwNUd6aHRselhib2VNQjRvX1ZfRFRKeUdmR2w4T3NQZldWVFpjMGNMMUI2dDl6LUM4elRXQUJITy0xNFlNd2VuYW5VNVdiUXB4TUdSY3JCSXh0bnBBZ0NvTzVGeWFIWVFfcUtFeDNfM2hFNFV3bE41MFdkeGYtTDA5Zy1qbw?oc=5",
-   "published": "Fri, 25 Dec 2026 07:35:36 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Malaysia's UMNO rejects king's call to keep ministers in office",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3RlM3UtOXIxbEFUUlFtTzkzVVZ0YWZ3Sms0T1l4M09HUmdfR19NTy1PVDBXaWhXN0FrLUVwWTZhZUpsNkVlY1NuVHJvb2FfbVhaSUFTY29pX19GcmtNQk12MTVpVWIzUVZhdlIxU3c5WTdtNXdoSjZtb1VGWmNkaGNRZlZDX1h6VGthTDJIcFQ0bWNFa3V4MUtIZHFLOTlaQUUzUjJJSEp6U1VqdXREZlVnUXlnNGE4ZEFVX2pn?oc=5",
-   "published": "Thu, 24 Dec 2026 09:39:56 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Fortescue ends China talks, flags stockpile build as H1 sales trail shipments",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTlpCYm52RVJpb3hrOXNic3BJLUxPOVRvWFVNa2h1M2VZOGgxQnF4QV8zS2hEVF9mUmNEbkJoNzRhTERYYjNhZjR4eWFtWUg0SC1nRE1mS3JJa3ZVeGg3YlprdHFfX28wZ2pmWkNSMHJULXJNVFpJY2pNYjVBcmlOdXc2a283dFBTcEo1T25vcExlNGhlcFViU04tYXBKdngwOVFNalE4eW5qbVFBU2FpQnNjZW9yeUtVYmczV1VJbGF6SjBrQkE?oc=5",
-   "published": "Wed, 23 Dec 2026 22:47:00 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
   {
    "source": "BBC",
    "title": "China warns of global economic chaos over US chip law",
@@ -3019,6 +1329,296 @@
    "title": "China's central bank vows to maintain financial market stability",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
    "published": "Fri, 25 Dec 2026 11:06:20 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Image source, EPA-EFE/REX/Shutterstock Image caption, Finland's Defence Minister Antti Hakkanen said an investigation has been launched By Joe Inwood World News Correspondent Published 26 December 2026, 13:21 GMT Updated 1 hour ago Finland has accused a Russia",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 26 Dec 2026 16:14:23 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, EPA Image caption, Sheikh Hasina denies the charges against her and has repeatedly said she intends to return to Bangladesh By Mizanur Khan   and   Qadir Kallol ,  Reporting from Bangladesh Published 1 hour ago Thousands of supporters of ousted f",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+   "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 26 Dec 2026 00:02:20 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images Image caption, The reality dating-show sees if people can fall in love before ever seeing each other, with the South African version having an added element involving traditional bride price negotiations By Basma El Atti Published 26",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
+   "published": "Sat, 26 Dec 2026 15:00:25 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream Daniel Boffey Chief reporter Sat 26 Dec 2026 10.00 EST Last modified on Sat 26 Dec 2026 10.20 EST Share Pref",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+   "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+   "published": "Sat, 26 Dec 2026 16:23:08 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city William Christou Sat 26 Dec 2026 11.23 EST First published on Sat 26 Dec 2026 11.22 EST Share Prefer the Guardian on Google A Houthi drone strik",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+   "published": "Sat, 26 Dec 2026 16:44:55 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Priya Bharadia Sat 26 Dec 2026 11.44 EST Last modified on Sat 26 Dec 2026 12.38 EST Share Prefer the Guardian on Google Animal rights",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "King Charles wins Christmas Day TV ratings battle",
+   "link": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
+   "published": "Sat, 26 Dec 2026 15:41:59 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Address to the nation was most watched programme, beating Michael McIntyre and Emma Willis to top spot Sat 26 Dec 2026 10.41 EST First published on Sat 26 Dec 2026 09.39 EST Share Prefer the Guardian on Google King Charles has narrowly won the Christmas Day TV",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
+   "published": "Sat, 26 Dec 2026 14:03:37 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Allegations of sexual assaults and indecent exposure said to have taken place on London’s rail and bus networks Sammy Gecsoyler and agencies Sat 26 Dec 2026 09.03 EST First published on Sat 26 Dec 2026 08.48 EST Share Prefer the Guardian on Google Police are i",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+   "published": "Sat, 26 Dec 2026 16:53:01 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Peruvians fight on Christmas Day to settle disputes",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 17:24:30 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy in Arequipa on Christmas Day with voluntary, refereed fights to settle disputes before reconciling with a hug. The annual bouts are accompanied by Huaylia, a traditional Andean music and dance celeb",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 17:05:04 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "CCTV captures the moment when a landslide crashed down a hillside in Indonesia on Christmas Day. Published On 26 Dec 2026 26 Dec 2026 Save Share Moment landslide crashes down an Indonesian hillside on Christmas Day on social media share-nodes Share facebook x",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 16:55:29 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said. The latest incident brings to five the number of tankers that have caught fire after colliding with naval mines in the strategic waterway in the past two days. Publ",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+   "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 16:39:26 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "President Trump’s escalating pressure on Havana has raised fears of another US military intervention in Latin America. Listen Listen (5 mins) Save Share US lawmakers increasingly warn Trump against taking military action in Cuba on social media share-nodes Sha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 15:46:05 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Pakistan’s government has shut down Al Jazeera’s office in Islamabad over terminology used by the network with which the government disagrees. Al Jazeera English Director of News Ibrahim Helal responds to the decision. Published On 26 Dec 2026 26 Dec 2026 Save",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 15:43:43 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A crowd through a gate at an annual gift event in Bauchi state, a day after 19 people are killed in a crush in Calabar. Listen Listen (2 mins) Save Share At least 20 dead as Nigeria suffers second Christmas crush in two days on social media share-nodes Share f",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Hezbollah supporters block Beirut airport road as protests resume",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 15:42:01 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s main airport. The anti-government protests resumed after a two-day Christmas pause. Published On 26 Dec 2026 26 Dec 2026 Save Share Hezbollah support",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Ukrainian war widow joins border guards after husband’s death",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 15:27:40 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Svitlana Trubacheva holds a military jacket and a green beret in memory of her late husband, Volodymyr, who was killed while serving with Ukraine's State Border Guard Service in April 2022 [Korbinian Leo Kramer/Al Jazeera] Svitlana Trubacheva holds a military",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 15:13:38 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India, as her Awami League party seeks to revive its political influence. Published On 26 Dec 2026 26 Dec 2026 Save Share Cars torched in Banglades",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 15:05:29 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four, as settler attacks against Palestinians continue across the occupied West Bank, including the beating of an elderly farmer and the torching of",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 15:04:20 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year’ by a theatre academy in Kenya. Leyley Pathjal uses poetry to advocate for refugees who face immense obstacles in achieving their dreams. Publishe",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 14:30:37 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border, with his daughter taking to the slopes during the opening event. The venue is part of Pyongyang’s efforts to drive tourism and economic development. Published On 26 Dec 2026 26 Dec 20",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 13:42:22 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death in Johannesburg on Christmas Eve. The 33-year-old was known for sharing her journey of recovery from a near-fatal car crash with millions of f",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 13:13:59 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "The number of people killed in Israeli attacks across Gaza since last year’s ‘ceasefire’ has exceeded 1,830. Listen Listen (3 mins) Save Share Israeli attacks on Gaza kill at least four Palestinians, wound girl on social media share-nodes Share facebook x what",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "What to expect as Serbia heads to key presidential election?",
+   "link": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 13:00:57 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party. Listen Listen (6 mins) Save Share What to expect as Serbia heads to key presidential election? on social media share-nodes Share facebook x whatsapp-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Apparent Russian missile was flying toward arms depot in Finland, military says",
+   "link": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/",
+   "published": "Sat, 26 Dec 2026 17:54:02 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Ukraine’s Christmas ceasefire ends with missiles and drones",
+   "link": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
+   "published": "Sat, 26 Dec 2026 15:30:00 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "The Christmas truce: When the Western Front broke out in soccer",
+   "link": "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/",
+   "published": "Fri, 25 Dec 2026 11:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+   "published": "Fri, 25 Dec 2026 17:15:02 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Myanmar's military-backed leader to visit China ahead of peace conference",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
+   "published": "Sat, 26 Dec 2026 02:04:58 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
    "summary": "",
