@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-26 13:56:14",
+ "updated_at": "2026-12-26 21:08:50",
  "window_hours": 48,
  "family": "international",
- "total": 251,
+ "total": 302,
  "items": [
   {
    "source": "BBC",
@@ -2509,6 +2509,516 @@
    "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5",
    "published": "Fri, 25 Dec 2026 14:45:09 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 26 Dec 2026 08:34:20 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, AFP via Getty Images Image caption, The Lake Chad region frequently sees Chadian forces targeted by Boko Haram By Hafsa Khalil   and   Makuochi Okafor ,  BBC Africa Published 4 hours ago Boko Haram has killed 56 Chadian soldiers and injured more",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Bruce Willis' wife calls for US dementia registry",
+   "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 25 Dec 2026 21:01:04 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images By Madeline Halpert Published 25 December 2026 The wife of actor Bruce Willis is urging US lawmakers to establish a national dementia registry to better track cases, which she argues would improve research into the disease. The Sixth",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Al Jazeera network banned from operating in Pakistan",
+   "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 26 Dec 2026 07:05:51 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, AFP By Jessica Lamb Published 5 hours ago Al Jazeera has condemned Pakistan's decision to ban the network's operations over its coverage of a militant attack earlier this month. The broadcaster called for a reversal of the decision and described",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+   "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+   "published": "Sat, 26 Dec 2026 12:00:22 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration Eromo Egbejule in Port Harcourt and Yenagoa Sat 26 Dec 2026 07.00 EST Last modified on Sat 26 Dec 2026 07.02 EST Share Prefer the Guardian on Go",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "published": "Sat, 26 Dec 2026 07:15:27 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area Agence France-Presse Sat 26 Dec 2026 02.15 EST Share Prefer the Guardian on Google An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and w",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+   "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+   "published": "Sat, 26 Dec 2026 11:00:21 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Angélica Franganillo Diaz in Miami Sat 26 Dec 2026 06.00 EST Share Prefer the Guardian on Google Outside Versailles, the Miami r",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+   "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+   "published": "Sat, 26 Dec 2026 08:00:17 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Natricia Duncan Sat 26 Dec 2026 03.00 EST Share Prefer the Guardian on Google J ust yards from a gentl",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+   "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+   "published": "Sat, 26 Dec 2026 07:27:33 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "El Niño-related weather disasters have caused havoc in Latin America Guardian staff and agencies Sat 26 Dec 2026 02.27 EST Last modified on Sat 26 Dec 2026 06.07 EST Share Prefer the Guardian on Google At least 17 people were killed ⁠in landslides triggered by",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "China hopes boosting childcare will address looming demographic crisis",
+   "link": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+   "published": "Sat, 26 Dec 2026 10:00:18 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk Rebecca Bailey in Shenzhen Sat 26 Dec 2026 05.00 EST Last modified on Sat 26 Dec 2026 05.02 EST Share Prefer the Guardian on Google On a rainy morning in the southern",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+   "link": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+   "published": "Sat, 26 Dec 2026 08:08:26 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Renzo Cotarella, the chief executive of Marchesi Antinori, at the Antinori nel Chianti Classico winery in Bargino, Tuscany. Photograph: Roberto Salomone/The Guardian Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becomin",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Western public opinion towards AI defined by distrust, survey finds",
+   "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "published": "Sat, 26 Dec 2026 08:08:11 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Jon Henley Sat 26 Dec 2026 03.08 EST Last modified on Sat 26 Dec 2026 03.10 EST Share Prefer the Guardian on Google Western Europeans and Americans are overw",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+   "link": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+   "published": "Sat, 26 Dec 2026 12:58:01 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Ban comes after government anger over broadcaster’s reporting of attack on Reko Diq mining project William Christou Sat 26 Dec 2026 07.58 EST Last modified on Sat 26 Dec 2026 08.08 EST Share Prefer the Guardian on Google Al Jazeera has said the Pakistani gover",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
+   "link": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+   "published": "Sat, 26 Dec 2026 12:00:22 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "John Crace Gongs also go to Chris Philp for gallantry, Richard Tice for romance and The Donald for peacemaking Sat 26 Dec 2026 07.00 EST Last modified on Sat 26 Dec 2026 07.25 EST Share Jump to The king’s award for gallantry Traitor of the year Flounce of the",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+   "link": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+   "published": "Sat, 26 Dec 2026 12:00:20 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Drinks incorporating ‘complex flavours’ take off as people opt for alcohol-free alternatives to sweet soft drinks Zoe Wood Sat 26 Dec 2026 07.00 EST Share Prefer the Guardian on Google Pickles on a burger: classic. In a deli sandwich: essential. But as a soft",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+   "link": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+   "published": "Sat, 26 Dec 2026 11:41:53 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Priya Bharadia Sat 26 Dec 2026 06.41 EST First published on Sat 26 Dec 2026 06.15 EST Share Prefer the Guardian on Google Delays to water infrastruct",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+   "published": "Sat, 26 Dec 2026 10:23:41 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Met Office issues yellow weather warning for parts of southern Scotland on Boxing Day including risk of flooding Priya Bharadia Sat 26 Dec 2026 05.23 EST Last modified on Sat 26 Dec 2026 05.36 EST Share Prefer the Guardian on Google Heavy rain is expected to f",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+   "published": "Sat, 26 Dec 2026 10:00:19 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Designated area over glens and munros would protect ‘darkest skies in Europe that are accessible’ from light pollution Patrick Greenfield Scotland correspondent Sat 26 Dec 2026 05.00 EST Last modified on Sat 26 Dec 2026 05.02 EST Share Prefer the Guardian on G",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "published": "Sat, 26 Dec 2026 11:49:48 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+   "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+   "published": "Sat, 26 Dec 2026 10:01:33 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+   "published": "Sat, 26 Dec 2026 10:01:56 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+   "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "published": "Sat, 26 Dec 2026 10:54:18 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Good Advice",
+   "link": "https://www.nytimes.com/2026/12/26/briefing/good-advice.html",
+   "published": "Sat, 26 Dec 2026 11:11:41 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Best of 2026, Canada Edition",
+   "link": "https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html",
+   "published": "Sat, 26 Dec 2026 11:00:09 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+   "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+   "published": "Sat, 26 Dec 2026 10:00:29 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+   "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 12:38:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Interior minister orders security units to deploy in Baghdad after the Iran-backed armed group warns residents to stay away from area. Listen Listen (2 mins) Save Share Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy on social media",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "As the US threatens Cuba, what are the possible scenarios?",
+   "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 12:17:42 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is ‘very real’. Listen Listen (9 mins) Save Share As the US threatens Cuba, what are the possible scenarios? on social media share-nodes Share facebook x wh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+   "link": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 11:50:13 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players. Listen Listen (4 mins) Save Share PSL’s overseas spending spree driven by market reality, says Sultans owner on social media share-nodes Shar",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Ebola death toll surpasses 7,000 in DR Congo",
+   "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 11:35:49 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts. Listen Listen (2 mins) Save Share Ebola death toll surpasses 7,000 in DR Congo on social media share-nodes Share facebook x whatsapp-stroke copylin",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "India’s women Gen Z protesters fighting for change",
+   "link": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 11:30:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown. Read more After 12 years in power, India’s right-wing BJP government is facing its toughest political challenge – a rising tide of fed-up and d",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+   "link": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 10:31:39 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods. Listen Listen (6 mins) Save Share ‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival on social media share-nodes Share facebook x wh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+   "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 10:25:09 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Police say 15,000 of Hasina’s supporters have rallied, with some blocking highways and throwing Molotov cocktails. Listen Listen (3 mins) Save Share Thousands protest in Bangladesh as ousted PM Hasina plans Monday return on social media share-nodes Share faceb",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "China says US must ‘stop threatening Cuba’",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 10:24:52 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba. Beijing says any ‘use of force’ against the island nation could bring unpredictable consequences for the US. Published On 26 Dec 2026 26 Dec 2026 Save Share China says US must ‘s",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "What’s happening along the Sudan-Ethiopia border?",
+   "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 09:48:32 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Sudan accuses Ethiopia of targeting its territory through the paramilitary RSF. Addis Ababa rejects the claim and calls for a ceasefire. Listen Listen (5 mins) Save Share What’s happening along the Sudan-Ethiopia border? on social media share-nodes Share faceb",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+   "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 09:35:41 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "USS Hershel ‘Woody’ Williams sighted near Cuban waters, days after reports of US military drills close to Guantanamo Bay. Listen Listen (5 mins) Save Share US warship seen near Cuba after Trump’s latest threat: What we know so far on social media share-nodes S",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Chad says 56 soldiers killed in Boko Haram attack",
+   "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 09:08:28 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol. Listen Listen (3 mins) Save Share Chad says 56 soldiers killed in Boko Haram attack on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Jazee",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 08:46:41 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Empty display shelves were seen in eyewear stores in the Netherlands after a Dutch court banned the sale of Meta’s smart glasses. The halt comes amid growing concerns over privacy and the potential for the technology to be abused. Published On 26 Dec 2026 26 D",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 07:55:15 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Addis Ababa says it rejects attempts to attribute the RSF’s recent attacks in Sudan to the Ethiopian state. Listen Listen (3 mins) Save Share ‘Declaration of war’: Sudan alleges Ethiopian ‘aggression’ through RSF on social media share-nodes Share facebook x wh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 07:22:36 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut after the group suspended its protests for two days to allow Christmas celebrations. Published On 26 Dec 2026 26 Dec 2026 Save Share Hezbollah supporters clash wi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "What the Middle East needs in 2027",
+   "link": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 07:06:49 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The region needs states that protect their people, not governments that prioritise their own survival. By Hisham Gaafar Journalist, social sciences researcher, and conflict resolution consultant. Published On 26 Dec 2026 26 Dec 2026 Listen Listen (9 mins) Save",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
+   "link": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 07:04:22 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Wembanyama scores 41 of San Antonio’s 93 points as the Jameses become first father and son to face off in NBA. Listen Listen (4 mins) Save Share Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history on social media share-nodes Share facebook",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Humiliation is a pillar of Zionism",
+   "link": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 07:00:34 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies. By Yoav Litvin Doctor of psychology/neuroscience, writer and photographer. Published On 26 Dec 2026 26 Dec 2026 Listen Listen (8 mins) Save Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
+   "link": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 06:44:55 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Manchester United face the latest monumental match in their shock Premier League relegation battle as Forest visit. Listen Listen (7 mins) Save Share From titles to fearing drop, Man Utd face mental battle as Forest visit on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "War and inflation define uncertain future prospects for Iranians",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 06:26:45 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability. Listen Listen (5 mins) Save Share War and inflation define uncertain future prospects for Iranians on social media share-nodes Share faceboo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "17 people killed in landslides and floods in Ecuador",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 06:13:54 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "At least 17 people have been killed by landslides and flooding in northern Ecuador amid a national emergency over El Nino. Residents and workers cleared mud from damaged homes and blocked roads after heavy rains on Thursday and Friday. Published On 26 Dec 2026",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+   "link": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 06:09:11 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "The Lebanese political system could once again be in a period of transition, analysts say. Listen Listen (6 mins) Save Share Government versus Hezbollah: Can Lebanon’s political system change? on social media share-nodes Share facebook x whatsapp-stroke copyli",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+   "link": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 05:47:52 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten. Listen Listen (2 mins) Save Share Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28 on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
+   "link": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 05:32:04 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Kim Jong Un’s daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side. Listen Listen (2 mins) Save Share North Korea’s leader attends opening of ski resort with daughter in tow on social media share-nodes Share facebook x whatsapp-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "A hobbyist says he has unlocked the mysteries of Russia’s ‘Doomsday Radio’",
+   "link": "https://www.washingtonpost.com/world/2026/12/26/hobbyist-says-he-has-unlocked-mysteries-russias-doomsday-radio/",
+   "published": "Sat, 26 Dec 2026 10:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+   "published": "Sat, 26 Dec 2026 13:03:37 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Indonesia denies planning to buy S-400 air defence from Turkey",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
+   "published": "Sat, 26 Dec 2026 09:26:14 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "China's central bank vows to maintain financial market stability",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+   "published": "Fri, 25 Dec 2026 11:06:20 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
    "summary": "",
