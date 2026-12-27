@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27 09:31:33",
+ "updated_at": "2026-12-27 16:51:58",
  "window_hours": 48,
  "family": "international",
- "total": 199,
+ "total": 233,
  "items": [
   {
    "source": "BBC",
@@ -1993,6 +1993,346 @@
    "subcategory": "中东",
    "summary": "",
    "summary_status": "TimeoutError"
+  },
+  {
+   "source": "BBC",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 27 Dec 2026 08:33:11 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Why talk of US military action against Cuba is growing By Ana Faguy Washington DC Published 26 December 2026 Updated 15 minutes ago The US ambassador",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 27 Dec 2026 07:26:19 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, AFP via Getty Images By Jaroslav Lukiv Published 27 December 2026, 04:12 GMT Updated 1 hour ago At least nine people are thought to have died in a crowd crush before a stadium concert in Cameroon. The incident happened on Saturday night at the Ng",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+   "published": "Sun, 27 Dec 2026 06:21:25 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Andrew Messenger Sun 27 Dec 2026 01.21 EST First published on Sat 26 De",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+   "published": "Sun, 27 Dec 2026 05:12:28 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Stephanie Convery Sun 27 Dec 2026 00.12 EST Last modified on Sun 2",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+   "link": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+   "published": "Sun, 27 Dec 2026 07:00:46 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks Jennifer Rankin in Brussels Sun 27 Dec 2026 02.00 EST Last modified on Sun 27 Dec 2026 02.02 EST Share Prefer the Guar",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+   "link": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+   "published": "Sun, 27 Dec 2026 07:00:44 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos Gwyn Topham Transport correspondent Sun 27 Dec 2026 02.00 EST Share Prefer the Guardian on Google The boss of the UK’s main air traffic control service has ruled o",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+   "link": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+   "published": "Sun, 27 Dec 2026 06:00:43 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Patrick Wintour Diplomatic editor ‘Global peacefulness’, as measured by the Uppsala Conflict Data Program, fell for a 12th consecutive year to its lowest recorded level. Illustration: Alex Mellon/The Guardian Armed conflicts rose around the world, a new nuclea",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Large protest against new government in Israel erupts into ‘severe violence’",
+   "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+   "published": "Sun, 27 Dec 2026 01:52:53 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Associated Press Sat 26 Dec 2026 20.52 EST Last modified on Sat 26 Dec 2026 21.37 EST Share Prefer the Guardian on Googl",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+   "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+   "published": "Sun, 27 Dec 2026 07:15:17 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Guardian staff and agencies Sun 27 Dec 2026 02.15 EST Last modified on Sun 27 Dec 2026 02.27 EST Share Prefer the",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
+   "link": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+   "published": "Sun, 27 Dec 2026 04:00:40 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal Hannah Ellis-Petersen in Kottayam Sat 26 Dec 2026 23.00 EST Last modified on Sat 26 De",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+   "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+   "published": "Sun, 27 Dec 2026 08:00:45 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year Mark Sweney Sun 27 Dec 2026 03.00 EST Share Prefer the Guardian on Google This year will mark almost two decades of annual growth in vinyl record",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "The ‘problem-solving court’ that looks for ways to keep women out of prison",
+   "link": "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
+   "published": "Sun, 27 Dec 2026 07:00:44 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Bristol court’s aim is to find kinder, more effective sentences and help stop people from reoffending Steven Morris and Angela Belassie Sun 27 Dec 2026 02.00 EST Share Prefer the Guardian on Google A heavily pregnant woman was being told off by a judge. She wa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+   "link": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+   "published": "Sun, 27 Dec 2026 05:01:10 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Will Serbia’s New Government Take On Russia?",
+   "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+   "published": "Sun, 27 Dec 2026 05:01:22 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
+   "link": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
+   "published": "Sun, 27 Dec 2026 05:01:17 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+   "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 08:23:42 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "UN migration agency says 5,000 people flee the town in a single day. Listen Listen (3 mins) Save Share Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+   "link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 07:17:03 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "More than two years after her government was toppled, the ex-PM plans return from India exile as Dhaka reiterates she faces immediate arrest. Listen Listen (7 mins) Save Share Why Sheikh Hasina wants to return to Bangladesh despite a death sentence on social m",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump has not lost his power to shape US politics",
+   "link": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 07:04:44 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Even as a lame-duck president, he has the capacity to determine the future of the GOP. By Esam Boraey Senior fellow at the Cornell University Center on Democracy. Published On 27 Dec 2026 27 Dec 2026 Listen Listen (5 mins) Save Share Trump has not lost his pow",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "One killed as two trains collide in northern Egypt",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 06:59:13 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday. Authorities dispatched 10 ambulances and placed nearby hospitals on heightened alert. Published On 27 Dec 2026 27 Dec 2026 Save Share One",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+   "link": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 06:58:06 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza’s healthcare. By Ghada Ageel Professor of political science. Published On 27 Dec 2026 27 Dec 2026 Listen Listen (5 mins) Save Share Dr Hussam Abu Safia is the living, tortured symbol",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 06:03:04 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Boxing Day shoppers took cover amid reports of a possible shooting inside the American Dream Mall in New Jersey. No injuries were reported. Police said the scene remained active as officers searched the area for the suspect. Published On 27 Dec 2026 27 Dec 202",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 05:06:12 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’, after a US Navy warship was spotted off its coast. It comes amid speculation that the Trump administration is considering military action to topple Cuba’s comm",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israel releases footage of deadly airstrike in southern Syria",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 04:11:01 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual who fired at one of its military posts in southern Syria. Published On 27 Dec 2026 27 Dec 2026 Save Share Israel releases footage of deadly airstrike in southern Syria on",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+   "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 03:55:34 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Student-backed chemistry professor is the favourite to succeed Aleksandar Vucic as Serbia’s former governing party boycotts the vote. Listen Listen (3 mins) Save Share Serbia heads to presidential polls in shadow of deadly factory blasts on social media share-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 03:44:05 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Protesters tore down posters of Bollywood star Shah Rukh Khan’s latest film ‘King’, over a controversial fight scene reportedly involving sacred Hindu symbols. Director Siddharth Anand said the scene has been cut from the film. Published On 27 Dec 2026 27 Dec",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 03:21:40 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce. Al Jazeera’s Ali Hashem reports from the scene on the implications for Lebanon and the wider region. Published On 27 Dec 2026 27 Dec 2026 Save Share Isra",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 03:11:59 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Israeli military says the attack on Bilal Abu Issa, the closest to the Lebanese capital in months, was ‘to remove an immediate threat’. Listen Listen (3 mins) Save Share Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut on social media share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+   "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 02:30:37 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation. Listen Listen (8 mins) Save Share Could Sudan-Ethiopia tensions spark a wider conflict? on social media share-nodes Share facebook x whatsapp-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
+   "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 01:53:44 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Lebanon’s national carrier cancels 36 flights after Hezbollah supporters blocked roads to airport. Listen Listen (3 mins) Save Share Hezbollah suspends longest sit-in after Beirut airport halts flights on social media share-nodes Share facebook x whatsapp-stro",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Clashes erupt at anti-government protests in Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 01:37:04 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday, where clashes broke out between police and protesters. Prime Minister Gadi Eisenkot said he would convene a ‘special discussion’ on violence and incitement on Sunday, as elected officials come",
+   "summary_status": "ok"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
+   "published": "Sun, 27 Dec 2026 07:34:30 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+   "published": "Sat, 26 Dec 2026 21:47:31 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Japan agrees record $10 bln in US troop hosting payment",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
+   "published": "Fri, 25 Dec 2026 03:51:07 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+   "published": "Sat, 26 Dec 2026 17:11:21 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
   }
  ],
  "fails": [],
