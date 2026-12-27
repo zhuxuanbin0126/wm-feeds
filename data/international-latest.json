@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27 05:52:25",
+ "updated_at": "2026-12-27 09:31:33",
  "window_hours": 48,
  "family": "international",
- "total": 180,
+ "total": 199,
  "items": [
   {
    "source": "BBC",
@@ -1803,6 +1803,196 @@
    "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 27 Dec 2026 00:40:13 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Watch: Demonstrators clash with police at Tel Aviv protest By Jaroslav Lukiv Published 26 December 2026 Updated 51 minutes ago At least 31 Israeli po",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+   "link": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 26 Dec 2026 23:06:43 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Watch: Korean food is disappearing across the country - the BBC cooks some to find out why Close Traditional Korean restaurants are slowly disappearing across South",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+   "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 27 Dec 2026 00:03:03 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Faruk Umar Isa Image caption, During December concerts, beach parties, art exhibitions, theatre performances and nightclub events compete for attention in Lagos By Mansur Abubakar   and   Makuochi Okafor ,  BBC Africa ,  Reporting from Lagos Publ",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Korean food is having a global moment - but is struggling at home",
+   "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 26 Dec 2026 23:05:52 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Watch: BBC tries cooking traditional Korean food By Jake Kwon, Leehyun Choi and Hosu Lee Reporting from Seoul Published 2 hours ago When Lee Yu-ree t",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+   "published": "Sat, 26 Dec 2026 23:24:00 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands Get our breaking news email , free app or daily news podcast Stephanie Convery Sat 26 Dec 2026 18.24 EST Last modified on Sat 26 Dec 2026 18.35 EST",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+   "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "published": "Sat, 26 Dec 2026 21:51:28 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital William Christou Sat 26 Dec 2026 16.51 EST Last modified on Sat 26 Dec 2026 19.28 EST Share Prefer the Guardian on Google The Israeli mili",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+   "published": "Sat, 26 Dec 2026 22:26:50 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Arab bus driver attacked by group of yeshiva Jews",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 00:12:17 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday. One suspect was arrested after throwing stones at police. The Transport Drivers’ Organisation suspended the route and warned it could halt all services if violenc",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+   "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 00:00:02 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies. Listen Listen (3 mins) Save Share Dominican Republic seizes Cuba-bound fuel shipment on social media share-nodes Share facebook x whatsapp-stroke cop",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 00:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Israel’s military claims killing Hezbollah chief of staff as the group’s supporters protest in Beirut over a weapons smuggling case. play video play video Video Duration 11 minutes 47 seconds play-arrow 11:47 Israel says it killed Hezbollah chief of staff in s",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+   "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 23:53:03 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM. Listen Listen (9 mins) Save Share Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know on social media share-nodes Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+   "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 23:26:07 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces. Listen Listen (3 mins) Save Share Netanyahu rallies thousands against Israel’s new government in Tel Aviv on social media share-nodes Share facebook x wha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+   "link": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 23:25:44 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull. Listen Listen (6 mins) Save Share Man City beat Newcastle despite Donnarumma howler, while Brighton win again on social media share-nodes S",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "How Europe’s security organisation narrowly avoided a breakdown",
+   "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 23:05:52 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis. Listen Listen (9 mins) Save Share How Europe’s security organisation narrowly avoided a breakdown on social media share-nodes Share facebook x",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Who are Manchester United’s top five January transfer window targets?",
+   "link": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 22:19:57 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target. Listen Listen (4 mins) Save Share Who are Manchester United’s top five January transfer window targets? on social media share-nodes Share faceboo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Halal butchery in France faces online Islamophobic attacks",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 21:44:53 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks. Opened two years ago, the shop owners say the hateful comments have intensified in the last two months, forcing them to break their silence. Published On 26 Dec 2026 26 De",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 21:37:24 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Video shows smoke and flames rising from an apartment building after Israel said it had targeted Hezbollah’s military chief of staff in a strike near Lebanon’s capital. Published On 26 Dec 2026 26 Dec 2026 Save Share Israel says it targeted Hezbollah’s chief o",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Thousands answer Netanyahu’s call to protest Israel’s new government",
+   "link": "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
+   "published": "Sat, 26 Dec 2026 22:39:44 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
+   "link": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
+   "published": "Sat, 26 Dec 2026 22:24:46 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "TimeoutError"
   }
  ],
  "fails": [],
