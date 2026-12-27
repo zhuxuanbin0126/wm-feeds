@@ -1,8 +1,8 @@
 {
  "date": "2026-12-28",
- "fetched_at": "2026-12-28 00:13:27",
+ "fetched_at": "2026-12-28 04:42:48",
  "family": "international",
- "total": 48,
+ "total": 80,
  "items": [
   {
    "source": "BBC",
@@ -481,6 +481,326 @@
    "published": "Sat, 26 Dec 2026 16:57:14 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 27 Dec 2026 20:01:39 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Image source, Getty Images Image caption, The frontrunner is Radomir Saičić, a 65-year-old chemistry professor with no political experience By George Wright Published 27 December 2026, 19:04 GMT Updated 38 minutes ago Polls have closed in Serbia's presidential",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 27 Dec 2026 16:09:39 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, AFP via Getty Images Image caption, BHV Marais, the flagship store of the BHV chain, has been operating in Paris since 1856 By Tinshui Yeung Published 4 hours ago One of the most famous department stores in Paris, the BHV Marais, is closing its d",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+   "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 27 Dec 2026 19:07:14 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Astronauts complete six-hour spacewalk to fix faulty pump on ISS Close Two astronauts have completed a six-hour spacewalk mission to repair a faulty pump that shut d",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+   "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 27 Dec 2026 16:40:24 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession Close Crowds joined a funeral procession through the streets of Lebanon's ca",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "published": "Sun, 27 Dec 2026 16:48:23 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Thousands tried to pass through small entrances at venue in Yaoundé Sam Jones and agencies Sun 27 Dec 2026 11.48 EST Last modified on Sun 27 Dec 2026 12.23 EST Share Prefer the Guardian on Google At ⁠least 21 people have been killed and ⁠31 ⁠others injured in",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+   "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+   "published": "Sun, 27 Dec 2026 19:52:14 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions Edward Helmore Sun 27 Dec 2026 14.52 EST Last modified on Sun 27 Dec 2026 14.54 EST Share Prefer the Guardian on Google The Caribbean Community (Caricom) on Sunday offer",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "published": "Sun, 27 Dec 2026 18:18:58 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Jason Burke in Jerusalem Sun 27 Dec 2026 13.18 EST Last modified on Sun 27 Dec 2026 14.01 EST Share Prefer the Guardian on Google Israel has la",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
+   "published": "Sun, 27 Dec 2026 18:34:35 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Vasile Batiu, 40, was arrested on 24 December in connection with two incidents at Hasanah Centre, Stratford Ben Quinn Sun 27 Dec 2026 13.34 EST Last modified on Sun 27 Dec 2026 13.36 EST Share Prefer the Guardian on Google A man has been charged with two count",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london",
+   "published": "Sun, 27 Dec 2026 16:20:26 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Adam Salah, 19, to appear in court on Monday after teenager was found with stab wounds at scene of traffic collision Priya Bharadia Sun 27 Dec 2026 11.20 EST Last modified on Sun 27 Dec 2026 14.49 EST Share Prefer the Guardian on Google A 19-year-old man has b",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+   "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+   "published": "Sun, 27 Dec 2026 18:07:13 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+   "link": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+   "published": "Sun, 27 Dec 2026 16:44:42 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "A Quest to Undo Extinction",
+   "link": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+   "published": "Sun, 27 Dec 2026 20:31:08 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+   "link": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+   "published": "Sun, 27 Dec 2026 19:34:21 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Can Iraq’s PM bring armed factions under government control?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 19:53:49 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "He has pledged to end their activities within six months. Read more When Ali al-Zaidi became Iraq’s prime minister in May, he vowed to achieve what others had failed to do. He said he would bring armed factions operating outside of the state’s authority under",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 19:27:35 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Sudan’s Security and Defence Council has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25. It says it has evidence to support the allegation and will take legal action to defend Sudan’s sovereignty. Publi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+   "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 19:20:39 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island. Listen Listen (5 mins) Save Share CARICOM offers to mediate between Cuba and the US amid rising tensions on social media share-nodes Share fac",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+   "link": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 19:04:23 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Youri Tielemans and Marcus Rashford score the goals as United climb off the bottom of the Premier League table. Listen Listen (5 mins) Save Share Manchester United beat Nottingham Forest 2-0 to move out of relegation zone on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 18:46:51 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Vehicles have been torched and rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India. Ousted in a student-led uprising in 2024, the former prime minister faces a death sentence and immediate arrest if she returns. P",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 18:04:36 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Getachew Reda, Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory. His remarks come amid rising tensions after Sudan accused Ethiopia of facilitating cross-border attacks by the RSF. Published On 2",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Ebola cases soar to 14,000 in DR Congo",
+   "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 18:01:45 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A sharp surge from the previous days numbers, and the latest in the country’s fastest-growing Ebola outbreak. Listen Listen (2 mins) Save Share Ebola cases soar to 14,000 in DR Congo on social media share-nodes Share facebook x whatsapp-stroke copylink google",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Helicopter crash in Nepal kills all four on board",
+   "link": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 17:59:10 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project. Listen Listen (2 mins) Save Share Helicopter crash in Nepal kills all four on board on social media share-nodes Share facebook x whatsapp-stroke copylink google Add A",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+   "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 17:54:48 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Salaries are getting big increases, but they will still fail to keep up with one of the highest inflation rates in the world. Listen Listen (6 mins) Save Share Wartime budget leaves Iranian workers facing runaway inflation on social media share-nodes Share fac",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+   "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 17:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia. Read more Russian President Vladimir Putin is counting on the fact that time is on his side in the war on Ukraine, but if Europe can unite and su",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 16:36:01 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed on the only operational outdoor ice rink in Ukraine’s northeastern city of Kharkiv. Published On 27 Dec 2026 27 Dec 2026 Save Share Anti-drone netting installed on",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Gaza’s displaced children share their wishes for 2027",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 16:31:03 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war, a return home and even simple things like new toys. For many, the biggest wish is simply to live without fear. Published On 27 Dec 2026 27 D",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Russian attacks kill at least 13 across Ukraine",
+   "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 16:30:35 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory. Listen Listen (3 mins) Save Share Russian attacks kill at least 13 across Ukraine on social media share-nodes Share facebook x whatsapp-stroke co",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 16:17:30 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Hezbollah supporters gathered in southern Lebanon for the funeral of Mohammad Ali Sharaf, the group’s military chief of staff, killed in an Israeli strike near Beirut. His killing comes amid continued Israeli attacks in Lebanon. Published On 27 Dec 2026 27 Dec",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
+   "link": "https://www.washingtonpost.com/world/2026/12/27/cubas-president-says-any-us-attack-would-be-unjustifiable/",
+   "published": "Sun, 27 Dec 2026 20:30:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+   "link": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+   "published": "Sun, 27 Dec 2026 19:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Russia returns jailed beach soccer player to Brazil in exchange for Russian agent",
+   "link": "https://www.washingtonpost.com/world/2026/12/27/russia-returns-beach-soccer-player-leticia-villar-pais-brazil-spy-sergey-cherkasov/",
+   "published": "Sun, 27 Dec 2026 17:49:55 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+   "published": "Sun, 27 Dec 2026 00:42:33 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDRqSVZGN2dTRnNvMmo1S3F5U1BIUWtBSGVFcXFqalVmLVhSVENJdnJyaVg4Mnlyd1ktdFhYanlDeG5NSms5QU9hZDZSMWtNeHRGZWR4eDJSRXVMMi05d0tBaEtHOEhIU0lRR1l4U05QOXJXbTJWT2E3Z3N4VXIwMU05U0FZNExYc1gtZWR4UWJFY3JIdmtEaHgyU3FGN1lqekZEZlpnd3dKaUs5eFdlTnRB?oc=5",
+   "published": "Sat, 26 Dec 2026 17:29:43 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
   }
