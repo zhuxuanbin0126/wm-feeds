@@ -1,8 +1,8 @@
 {
  "date": "2026-12-28",
- "fetched_at": "2026-12-28 04:42:48",
+ "fetched_at": "2026-12-28 09:08:17",
  "family": "international",
- "total": 80,
+ "total": 101,
  "items": [
   {
    "source": "BBC",
@@ -799,6 +799,216 @@
    "title": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDRqSVZGN2dTRnNvMmo1S3F5U1BIUWtBSGVFcXFqalVmLVhSVENJdnJyaVg4Mnlyd1ktdFhYanlDeG5NSms5QU9hZDZSMWtNeHRGZWR4eDJSRXVMMi05d0tBaEtHOEhIU0lRR1l4U05QOXJXbTJWT2E3Z3N4VXIwMU05U0FZNExYc1gtZWR4UWJFY3JIdmtEaHgyU3FGN1lqekZEZlpnd3dKaUs5eFdlTnRB?oc=5",
    "published": "Sat, 26 Dec 2026 17:29:43 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "卫报",
+   "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+   "published": "Sun, 27 Dec 2026 23:39:54 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday Andrew Messenger Sun 27 Dec 2026 18.39 EST Last modified on Sun 27 Dec 2026 18.48 EST Share Prefer the Guardian on Google A tropic",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+   "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+   "published": "Sun, 27 Dec 2026 22:33:48 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Early results give student-backed chemistry professor 80% of vote in race boycotted by main ⁠opposition Nadeem Badshah Sun 27 Dec 2026 17.33 EST First published on Sun 27 Dec 2026 16.02 EST Share Prefer the Guardian on Google Radomir Saičić, a chemistry profes",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+   "link": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+   "published": "Mon, 28 Dec 2026 00:01:05 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Heather Stewart Economics editor Sun 27 Dec 2026 19.01 EST Share Prefer the Guardian on Google Andy Burnham must ensure Britain’s wor",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
+   "published": "Mon, 28 Dec 2026 00:01:04 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raid Nadeem Badshah Sun 27 Dec 2026 19.01 EST Last modified on Sun 27 Dec 2026 19.03 EST Share Prefer the Guardian on Google Tony Blair said Sinn Féin’s Gerr",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
+   "link": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
+   "published": "Mon, 28 Dec 2026 00:01:04 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Prof Steve Turner likens industry to tobacco companies and criticises successive governments’ failure to regulate junk food Denis Campbell Health policy editor Sun 27 Dec 2026 19.01 EST Share Prefer the Guardian on Google The food industry is fuelling the obes",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+   "link": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+   "published": "Mon, 28 Dec 2026 00:52:59 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The king has ordered ministers and deputy ministers from the Barisan Nasional coalition to remain in office to ensure stability. Listen Listen (3 mins) Save Share Key Malaysian political coalition heeds king, agrees to stay in government on social media share-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Serbia’s Saicic set to win presidential vote",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+   "published": "Mon, 28 Dec 2026 00:37:14 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory in the presidential election. The result would extend the movement’s political gains after it ended 14 years of rule by Vucic’s Serbian Progressive Par",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "After France, who will shape the Sahel?",
+   "link": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+   "published": "Mon, 28 Dec 2026 00:33:07 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers. Listen Listen (8 mins) Save Share Can Mali, Burkina Faso and Niger escape foreign influence? on social media share-nodes Share facebook x whatsapp-stroke copylink goog",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+   "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+   "published": "Mon, 28 Dec 2026 00:17:14 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The UN warns that a deepening healthcare crisis under US sanctions has pushed Cuba into its most difficult year in recent history. Listen Listen (8 mins) Save Share How Trump’s fuel embargo is devastating healthcare in Cuba on social media share-nodes Share fa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+   "link": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+   "published": "Mon, 28 Dec 2026 00:09:28 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US’s relationship with China. Listen Listen (6 mins) Save Share Trump refuses to sign US Congress’s effort to restrict chip sales to China on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "published": "Mon, 28 Dec 2026 00:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut. play video play video Video Duration 03 minutes 01 seconds play-arrow 03:01 Strait of Hormuz attacks: Oman faces growing human and environmental costs By Kristin",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+   "link": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 23:30:10 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister. Listen Listen (3 mins) Save Share Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+   "link": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 23:11:19 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province. Listen Listen (3 mins) Save Share Boat accident in Ecuador kills at least six during El Nino-fuelled storms on social media share-nodes Share fac",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+   "link": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 23:03:37 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Kai Havertz opener cancelled out by Axel Disasi’s dramatic equaliser as Premier League leaders and holders frustrated. Listen Listen (3 mins) Save Share Arsenal draw at relegation-threated Crystal Palace as Disasi levels late on social media share-nodes Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 22:41:07 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Dr Hussam Abu Safia, director of Gaza’s Kamal Adwan Hospital, enters his third year in Israeli detention without charge or trial. His family and rights groups warn of deteriorating health, reported torture and prolonged solitary confinement, and demand his rel",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Serbia’s student-backed Saicic declares victory in presidential election",
+   "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 20:50:19 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Sunday’s victory cements gains by the Student List movement, which won a parliamentary majority in October elections. Listen Listen (3 mins) Save Share Serbia’s student-backed Saicic declares victory in presidential election on social media share-nodes Share f",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+   "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 20:45:19 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence. Listen Listen (6 mins) Save Share Trump threatens US remittance ban to stop alleged Somali ‘scammers’ on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+   "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 20:37:26 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection. Listen Listen (2 mins) Save Share Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz on social media share-nodes Share facebook x whatsapp-strok",
+   "summary_status": "ok"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump won't sign China AI chip bill but will let it become law",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+   "published": "Mon, 28 Dec 2026 00:43:58 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Iran says it will continue nuclear activities 'stronger than before'",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+   "published": "Sun, 27 Dec 2026 14:09:41 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5",
+   "published": "Mon, 28 Dec 2026 00:57:51 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
    "summary": "",
