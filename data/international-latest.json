@@ -1,1969 +1,9 @@
 {
- "updated_at": "2026-12-30 15:56:22",
+ "updated_at": "2026-12-31 00:08:25",
  "window_hours": 48,
  "family": "international",
- "total": 356,
+ "total": 223,
  "items": [
-  {
-   "source": "BBC",
-   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-   "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 28 Dec 2026 10:58:53 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, AFP via Getty Images Image caption, Sheikh Hasina made her first public appearance in more than two years By Arunoday Mukharji, Devina Gupta and Nagib Bahar ,  Reporting from India-Bangladesh border ,  Abdul Kalam Azad ,  Reporting from Dhaka   a",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Japan executes man who stabbed 19 people in a care home",
-   "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 28 Dec 2026 07:15:27 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Getty Images Image caption, Satoshi Uematsu stabbed 19 disabled people to death at a care home near Tokyo in 2016 By Kerk Yllen BBC News Published 28 December 2026, 07:15 GMT Japan has executed two men on death row, one of whom was jailed for one",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-   "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 28 Dec 2026 14:47:15 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Cuban drone pictures shared by US 'underwhelming' - analyst Close US President Donald Trump announced that strikes had taken place in Cuba in the early hours of Mond",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Why has the US launched an attack on Cuba?",
-   "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 28 Dec 2026 14:19:07 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Why has the US launched an attack on Cuba? Close The BBC's security correspondent Frank Gardner analyses why the US struck Havana in the early hours of Monday and wh",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-   "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 28 Dec 2026 12:07:00 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played 'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions Close Two people in Havana have described hearing and seeing drones after US Presiden",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-   "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 28 Dec 2026 09:35:35 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Frank Gardner: Cuba strike 'hasn't come out of nowhere' Close US President Donald Trump announced that the US had carried out a military \"precision strike\" in Cuba i",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 28 Dec 2026 16:36:02 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, AFP via Getty Images By Florence Freeman Published 28 December 2026, 08:56 GMT Updated 2 hours ago President Donald Trump said the US carried out a \"precision strike\" on Cuba on Monday, destroying a military facility and naval shipyard in the cap",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
-   "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
-   "published": "Mon, 28 Dec 2026 13:00:20 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Chris Osuh Community affairs correspondent Mon 28 Dec 2026 08.00 EST Last modified on Mon 28 Dec 2026 08.02 EST Share Colonialism did not end with",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-   "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-   "published": "Mon, 28 Dec 2026 18:20:10 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack Why has the US attacked Cuba, and what might happen next? US attacks Cuba – live updates Richard Luscombe in Miami Mon 28 Dec 2026 13.20 EST First",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-   "link": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
-   "published": "Mon, 28 Dec 2026 18:00:26 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Tom Phillips Latin America correspondent Mon 28 Dec 2026 13.00 EST Last modified on Mon 28 D",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-   "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-   "published": "Mon, 28 Dec 2026 17:40:38 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Sam Jones , David Smith in Washington and Julian Borger in London Mon 28 Dec 2026 12.40 EST First",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Why has the US attacked Cuba, and what might happen next?",
-   "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-   "published": "Mon, 28 Dec 2026 16:58:45 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Jon Henley Mon 28 Dec 2026 11.58 EST First published on Mon 28 Dec 2026 06.42 EST Share Prefer the Guardian on Google Donald T",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-   "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-   "published": "Mon, 28 Dec 2026 16:52:09 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Ariana Baio Mon 28 Dec 2026 11.52 EST Last modified on Mon",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Extreme snowfall kills at least nine in Kashmir region",
-   "link": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
-   "published": "Mon, 28 Dec 2026 09:36:50 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption Brendan Wood and Jodie Woodcock for MetDesk Mon 28 Dec 2026 04.36 EST Last modified on Mon 28 Dec 2026 11.51 EST Share Prefer the Guardian",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-   "published": "Mon, 28 Dec 2026 16:16:31 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Guardian staff Mon 28 Dec 2026 11.16 EST First published on Mon 28 Dec 2026 04.32 EST Shar",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-   "published": "Mon, 28 Dec 2026 12:18:18 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Sarah Basford Canales Mon 28 Dec 2026 07.18 EST First published on Mon 28 Dec 2026",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Bakers bemoan impossible cake designs inspired by AI",
-   "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-   "published": "Mon, 28 Dec 2026 12:00:19 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations Nicola Davis Science correspondent Mon 28 Dec 2026 07.00 EST Last modified on Mon 28 Dec 2026 11.52 EST Share Prefer the Guardian on Google",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-   "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-   "published": "Mon, 28 Dec 2026 09:56:40 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe Jonathan Watts ; graphics by Sara Fiorillo Mon 28 Dec 2026 04.56 EST First published on Sat 14 Nov 2026 08.00 EST Share Prefer th",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-   "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-   "published": "Mon, 28 Dec 2026 17:16:46 GMT",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates Patrick Wintour Diplomatic editor Mon 28 Dec 2026 12.16 EST First published on Mon 28 Dec 2026 07.06 EST Share Prefer the",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-   "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-   "published": "Mon, 28 Dec 2026 13:02:52 GMT",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions Jason Burke in Jerusalem Mon 28 Dec 2026 08.02 EST Last modified on Mon 28 Dec 2026 13.35 EST Share Prefer the Guardian on Google A judge in Israel has rej",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-   "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-   "published": "Mon, 28 Dec 2026 13:06:30 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Redwan Ahmed in Dhaka and Saptarshi Ray in Kolkata Mon 28 Dec 2026 08.06 EST First published on Mon 28 Dec 2026 03.24 EST Share Prefer t",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-   "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-   "published": "Mon, 28 Dec 2026 18:37:22 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? Jessica Elgot Deputy political editor Mon 28 Dec 2026 13.37 EST First publi",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-   "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-   "published": "Mon, 28 Dec 2026 17:46:51 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Notice to kick off process reportedly expected as early as Tuesday after efforts to find viable offer for retailer fail Jasper Jolly Mon 28 Dec 2026 12.46 EST Last modified on Mon 28 Dec 2026 13.07 EST Share Prefer the Guardian on Google The budget retail chai",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
-   "published": "Mon, 28 Dec 2026 16:05:30 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Rachel de Souza urges parents to listen to what children are worried about as platforms become off-limits Matthew Weaver Mon 28 Dec 2026 11.05 EST Last modified on Mon 28 Dec 2026 11.32 EST Share Prefer the Guardian on Google The children’s commissioner has ur",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
-   "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
-   "published": "Mon, 28 Dec 2026 15:00:23 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "People in Ashton-in-Makerfield, Greater Manchester, reflect on being represented by the new prime minister Hannah Al-Othman North of England correspondent Mon 28 Dec 2026 10.00 EST Last modified on Mon 28 Dec 2026 12.03 EST Share Prefer the Guardian on Google",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
-   "link": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
-   "published": "Mon, 28 Dec 2026 15:00:23 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "National Centre for Teaching Black History will take ‘cross-curricular’ approach, taking in Ancient Egypt, Anansi and Black British histories Chris Osuh Community affairs correspondent Mon 28 Dec 2026 10.00 EST Last modified on Mon 28 Dec 2026 12.11 EST Share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "published": "Mon, 28 Dec 2026 19:04:23 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-   "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-   "published": "Mon, 28 Dec 2026 08:31:14 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-   "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-   "published": "Mon, 28 Dec 2026 15:58:43 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
-   "published": "Mon, 28 Dec 2026 14:27:45 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Unclear What Comes Next For Cuba’s Leaders",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
-   "published": "Mon, 28 Dec 2026 18:58:47 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Cuba politics are personal for Rubio, and crucial for Florida Republicans.",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida",
-   "published": "Mon, 28 Dec 2026 18:31:05 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
-   "published": "Mon, 28 Dec 2026 18:11:06 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html",
-   "published": "Mon, 28 Dec 2026 18:54:25 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
-   "published": "Mon, 28 Dec 2026 18:58:09 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Witness in Havana Recounts Moment U.S. Attacked",
-   "link": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-   "published": "Mon, 28 Dec 2026 16:32:19 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
-   "published": "Mon, 28 Dec 2026 14:40:06 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-   "published": "Mon, 28 Dec 2026 16:07:58 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
-   "published": "Mon, 28 Dec 2026 16:36:54 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
-   "published": "Mon, 28 Dec 2026 12:29:08 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
-   "published": "Mon, 28 Dec 2026 15:11:58 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-   "published": "Mon, 28 Dec 2026 17:38:38 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "What to Know About the U.S. Military Strikes on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-   "published": "Mon, 28 Dec 2026 17:19:14 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
-   "published": "Mon, 28 Dec 2026 10:27:35 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "The Animals That Took the Spotlight in 2026",
-   "link": "https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html",
-   "published": "Mon, 28 Dec 2026 10:03:41 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Key Moments Leading to the U.S. Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
-   "published": "Mon, 28 Dec 2026 08:47:34 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Damage and destruction at Cuban site after US strikes",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 18:20:01 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard. Trump said the attack targeted Cuba’s drone and missile programme, while President Diaz-Canel denied Cuba posed a threat and condemned the strikes as a violation",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-   "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 18:15:48 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in ‘unintentional’ incident. Listen Listen (5 mins) Save Share Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland on social media share-nodes S",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Trump: Cuba was ‘a direct threat to our homeland’",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 17:52:55 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "US President Donald Trump says Cuba’s weapons programme threatened US security and warns Havana against retaliation after US strikes. Cuba rejects the claim, says it poses no threat and calls the attack an act of aggression and a violation of international law",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Building in Istanbul collapses onto highway during demolition",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 17:37:18 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Videos show the moment an 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition as part of an urban renewal project. Turkish authorities say no one was killed or injured in the incident. Published On 28 Dec 2026",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Major airlines halt flights to Cuba after US air strikes",
-   "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 17:12:17 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "FAA extends airspace restrictions after US air strikes; airlines reroute flights to avoid Cuban airspace. Listen Listen (2 mins) Save Share Major airlines halt flights to Cuba after US air strikes on social media share-nodes Share facebook x whatsapp-stroke co",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
-   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 17:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants. Read more Greece is a main gateway to Europe for asylum seekers and undocumented migrants. Each year, thousands of people make the treacherous jo",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
-   "link": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 16:58:49 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "In Sudanese camp for displaced people, destitute mothers divide and sell prescribed malnutrition paste to buy basic items. Listen Listen (6 mins) Save Share Displaced Darfur mothers sell children’s food paste to cover family needs on social media share-nodes S",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-   "link": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 16:53:12 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during Israel's war. Listen Listen (6 mins) Save Share A happy memory turned into an obituary: The wedding photos of Gaza on social media share-nodes S",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Cuba is forced to fight on two fronts",
-   "link": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 16:47:59 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "A cruel dictatorship and a hostile superpower have devastated the lives of the Cuban people. By Abraham Jimenez Enoa Cuban journalist and writer. Published On 28 Dec 2026 28 Dec 2026 Listen Listen (5 mins) Save Share Cuba is forced to fight on two fronts on so",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 16:45:53 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "The Strait of Hormuz has become a household name since the US-Israeli war on Iran began. Al Jazeera’s Malik Traina visits a cafe in Oman where tourists are flocking for a front-row seat to the world’s most closely watched waterways. Published On 28 Dec 2026 28",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "US Congress reacts to Trump’s military attack on Cuba",
-   "link": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 16:39:37 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict. Listen Listen (4 mins) Save Share ‘Dangerous escalation’: US members of Congress react to Trump striking Cuba on social media share-nodes Sh",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "US markets dip amid geopolitical tensions and Cuba military strike",
-   "link": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 16:35:06 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Defence stocks outperform broader market drop; Lockheed Martin, Northrop Grumman, and RTX see slight gains. Listen Listen (3 mins) Save Share US markets dip amid geopolitical tensions and Cuba military strike on social media share-nodes Share facebook x whatsa",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
-   "link": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 16:06:56 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities. Listen Listen (6 mins) Save Share Did Cuba’s missiles, drones really pose a threat to the US? on social media share-nodes Share facebook x what",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
-   "link": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 15:34:24 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The US has long maintained an anti-Cuba policy and also sought control over the island. Listen Listen (9 mins) Save Share From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy? on social media share-nodes Share facebook x whatsapp-stroke copylink goo",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "US launches strike on Cuba: What we know",
-   "link": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 15:22:57 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Indian students detained during protest against US strike on Cuba",
-   "link": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 15:04:43 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 14:55:28 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Cubans in Miami celebrate US strikes on Cuba",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 14:45:39 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
-   "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 14:40:10 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Can Sudan’s war finally end in 2027?",
-   "link": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 14:37:38 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-   "link": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 14:33:25 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-   "link": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 14:25:55 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Sikh temple shooting in California leaves multiple injured",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 14:19:38 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 14:11:25 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
-   "link": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 14:06:41 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Pope Leo XIV welcomes a fluffy white dog to the papal court. Meet Max.",
-   "link": "https://www.washingtonpost.com/world/2026/12/28/pope-leo-xiv-welcomes-fluffy-white-dog-papal-court-meet-max/",
-   "published": "Mon, 28 Dec 2026 18:45:33 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Taiwan admonishes Trump for reference to island as part of China",
-   "link": "https://www.washingtonpost.com/world/2026/12/28/taiwan-rebukes-trump-over-remarks-suggesting-island-is-part-china/",
-   "published": "Mon, 28 Dec 2026 16:30:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "At 98, he set a world record by doing 25 push-ups",
-   "link": "https://www.washingtonpost.com/lifestyle/2026/12/28/98-he-set-world-record-by-doing-25-push-ups/",
-   "published": "Mon, 28 Dec 2026 12:45:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "With robotaxis coming, London’s black-cab drivers turn tour guide",
-   "link": "https://www.washingtonpost.com/world/2026/12/28/londons-cabbies-are-bracing-robotaxi-invasion/",
-   "published": "Mon, 28 Dec 2026 10:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "World reacts to US military strikes on Cuba",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
-   "published": "Mon, 28 Dec 2026 14:22:16 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB?oc=5",
-   "published": "Mon, 28 Dec 2026 15:34:02 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Australia coach Popovic to depart Socceroos, pursue club role",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZTFIMldLQ0dFNU83YzJfRF8wdWtidVlPRy13MHpUbGM2TG5rb0U2bzN1UFgzNU5nRmNsdUNKZE1kWXpLX2gxMzBOVzRtN1hpeXBmTldnX0FNTjVrdlgxNkJSOWRRTXAzOTluWnc5dk1sa3ExN3p3ZFFNdFg3VG1BaXJFODVPREQzNWdKZ0lmQjh0VXptYnNERzdoR19VSWN3aGJkdk03UklOOE0?oc=5",
-   "published": "Mon, 28 Dec 2026 00:18:09 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-   "published": "Sun, 27 Dec 2026 06:51:34 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "中东",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Russia denounces US strike on Cuba as 'act of unprovoked aggression'",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWpnUVB0d1lzdnVOdWdIXzYtekxmV2puTGs0emN4enZIQ3VmRnpvX3cwMFRocXlYcnRhQ1AwTlVCN1lBR0poUUNSX3kwdWh0ekx0azVzZ0I2SDQzUVV4MVpOUWUtQTJaODBUQVh6ejB3RTViZ0M1eE9lT2d2MjdIUE4xMW5yQ2VvSU5Ia1J1MFF5Z19MM1ptS1IyamdaR2RDQzNaMWx4ZmZzZVVnaWg5bEh6Q0REZzF0cUxmeTlYazJHVlk?oc=5",
-   "published": "Mon, 28 Dec 2026 13:47:51 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Hasina says Bangladesh barred her entry as clashes kill seven",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
-   "published": "Mon, 28 Dec 2026 15:33:12 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Multiple people injured in traffic accident in Hangzhou, China, police say",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelUzUmlzbWFMWkY1eF91R1R5TlVFQXlQOFFyM3JpdlhnMjhUM1A3N3BzZU9zM2F4ZEl0SnlaaGdMQ2ZqUDZqVjg0VkdqMUNmOWVxWEI2aVJpc3FTeUt3X19paWZEOHVNNG1rM25rMngtVHdUZGJMalJlWnFCT05PN2NoLW1hZUhOYWN3REhMNjJ6VFpaYzBYbzF5OTdxWHFlc0NlcXpRRmxIV2c0?oc=5",
-   "published": "Mon, 28 Dec 2026 08:11:48 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
-   "published": "Sun, 27 Dec 2026 21:28:59 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Ukrainian drone strikes injure 9 in southern Russia, officials say",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ?oc=5",
-   "published": "Mon, 28 Dec 2026 04:55:09 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDJ0UjRMeFFVZWRBWlBPRmF1XzNoZ3VWcEd1OF9iZExxeTlqeHB3MGwzZDNibmRBeGt3ZC1TTzNsVk9ucWVRenQwZTNXUTRUekl4VDNieGZ3d0hTZldPMmNJSS0tems2cmtuYWhKejFtWGZzdVlrV21hY1RCX1FRNzlfUEpEVUhnOW9OaFVicnBmT0RGOFF4d2NvdXhON3BEUjJWbm1kT1pHRWdfNGJSX0dFbw?oc=5",
-   "published": "Mon, 28 Dec 2026 15:46:05 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "BBC",
-   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-   "published": "Tue, 29 Dec 2026 00:02:30 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, AFP via Getty Images Image caption, Sheikh Hasina waves at the Petrapole-Benapole border crossing during her dramatic attempt to return home on Monday By Soutik Biswas India correspondent Published 2 hours ago India has a Bangladesh problem again",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "How Canada is turning its cultural hits into a soft power play",
-   "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-   "published": "Tue, 29 Dec 2026 00:08:40 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Getty Images Image caption, Sophy Romvari says Canada's system of public arts grants gave her the creative and financial freedom to make her debut feature-length film Blue Heron. By Nadine Yousif Senior Canada reporter Published 2 hours ago Sophy",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-   "published": "Mon, 28 Dec 2026 22:24:45 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email , free app or daily news podcast Tess Ikonomou Mon 28 Dec 2026 17.24 ES",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
-   "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
-   "published": "Mon, 28 Dec 2026 19:30:29 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Dan Sabbagh Defence and security editor There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? Mon 28 Dec 2026 14.30",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-   "published": "Tue, 29 Dec 2026 01:35:27 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "NSW police locate body of man believed to be 31-year-old player AFL working with club and relevant authorities to support family Warning: This article contains references to an Indigenous Australian who has died Nino Bucci and Australian Associated Press Mon 2",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-   "published": "Tue, 29 Dec 2026 01:33:04 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach Get our breaking news email , free app or daily news podcast Cait Kelly and Australian Associated Press Mon 28 Dec 2026 20.33 EST",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
-   "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-   "published": "Tue, 29 Dec 2026 00:40:40 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states Follow our Australia politics live blog for latest updates Supported by About this content Petra Stock a",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-   "published": "Mon, 28 Dec 2026 21:19:55 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast Guardian staff Mon 28 Dec 2026 16.19 EST First published on Mon 28 Dec 2026 15.59 EST Share Prefer the Gua",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "London has had biggest exodus of residents among global capitals, says OECD",
-   "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-   "published": "Mon, 28 Dec 2026 19:39:02 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK Phillip Inman Mon 28 Dec 2026 14.39 EST First published on Mon 28 Dec 2026 08.14 EST Share Prefer the Guardian on Google London has experienced th",
-   "summary_status": "ok"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
-   "published": "Mon, 28 Dec 2026 22:24:22 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "What Is the Guantánamo Bay Base in Cuba?",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
-   "published": "Tue, 29 Dec 2026 01:21:15 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
-   "published": "Mon, 28 Dec 2026 23:45:17 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
-   "published": "Mon, 28 Dec 2026 23:33:20 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-   "published": "Mon, 28 Dec 2026 22:42:55 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-   "published": "Mon, 28 Dec 2026 22:44:30 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "What Trump Wants in Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-   "published": "Mon, 28 Dec 2026 21:56:40 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
-   "published": "Mon, 28 Dec 2026 23:00:02 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-   "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-   "published": "Mon, 28 Dec 2026 22:50:07 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-   "published": "Mon, 28 Dec 2026 22:30:18 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-   "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 02:11:39 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "UN chief warns of ‘devastating consequences’ if Sudan, Ethiopia and regional powers fail to end hostilities. Listen Listen (3 mins) Save Share Thousands flee Sudan border fighting as Ethiopia tensions rise on social media share-nodes Share facebook x whatsapp-",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 01:57:06 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Saddam Haftar has been sworn in as commander-in-chief of eastern Libya’s national army, succeeding his father. In his speech, Haftar pledged continued support for US initiatives ‘to unify the executive authority’ and end Libya’s political division. Published O",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "What does the US stand to gain from attacking Cuba?",
-   "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 01:54:56 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba. Listen Listen (9 mins) Save Share What does the US stand to gain from attacking Cuba? on social media share-nodes Share facebook x whatsapp-stroke cop",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-   "link": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 00:56:13 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk. Listen Listen (2 mins) Save Share Southern Australia warned of ‘catastrophic’ bushfire risk on social media share-nodes Share facebook x whatsap",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Trump blames Cuba for funding Black Lives Matter protests",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 00:18:06 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota. There is no evidence for the claims, which Trump made while justifying US military strikes on Cuba. Published On 29 Dec 2026 29 Dec 2026 Save Share Trump",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Morocco’s Israel ties face public opposition over Gaza war",
-   "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 00:11:14 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war. Listen Listen (8 mins) Save Share Morocco deepens Israel ties as public anger over Gaza persists on social media share-nodes Share facebook",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Why did the US attack Cuba?",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 00:09:28 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The US launched a military attack on Cuba’s capital after tightening the blockade and creating a fuel crisis. Al Jazeera’s Hala Al Shami explains why US President Donald Trump attacked now. Published On 29 Dec 2026 29 Dec 2026 Save Share Why did the US attack",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 00:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Havana cuts ties with Washington, with Cuban President Miguel Díaz-Canel saying his government will not make concessions in the face of US pressure. play video play video Video Duration 02 minutes 18 seconds play-arrow 02:18 World reacts to US strikes on Cuba",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "British couple imprisoned in Iran plead for international help",
-   "link": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 23:34:13 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them. Listen Listen (2 mins) Save Share British couple imprisoned in Iran plead for international help on social media share-nodes Share facebook x what",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-   "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 23:01:08 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "A wave of recent attacks in Nigeria’s Zamfara State has killed dozens of people. Listen Listen (3 mins) Save Share Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally on social media share-nodes Share facebook x whatsapp-stroke copylink goog",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Why did Trump strike Cuba now?",
-   "link": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 22:34:25 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The Trump administration’s latest move builds on an ongoing US campaign against Havana. Listen Listen (6 mins) Save Share Why did Trump strike Cuba now? on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Jazeera on Google info",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 21:59:32 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians, with more than 176,800 wounded since October 2023. The killing continues under a so-called ceasefire and under Gadi Eisenkot’s new government. Published On 28",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
-   "link": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 21:57:04 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Trump invokes the Monroe Doctrine, asserts regional primacy and defends air strikes on Cuba as necessary for homeland security. Listen Listen (9 mins) Save Share Five key takeaways from Donald Trump’s speech about the US strikes in Cuba on social media share-n",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
-   "link": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 20:42:01 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move. Listen Listen (6 mins) Save Share Who are the top 10 targets in the January transfer window? on social media share-nodes Share facebook x w",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 20:28:14 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Ousted prime minister seeks to return despite facing death sentence at home. Read more Bangladesh’s deposed Prime Minister Sheikh Hasina tried to cross the border from India to her homeland. But she was turned back. Recommended Stories list of 3 items list 1 o",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
-   "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 20:28:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Authorities in the town of French Camp describe the shooting incident as isolated, with no ongoing threat to public safety. Listen Listen (3 mins) Save Share One dead, five injured in ‘targeted’ attack at a Sikh temple in California on social media share-nodes",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
-   "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 20:23:58 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Major-General Hamdi Shukri was described as ‘leading the battle to break the siege of Taiz’ by the Yemeni presidency. Listen Listen (3 mins) Save Share Yemeni army commander leading troops against Houthis killed in Taiz on social media share-nodes Share facebo",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Experts say US strike on Cuba violates domestic and international law",
-   "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 20:02:11 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Congressional Democrats vow action, as international law experts call on the international community to condemn. Listen Listen (7 mins) Save Share Experts say US strike on Cuba violates domestic and international law on social media share-nodes Share facebook",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 19:57:42 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks. Addis Ababa denies the allegations. Al Jazeera’s Mikail Malik examines the evidence, competing regional interests and the risk of a wider conflict. Published",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
-   "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 18:41:07 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election. Listen Listen (2 mins) Save Share Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case on social media share-nodes Share facebook x w",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
-   "published": "Mon, 28 Dec 2026 18:40:56 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "‘They will fight here and, if necessary, they will die here.’ Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike. Havana has severed diplomatic ties with Washington and suspended migrant return fl",
-   "summary_status": "ok"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Cuba could be the next Venezuela, Trump warns. But it’s a vastly different foe.",
-   "link": "https://www.washingtonpost.com/world/2026/12/28/cuba-could-be-next-venezuela-trump-warns-its-vastly-different-foe/",
-   "published": "Tue, 29 Dec 2026 00:18:30 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "At least 8 buildings damaged after U.S. strikes at Havana Port, images show",
-   "link": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/",
-   "published": "Tue, 29 Dec 2026 00:14:15 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "A timeline of the turbulent relations that preceded U.S. attack on Cuba",
-   "link": "https://www.washingtonpost.com/world/2026/12/28/timeline-turbulent-relations-that-preceded-us-attack-cuba/",
-   "published": "Mon, 28 Dec 2026 21:02:29 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Putin tells Finland’s president a malfunction sent missile into Finnish territory",
-   "link": "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/",
-   "published": "Mon, 28 Dec 2026 21:00:01 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "华盛顿邮报",
-   "title": "Singapore charges Megaspeed in case linked to Nvidia chip smuggling",
-   "link": "https://www.washingtonpost.com/world/2026/12/28/singapore-charges-megaspeed-case-linked-nvidia-chip-smuggling/",
-   "published": "Mon, 28 Dec 2026 20:00:00 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "TimeoutError"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Chess-India's Venkatesh wins world rapid title ahead of Carlsen",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmFsT2d6UUw3Z3ZQOWlaT2R1UHJpeWxkOVpPbEdKOGxQdndFUHJHU1BNX1FzMEJMamVfVEVNdDFKeEowa1c2MlRmTENvWFNFQ3NDQ2RueEptUVV3UlNuMUJJbWZVc1BsWUQxcFZFSUV2LVNRZXlHSDk3d2RNaXhrZjByVHB6MmUxTHBTeHlhTHZDVWZCX1c3NC1mN2NacGcwVFZtMg?oc=5",
-   "published": "Mon, 28 Dec 2026 18:00:11 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "South Africa pick full-strength squad for England ODIs",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS01OLVhnWmllYUoxWUZkSUs3X2JUT3dCVGxnWnpDcWlwY3FYcGwxUzdyc3RQdW5vcE4yZE1oYlZGRFF4TjBfS1NnTldnSWNDZGVmRHdwdmtHZTVzR0xuUEUydGtCZjhQSmxkMlk0amNwZThvMVNDNDVMa21qVkhsb2hMTWlCbWtRcTNxSjRIYy1KLUIwOXpfbXFmTXFpSERieGVB?oc=5",
-   "published": "Mon, 28 Dec 2026 14:00:33 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "'Harry Potter' TV series brings record audience to HBO",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGFkZ2IzRFhLOUE0YXkwZ2xCT0diQkgwSHY0enJEbEkxRlpmT3A2cks3TnBoTW1nbW9fanRMUVE1WWRqNDYtWFptckFnbEhmcmlHMjRpcjFlbTJTTVAwRlpKclpoZjZJVmNJajNBTWZjdzNUV2NQUklDelZpdjBUWFpqazNPeUNMaVhTYTMyTUlUNEJVQ3lwUnlSNVIweUxrT09ySFFsQ21fSlRO?oc=5",
-   "published": "Mon, 28 Dec 2026 21:37:43 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "US attack on Cuba divides Washington's allies",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
-   "published": "Mon, 28 Dec 2026 17:15:36 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Miami's Little Havana erupts in celebration after US strikes on Cuba",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTI4ajlNYVdCUFFENTAzWFRpRHdzbFFaSUxEZTQ2VmUtbjRqd2M3WHZDS2ZkT2hKUHp5bUpCd3VfUjhXb1NOajE4Z2lNWEU2b0tYTjVUU2x4aktFbTlSRFRsU3ltTF9IdzNBQlozY01ZZDhoSm01cTlrbC1BcGZBQ3BRcjM0LWk0MFBJdXhMc3JoREZaMS1UTW5XNnpUc0FnQ1Q1NHFPN1ZEb3ZtbEVRcWZB?oc=5",
-   "published": "Mon, 28 Dec 2026 12:51:13 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Explainer: Is the US attack on Cuba legal?",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
-   "published": "Mon, 28 Dec 2026 22:48:22 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5",
-   "published": "Mon, 28 Dec 2026 11:44:03 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "BBC",
-   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-   "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-   "published": "Tue, 29 Dec 2026 01:41:10 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Bombs and severed ties: What's next after US strikes on Cuba? By Lisa Lambert   and   Nadine Yousif Published 28 December 2026 Updated 9 hours ago De",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Putin admits Russian cruise missile entered Finnish airspace",
-   "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 28 Dec 2026 20:03:17 GMT",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Image source, Reuters/EPA By Amy Walker Published 28 December 2026 Russia's President Vladimir Putin has acknowledged Moscow's \"responsibility\" for a cruise missile that entered Finnish airspace last week. Speaking to Russian state media, Putin said he had tol",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-   "published": "Tue, 29 Dec 2026 09:13:04 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Getty Images Image caption, The commercial plane was flying from Abuja to Imo state when it crashed late on Monday (file photo) By Wycliffe Muia Published 29 December 2026, 07:58 GMT Updated 1 hour ago Four people, including a Ukrainian pilot, ha",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-   "published": "Tue, 29 Dec 2026 05:11:42 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, AFP via Getty Images Image caption, Thousands of people have been fleeing Gedaref state in recent days By Chris Graham Published 5 hours ago The United Nations has expressed concern over an escalation in fighting in eastern Sudan near the border",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-   "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-   "published": "Mon, 28 Dec 2026 19:00:14 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Image source, Supplied Image caption, Sergeant David Worcester and his beloved charge: Grinch McFly By Tabby Wilson Sydney Published 28 December 2026 When Sergeant David Worcester arrived at the scene of a fatal car accident in the Australian outback, he had n",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-   "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-   "published": "Tue, 29 Dec 2026 01:01:47 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Bombs and severed ties: What's next after US strikes on Cuba? Close The US struck a Cuban military base early on Monday morning, and in a Fox News interview, Preside",
-   "summary_status": "ok"
-  },
-  {
-   "source": "BBC",
-   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-   "published": "Tue, 29 Dec 2026 02:49:28 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Cuban drone pictures shared by Trump \"underwhelming\", says one analyst By Bernd Debusmann Jr ,  White House reporter   and   Joshua Cheetham ,  BBC V",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
-   "link": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
-   "published": "Tue, 29 Dec 2026 10:00:48 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Robert Tait in Washington The president has unleashed three military campaigns this year despite popular rejection of ‘forever wars’ Tue 29 Dec 2026 05.00 EST Last modified on Tue 29 Dec 2026 05.28 EST Share It doesn’t look like the foreign policy of a democra",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
-   "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-   "published": "Tue, 29 Dec 2026 09:05:45 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attack on Cuba – live updates Rowena Mason Whitehall editor Tue 29 Dec 2026 04.05 EST First published on Tue 29 Dec 2026 03.31 EST Share Prefer the Guardi",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
-   "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
-   "published": "Tue, 29 Dec 2026 06:40:41 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Libby Brooks Tue 29 Dec 2026 01.40 EST Last modified on Tue 29 Dec 202",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-   "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
-   "published": "Tue, 29 Dec 2026 05:34:15 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "China and EU among those condemning strikes as violation of international law as Trump leaves door open to further attacks US attack on Cuba – latest updates Justin McCurry with agencies Tue 29 Dec 2026 00.34 EST Last modified on Tue 29 Dec 2026 04.53 EST Shar",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
-   "published": "Tue, 29 Dec 2026 08:19:45 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action Get our breaking news email , free app or daily news podcast Zeina Khochaiche Tue 29 Dec 2026 03.19 EST Last modified on Tue 29 Dec 2026 03.42 EST Sh",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
-   "published": "Tue, 29 Dec 2026 04:57:00 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA Get our breaking news email , free app or daily news podcast Melissa Davey Medical editor Mon 28 Dec 2026 23.57 EST Last modified on Tue 29 D",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-   "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
-   "published": "Tue, 29 Dec 2026 10:51:44 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Pjotr Sauer Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Tue 29 Dec 2026 05.51 EST Last modified on Tue 29 Dec 2026 05.53 EST Share Vladimir Putin did something on Monday that was incredibly",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Ukraine on track to connect most renewable energy in almost five years",
-   "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-   "published": "Tue, 29 Dec 2026 06:00:42 GMT",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Jillian Ambrose Energy correspondent Tue 29 Dec 2026 01.00 EST Share Prefer the Guardian on Google Ukraine is on track to connect more renewable energy capaci",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
-   "published": "Tue, 29 Dec 2026 10:45:23 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Michael Shanks says government is ‘facing a line in the sand’ as decision on Rosebank oilfield approaches Alexandra Topping Political correspondent Tue 29 Dec 2026 05.45 EST Last modified on Tue 29 Dec 2026 05.50 EST Share Prefer the Guardian on Google The gov",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
-   "link": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
-   "published": "Tue, 29 Dec 2026 10:36:47 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network Jillian Ambrose Energy correspondent Tue 29 Dec 2026 05.36 EST Last modified on Tue 29 Dec 2026 05.38 EST Share Prefer the Guardian on Google The go",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-   "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-   "published": "Tue, 29 Dec 2026 10:09:46 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Julia Kollewe Tue 29 Dec 2026 05.09 EST Last modified on Tue 29 Dec 2026 05.58 EST Share Prefer the Guardian on Google Jobs in the UK are being “devoured” b",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
-   "published": "Tue, 29 Dec 2026 10:04:04 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Sightseers left disappointed after travelling for hours to see Levenshulme Waterfall following rapturous online reviews Hannah Al-Othman North of England correspondent Tue 29 Dec 2026 05.04 EST Last modified on Tue 29 Dec 2026 05.06 EST Share Prefer the Guardi",
-   "summary_status": "ok"
-  },
-  {
-   "source": "卫报",
-   "title": "Special educational needs overhaul in England is postcode lottery, minister says",
-   "link": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
-   "published": "Tue, 29 Dec 2026 09:57:43 GMT",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Georgia Gould says there is ‘a lot of work to do’ as councils warn of shortages of key professionals Geneva Abdul Tue 29 Dec 2026 04.57 EST Last modified on Tue 29 Dec 2026 05.30 EST Share Prefer the Guardian on Google The government’s overhaul of special need",
-   "summary_status": "ok"
-  },
-  {
-   "source": "纽约时报",
-   "title": "After U.S. Strikes, Cubans Worry What Comes Next",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
-   "published": "Tue, 29 Dec 2026 05:01:31 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Live Updates: World Leaders Denounce Attack on Cuba as Trump Warns He’s ‘Not Finished’",
-   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "published": "Tue, 29 Dec 2026 10:56:36 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-   "published": "Tue, 29 Dec 2026 10:04:29 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "2026 Was a Year of Gold-Fueled Chaos",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html",
-   "published": "Tue, 29 Dec 2026 05:01:22 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
-   "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
-   "published": "Tue, 29 Dec 2026 10:01:46 +0000",
-   "link_type": "original",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-   "published": "Tue, 29 Dec 2026 10:01:52 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
-   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-   "published": "Tue, 29 Dec 2026 05:01:05 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html",
-   "published": "Tue, 29 Dec 2026 10:00:56 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "Could Trump’s Strike on Cuba Give China More Room on Taiwan?",
-   "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-   "published": "Tue, 29 Dec 2026 10:55:20 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-   "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-   "published": "Tue, 29 Dec 2026 10:01:20 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "纽约时报",
-   "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
-   "published": "Tue, 29 Dec 2026 03:03:12 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "HTTPError"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Cubans describe shrapnel falling on homes during US attack",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 10:18:34 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Havana resident Angel Reiner was woken up by the US attack on the naval shipyard near his home on Monday, he describes the moment the whole house shook. Published On 29 Dec 2026 29 Dec 2026 Save Share Cubans describe shrapnel falling on homes during US attack",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Africa’s cocoa farmers should not foot Europe’s green bill",
-   "link": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 10:03:12 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "New EU deforestation rules make tracing cocoa back to the farm compulsory without guaranteeing payment to farmers for providing that proof. By Richard Munang Director of the United Nations University Africa Natural Resources. Published On 29 Dec 2026 29 Dec 20",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-   "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 09:43:25 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes. Listen Listen (3 mins) Save Share Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace on social media share-nodes Share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Black Sun, Crusader cross: How far-right symbols spread across borders",
-   "link": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 09:38:12 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The far right has a common symbology, drawn from Italian fascist slogans, Nazi imagery and Norse runes. An anti-Islam, anti-immigration far-right rally in Manchester, England [File: Nils Adler/Al Jazeera] An anti-Islam, anti-immigration far-right rally in Manc",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Seven killed as ethnic violence flares in India’s Manipur",
-   "link": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 09:17:09 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state. Listen Listen (3 mins) Save Share Seven killed as ethnic violence flares in India’s Manipur on social media share-nodes Share facebook x whatsapp-stroke c",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-   "link": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 09:08:44 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety. Listen Listen (4 mins) Save Share Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’ on social media share-nodes Share facebook x w",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 09:05:38 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power, as the country prepares for its first national election since gaining independence in 2011. Published On 29 Dec 2026 29 Dec 2026 Save Share Salva Kii",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-   "link": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 07:52:57 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister’s Department, Anwar says. Listen Listen (3 mins) Save Share Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role on social media share-nodes Share facebook",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Children in Yemen’s Sanaa live in fear of going to school",
-   "link": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 07:42:50 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children’s lives. Listen Listen (6 mins) Save Share Children in Yemen’s Sanaa live in fear of going to school on social media share-nodes Share facebook x what",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-   "link": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 07:39:20 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric. Listen Listen (8 mins) Save Share Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t on social media share-nodes Share face",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-   "link": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 07:05:12 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington’s military actions. Save Share Photos: Protests erupt worldwide in solidarity with Cuba against US strikes on social media share-nodes Share facebook x whatsapp-s",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-   "link": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 06:37:58 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz. Listen Listen (1 min) Save Share Qatari gas carrier struck by unidentified objects in Strait of Hormuz on social media share-nodes Share facebook x whatsapp-stroke",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-   "link": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 06:31:25 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Foreign minister’s yearend speech on US-China relations includes criticism of ‘arbitrary’ US attack on Cuba. Listen Listen (3 mins) Save Share China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties on social media share-nodes Share facebook",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-   "link": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 06:25:22 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report. Listen Listen (4 mins) Save Share Climate change linked to 19 of 24 extreme weather events in 2026: Report on social media share-nodes Share",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 05:45:00 +0000",
-   "link_type": "original",
-   "subcategory": "中东",
-   "summary": "Iran’s Foreign Minister Abbas Araghchi calls the US a ‘significant and urgent threat’ to global peace after US launched attacks on Cuba. play video play video Video Duration 00 minutes 59 seconds play-arrow 00:59 Al Jazeera visits a cafe overlooking the battle",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Thousands march in Havana to condemn US military strikes",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 05:22:18 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country. Díaz-Canel says Cuba will defend itself against further aggression. Published On 29 Dec 2026 29 Dec 2026 Save Share Thousands march in Havana to c",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-   "link": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 04:38:17 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "A storm knocked down trees and power lines on the US East Coast, with falling trees killing two people in Virginia and one in New York. Listen Listen (3 mins) Save Share Storm kills at least three on US East Coast, strands drivers in heavy snow on social media",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-   "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 03:57:13 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "The Financial Conduct Authority also warned tech firms they could face regulatory action if AI agents provide financial services. Listen Listen (2 mins) Save Share UK watchdog warns consumers against sharing bank logins with AI agents on social media share-nod",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "At least two dead, several missing in western Germany building collapse",
-   "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 03:20:50 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday. Listen Listen (2 mins) Save Share At least two dead, several missing in western Germany building collapse on social media share-nodes Share facebook x whatsap",
-   "summary_status": "ok"
-  },
-  {
-   "source": "半岛电视台",
-   "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-   "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-   "published": "Tue, 29 Dec 2026 02:30:44 +0000",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off the fallout from attacks on the Caribbean island. Listen Listen (3 mins) Save Share Asia’s stock markets climb, shrugging off US strikes on Cuba on social media share-nodes Share fa",
-   "summary_status": "ok"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Protests erupt after US strikes on Cuba",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWluR0w2N3A0NW12MGlMN1pKME5VaGJwRDEtVXB1TkRfaDMwU3hpQzB4MlUtU1BSc2pva3dnd2pYc3pESmMzeE4yUlRJMk1CSlcwdUZCLVBfX1JBYi1XX2NZT2JxQTc4djdhT2J2dlBacVRkLWs3d0lsRnJMb0hOdnZSU2JxTnpfN1ZyOG9DV2JNMGExRlpWbkR6WnQ?oc=5",
-   "published": "Tue, 29 Dec 2026 00:24:00 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
-   "published": "Tue, 29 Dec 2026 07:26:36 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "China condemns US strike on Cuba but hails steady ties with Washington",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-   "published": "Tue, 29 Dec 2026 09:29:17 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Serbia's Saicic set to win presidential vote-pollster",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
-   "published": "Sun, 27 Dec 2026 20:18:44 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "黑海欧洲",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
-   "published": "Tue, 29 Dec 2026 09:19:32 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5",
-   "published": "Sat, 26 Dec 2026 15:02:27 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "India's Yes Bank rises as Japan's SMFG aims to increase stake",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEJPNUJWRmxsLTNlSVhJMDhET0lSVUstYlhlNGZJWVMweHpVY0E2RkJOUUZrWUMtRGxScGlsZ2JCcW9CZGliaUdESTZFOG9XZ0t5TVNYUzJEWnZSU21LenRfaktjbXJuekNfN3VsWG9PVGFTM2ppbUhoTGJKNHZfYUx3VG93S3JUeUxkdlYzSGxnOFdEN3VUMzBZRVkzZUl3RWR3?oc=5",
-   "published": "Mon, 28 Dec 2026 04:23:51 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "路透社（GoogleNews转链）",
-   "title": "Trump says US struck military targets in Cuba, destroyed weapons",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUlYV21tZ0x2RDN1emFjVVpmVWsxMFFEdkVrcDFVSTBPMF9VOUpYRERFTlhnaGdKcTVMRlBzbkFHOW5rNmdOMzNpZ1NEbDFSUTBkM3NNMzQxTDJ5bnNWUXpYV19tTVIzN0JPQXpVbjR2QWlZLVJHNnh6anFsbWVnQi16cEFPb1ZtWGJjTDcxM1g1eTc1SklkajV4S0hjTW1PaDBlZmJ6WFo?oc=5",
-   "published": "Mon, 28 Dec 2026 09:14:31 GMT",
-   "link_type": "google_news_redirect",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
   {
    "source": "BBC",
    "title": "US strike on Havana in maps and images",
@@ -3559,6 +1599,636 @@
    "title": "China extends loan interest subsidy plans through 2027 to boost demand, investment",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0RSVFBvM1JiTjJpa3FIMUd4MUdtRmNqVmNocExKQ2RWSkFlczhkY2I0MXM4WEgwTHl4U1hHNEpVTnRDZ0pCV0o2QjhhOEZmYXRPdExOYU94dldPQkJsTnFENDZFZHdxRmxqdEZkaEI1NnpoMEVodkl1YTJEOTVmeEJSNjZER2RUSU9uYkdFM2JMUlI0VUJCYmtfdmptdkNyUnVnU3pES0pNdHZsY3FRNUNPdzk1ZUVUWHBZdg?oc=5",
    "published": "Tue, 29 Dec 2026 09:03:26 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 13:14:06 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Image source, Getty Images Image caption, Moscow carried out a combined drone-and-missile attack on Ukraine hours before the new year ceasefire kicks in By Laura Gozzi Published 30 December 2026, 11:29 GMT Updated 2 hours ago Russia and Ukraine have traded dea",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 15:10:12 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Watch: Gucci parent company boss says they milk customers 'like cows' By Faarea Masud Business reporter Published 30 December 2026, 13:09 GMT Updated",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 15:32:19 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Bloomberg via Getty Images Image caption, Alexandr Wang, chief AI officer of Meta, during the Bloomberg Tech conference in San Francisco in June By Laura Cress Technology reporter Published 36 minutes ago Meta's chief AI officer Alexandr Wang has",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+   "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 08:25:19 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images Image caption, South Korea has tightened its decades-old adoption processes after allegations of widespread malpractices By Suhnwook Lee ,  BBC Korean   and   Koh Ewe Published 7 hours ago Once known as the world's largest \"baby expo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 15:35:16 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, AFP via Getty Images Image caption, The government has condemned the attacks targeting religious communities (file photo) By Basillioh Rukanga   and   Jose Tembe ,  Reporting from Maputo Published 30 December 2026, 15:01 GMT Updated 32 minutes ag",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Resident investigated after eight killed in German building collapse",
+   "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 11:30:30 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Reuters By Florence Freeman Published 4 hours ago German police are investigating whether a resident caused an explosion that led to the collapse of a building in the western city of Leverkusen, killing eight people including a seven-year-old gir",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+   "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 10:28:38 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Reuters Image caption, Investigators have recovered the aircraft's black box to help find the cause of the accident By Wycliffe Muia   and   Thomas Naadi ,  BBC Africa Published 5 hours ago The sole survivor of a plane crash in south-eastern Nige",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Corsican crime figure shot dead in French Riviera",
+   "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 11:50:23 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, AFP/French police Image caption, Two police images of Joseph Menconi from 2003 By Paul Kirby Europe digital editor Published 4 hours ago Corsican crime figure Joseph Menconi has been shot dead in his car in the centre of Cannes on the southern Fr",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "New Dune film to be released in China despite cancellation of premiere",
+   "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 12:51:21 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Reuters Image caption, The film has been listed on an official Chinese film schedule to be released on Thursday By Ian Youngs Culture reporter Published 3 hours ago The release of Hollywood movie Dune: Part Three is to go ahead in China, despite",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 11:56:25 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Lagos Police Command Image caption, Hundreds of people had turned up for the show By Mansur Abubakar Reporting from Abuja Published 4 hours ago Nigerian singer Seyi Vibez has been declared wanted by police after he allegedly failed to show up at",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+   "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 13:02:34 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played A Ukrainian's double life as a stage director and air defence volunteer Close Less than a month after Kyiv's Opera House was almost hit by a Russian ballistic missil",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "published": "Wed, 30 Dec 2026 15:41:22 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US LIVE  Updated  27m ago Léonie Chao-Fong (now); Taz Ali and Emily Mackay (earlier) Wed 30 De",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "DSA statement praising Cuban regime draws criticism from some Democrats",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+   "published": "Wed, 30 Dec 2026 15:37:27 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Democratic socialist group extolled the Cuban government while condemning the US’s illegal military strike Edward Helmore Wed 30 Dec 2026 10.37 EST Last modified on Wed 30 Dec 2026 11.05 EST Share Prefer the Guardian on Google A statement by the Democratic Soc",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+   "link": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+   "published": "Wed, 30 Dec 2026 13:02:45 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "First US pope says wellbeing of Cuban people should be prioritised, in first public response to strike on naval shipyard US attack on Cuba – latest updates Rory Carroll Wed 30 Dec 2026 08.02 EST Last modified on Wed 30 Dec 2026 08.53 EST Share Prefer the Guard",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+   "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+   "published": "Wed, 30 Dec 2026 08:00:13 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikely Tom Phillips Latin America correspondent Wed 30 Dec 2026 03.00 EST Last modified on Wed 30 Dec 2026 09.15 EST Share Prefer the Guardian on Google D",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+   "published": "Wed, 30 Dec 2026 14:00:25 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Tess Ikonomou Wed 30 Dec 2026 09.00 EST Last modified on Wed 30 Dec 2026 09.02",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Woman who was Tasered at high school aged 16 secures secret settlement from state of Queensland",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/31/woman-tasered-high-school-aged-16-secures-secret-settlement-state-queensland-ntwnfb",
+   "published": "Wed, 30 Dec 2026 14:00:22 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Disabled Indigenous woman Alice was Tasered at school in 2020 after being interviewed alone by police about alleged sexual abuse Get our breaking news email , free app or daily news podcast Andrew Messenger Wed 30 Dec 2026 09.00 EST Last modified on Wed 30 Dec",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+   "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "published": "Wed, 30 Dec 2026 15:46:36 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end war Peter Beaumont Wed 30 Dec 2026 11.02 EST First published on Wed 30 Dec 2026 07.12 EST Share Prefer the Guardian on Google Rus",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+   "link": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+   "published": "Wed, 30 Dec 2026 12:53:11 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Julia Kollewe Wed 30 Dec 2026 07.53 EST Last modified on Wed 30 Dec 2026 08.51 EST Share Prefer the Guardian on Google Aldi’s festive takings flat",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
+   "published": "Wed, 30 Dec 2026 10:58:37 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Home Office says French unit will monitor wider stretches of Channel being used to smuggle people to UK Matthew Weaver and agencies Wed 30 Dec 2026 05.58 EST Last modified on Wed 30 Dec 2026 10.55 EST Share Prefer the Guardian on Google A new French police uni",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+   "link": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+   "published": "Wed, 30 Dec 2026 14:36:14 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Peter Beaumont Senior international correspondent Wed 30 Dec 2026 09.36 EST First published on Wed 30 Dec 2026 07.13 EST S",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Millions risk too-high energy bills if they miss meter reading deadline this week",
+   "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
+   "published": "Wed, 30 Dec 2026 15:38:45 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The 4m-plus households on standard tariffs who do not have smart meters are urged to take action Zoe Wood Wed 30 Dec 2026 11.02 EST First published on Wed 30 Dec 2026 10.38 EST Share Prefer the Guardian on Google Millions of Britons risk paying higher energy b",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
+   "link": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+   "published": "Wed, 30 Dec 2026 15:13:39 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "One officer who attended house of David and Delphine Parkes last year vomited as the smell was so bad Robyn Vinter North of England correspondent Wed 30 Dec 2026 10.13 EST First published on Wed 30 Dec 2026 09.51 EST Share Prefer the Guardian on Google A famil",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups",
+   "link": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
+   "published": "Wed, 30 Dec 2026 15:00:23 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Silence Elbit Drones and People Against Genocide use similar tactics to PA and say they are making similar impact Haroon Siddique Legal affairs correspondent Wed 30 Dec 2026 10.00 EST Last modified on Wed 30 Dec 2026 10.02 EST Share Prefer the Guardian on Goog",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
+   "link": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
+   "published": "Wed, 30 Dec 2026 13:00:22 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge ‘Labour must not abandon its 1.5m homes target. It needs to take the brakes off’ Kiran Stacey Policy editor Wed 30 Dec 2026 08.00 EST Last modified on W",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+   "published": "Wed, 30 Dec 2026 12:55:52 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "published": "Wed, 30 Dec 2026 15:52:13 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+   "published": "Wed, 30 Dec 2026 12:31:35 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
+   "link": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html",
+   "published": "Wed, 30 Dec 2026 10:00:07 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Award-Winning Australian Writer Denies Using A.I.",
+   "link": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
+   "published": "Wed, 30 Dec 2026 13:42:03 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
+   "published": "Wed, 30 Dec 2026 15:47:50 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 15:31:35 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv, while missile and drone attacks knocked out water and power supplies in parts of the Ukrainian capital. The strikes came hours before a two-day holiday ceasefire was due to",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+   "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 15:25:56 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Sudan’s foreign minister told Al Jazeera that they have ‘neutralised’ the group that attacked its border with Ethiopia. Listen Listen (3 mins) Save Share Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups on social media share-nodes Shar",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+   "link": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 15:08:04 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "SpiceJet has cancelled all flights from December 5 until January 21, but its cofounder says talks are ongoing to save it. Listen Listen (2 mins) Save Share Indian airline SpiceJet extends flight suspensions as financial woes deepen on social media share-nodes",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Germany questions legality of US strikes on Cuba",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 15:02:12 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Germany says US strikes on Cuba have no basis in international law, becoming the third NATO country to criticise the attack after France and the UK. President Donald Trump said the strikes targeted military facilities in Havana over an alleged ‘drone and missi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
+   "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 15:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "40 years after the Chernobyl disaster, a man returns to the Exclusion Zone to preserve a disappearing culture amid war. Read more Rostyslav Omeliashko has spent more than 30 years recording the lives, objects and homes of people displaced from the Chernobyl ex",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+   "link": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 14:26:40 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true. Listen Listen (7 mins) Save Share Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts on social media share-nodes Sha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Tourist bypasses security and parachutes from Tower of Pisa",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 14:05:55 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before bypassing internal safety barriers and parachuting from an upper level, landing safely on the lawn below. Police later tracked him down, seized his equipment and referred him to j",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Which countries support US aggression towards Cuba, and why?",
+   "link": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 14:02:56 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Latin American support for Trump’s strike on Cuba is down to transactional interests as well as ideological affinity, observers say. Listen Listen (5 mins) Save Share Which countries support US aggression towards Cuba, and why? on social media share-nodes Shar",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+   "link": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 13:59:10 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Yair Fink, a Democrats party lawmaker, says appointment of ‘convicted terrorist’ as head of committee ‘makes no sense’. Listen Listen (3 mins) Save Share Ben-Gvir’s appointment as head of Knesset child rights body draws criticism on social media share-nodes Sh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+   "link": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 13:51:50 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so. Listen Listen (11 mins) Save Share ‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims? on social media share-nodes Share facebook x",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Train crashes into SUV stuck on railway tracks in New York",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 13:13:07 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Footage captures the moment a train slams into an SUV stuck on a railway track in New York, sending it spinning into a crossing barrier. Authorities said the driver had taken a wrong turn and everyone in the vehicle had escaped safely before the collision. Pub",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+   "link": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 13:10:22 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season. Listen Listen (1 min) Save Share Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil on social media share-nodes Share facebook x whatsapp-stroke",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
+   "link": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 12:53:38 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers. Listen Listen (6 mins) Save Share How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report on social media share-nodes Share facebook",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
+   "link": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 12:49:36 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition. Listen Listen (1 min) Save Share German police suspect Leverkusen explosion that killed eight was deliberate on social media share-nodes Share facebook x whats",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 12:18:53 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters over the referral of an explosives case to Lebanon’s Judicial Council. Tensions remain high after weeks of demonstrations and confrontations with security forces. Published",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Giant hailstones pelt Argentina during severe storm",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 11:59:18 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in just 35 minutes. The downpour triggered flash floods that swept cars away and caused power cuts and traffic disruption. Published On 30 Dec 2026 30 Dec 202",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+   "link": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 11:51:06 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda. Listen Listen (2 mins) Save Share UAE orders trial of flydubai co-pilot for attempted murder and hijacking on social media share-nodes Share facebook x whatsapp-st",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Fan violence halts football game in Mogadishu",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 11:33:35 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game in Mogadishu. The circumstances of his death remain unclear. Fans threw stones, police fired tear gas and the match was abandoned in stoppage tim",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+   "link": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 11:28:25 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Kataib Hezbollah reports ‘positive outcomes’ but has not agreed to disarm, as Baghdad targets June 30 deadline. Listen Listen (4 mins) Save Share Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group on social media share-nodes Share facebo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+   "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 10:53:25 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Authorities say the operation is aimed at eliminating ‘terrorism’ after former PM’s attempted return triggered violent clashes. Listen Listen (4 mins) Save Share Bangladesh launches security crackdown after Sheikh Hasina’s failed return on social media share-n",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why Iran has warned South Korea over naval operations near Hormuz",
+   "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 10:49:17 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Iran warns that South Korea will face ‘consequences’ for expanding naval operations to areas nearer its shores. Listen Listen (7 mins) Save Share Why Iran has warned South Korea over naval operations near Hormuz on social media share-nodes Share facebook x wha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Amsterdam protesters condemn US military strikes on Cuba",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 10:15:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Amsterdam became the latest city to see protests against US military intervention in Cuba, with demonstrators defending the island’s right to sovereignty and calling for international solidarity. Protesters also accused the Dutch government of failing to adequ",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+   "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 09:16:55 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel. Listen Listen (3 mins) Save Share UN warns heavy rain worsening Gaza crisis as tents flood for second day on social media share-nodes Share fac",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
+   "link": "https://www.washingtonpost.com/world/2026/12/30/kim-jong-un-says-us-actions-cuba-justify-north-koreas-military-expansion/",
+   "published": "Wed, 30 Dec 2026 15:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "How CNN’s Havana bureau chief is covering the U.S. attack on Cuba",
+   "link": "https://www.washingtonpost.com/national-security/2026/12/30/what-its-like-be-an-american-journalist-cuba-covering-attack/",
+   "published": "Wed, 30 Dec 2026 11:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "How Trump seized Maduro and remade Venezuela into a vassal state",
+   "link": "https://www.washingtonpost.com/world/2026/12/30/how-trump-seized-maduro-remade-venezuela-into-vassal-state/",
+   "published": "Wed, 30 Dec 2026 10:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "World stocks, dollar steady ahead of Fed minutes",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+   "published": "Wed, 30 Dec 2026 13:07:36 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5",
+   "published": "Tue, 29 Dec 2026 21:28:34 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnUzYkRneHduRm40RmFmbUNFazBqSjJUUUI5LVVBLUxqbEZNU0E2eU1tZHNlSmNmR2VZY2J0TU1KWTZTYkpFeFAxSDF6bU1OSmdoUmxHU3RDM2lYSVdtQzNOWndEai1vWU5ySXZjVjBNU3hfVHZUV042RWR6SVBDWDhDa0RONDVZa0U2T0VxdkVyT1FjR01uY291WkhHT0pfcGtndnRCUFZvdw?oc=5",
+   "published": "Tue, 29 Dec 2026 17:02:07 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Turkey says its Russian S-400 defence systems have left the country",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
+   "published": "Wed, 30 Dec 2026 11:19:29 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+   "published": "Wed, 30 Dec 2026 10:33:23 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "American Air suspends Cuba flights through the New Year after US strikes",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5",
+   "published": "Mon, 28 Dec 2026 12:09:00 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
    "summary": "",
