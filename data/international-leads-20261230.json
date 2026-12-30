@@ -1,8 +1,8 @@
 {
  "date": "2026-12-30",
- "fetched_at": "2026-12-30 02:51:31",
+ "fetched_at": "2026-12-30 08:40:44",
  "family": "international",
- "total": 60,
+ "total": 111,
  "items": [
   {
    "source": "BBC",
@@ -601,6 +601,516 @@
    "published": "Mon, 28 Dec 2026 01:33:00 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 29 Dec 2026 20:40:58 GMT",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, US strike on Cuba violated international law, UN secretary general says By Henry Moore Published 29 December 2026 The US has insisted that Cuba poses",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 29 Dec 2026 21:34:32 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Watch: Cubans in Havana share mixed views on US strikes By Will Grant BBC's Mexico, Central America and Cuba correspondent Published 3 hours ago With",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "published": "Tue, 29 Dec 2026 21:44:29 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates Rory Carroll and Ariana Baio Tue 29 Dec 2026 16.44 EST First published on Tue 29 Dec 2026 14.06 EST Share Prefer the Gu",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+   "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+   "published": "Tue, 29 Dec 2026 21:03:34 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Keely Aouga Tue 29 Dec 2026 16.03 EST Share Prefer the Guardian on Google Nasa and the Canadian Space Agency (CSA) conducted a third and final sp",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+   "published": "Tue, 29 Dec 2026 20:16:21 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress Shrai Popat Tue 29 Dec 2026 15.16 EST Last modified on Tue 29 Dec 2026 16.02 EST Share Prefer the Guardian on Google The Trump administration ’s mil",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+   "published": "Tue, 29 Dec 2026 23:05:41 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast Nino Bucci and Achol Arok Tue 29 Dec 2026 18.05 EST Last modified on Tue",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+   "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+   "published": "Tue, 29 Dec 2026 22:09:49 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns Stephanie Convery Tue 29 Dec 2026 17.09 EST Last modified on Tue 29 Dec 2026 19.09 EST Share Prefer the Guardi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+   "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+   "published": "Wed, 30 Dec 2026 00:05:50 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s Law Nadeem Badshah Tue 29 Dec 2026 19.05 EST Last modified on Tue 29 Dec 2026 19.18 EST Share Prefer the Guardian on Google Philomena Lee, whose search",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+   "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+   "published": "Wed, 30 Dec 2026 00:00:10 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Gwyn Topham Tue 29 Dec 2026 19.00 EST First published on Tue 29 Dec 2026 08.01 EST Share Prefer the Guardian on Google Brit",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
+   "published": "Tue, 29 Dec 2026 20:07:37 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Nadeem Badshah Tue 29 Dec 2026 15.07 EST Last modified on Tue 29 Dec 2026 15.22 EST Share Prefer the Guardian on Google Heavy snow and ice are expect",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+   "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+   "published": "Tue, 29 Dec 2026 19:39:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Behind Trump’s Western Hemisphere Power Play",
+   "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+   "published": "Wed, 30 Dec 2026 00:05:49 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+   "published": "Tue, 29 Dec 2026 22:45:09 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+   "published": "Tue, 29 Dec 2026 22:32:24 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+   "published": "Tue, 29 Dec 2026 21:59:24 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Ripple Effects From the Cuba Strikes",
+   "link": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+   "published": "Tue, 29 Dec 2026 20:42:31 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "The Pope Got a Surprise Present: A Puppy",
+   "link": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+   "published": "Tue, 29 Dec 2026 22:46:05 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Dirtier Air, Dirtier Water",
+   "link": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+   "published": "Tue, 29 Dec 2026 19:53:48 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Several Cuban Activists Arrested After U.S. Strike",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+   "published": "Tue, 29 Dec 2026 19:54:01 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Here’s the latest.",
+   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+   "published": "Wed, 30 Dec 2026 00:30:13 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+   "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 00:01:08 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Border residents weigh security concerns against family ties and livelihoods. Listen Listen (5 mins) Save Share Yobe residents divided over Mahamid Arab arrivals from Niger on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Jaz",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 00:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "US president says Iran ‘holding out’ over Democratic ‘retribution’ threats once the party takes Congress on January 3. play video play video Video Duration 04 minutes 20 seconds play-arrow 04:20 US claims to destroy Iranian sea drone amid Hormuz shipping incid",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Astronauts complete spacewalk to repair ISS cooling system",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 23:58:34 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to finish replacing a faulty cooling pump on the outside of the International Space Station. NASA says the pump is now working normally. Published On 29 Dec 2026 29 Dec 2026 Sa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Manchester City draw at Everton to stumble in Premier League title race",
+   "link": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 23:52:07 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear. Listen Listen (4 mins) Save Share Manchester City draw at Everton to stumble in Premier League title race on social media share-nodes Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+   "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 23:44:52 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack. Listen Listen (8 mins) Save Share What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba? on social media share-nodes Share fac",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+   "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 23:42:03 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "South Korea’s parliament voted to extend its naval unit’s mandate to waters south of Oman to aid ship transits. Listen Listen (3 mins) Save Share Iran warns Seoul over expanding naval operations near Strait of Hormuz on social media share-nodes Share facebook",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 23:24:49 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water. Listen Listen (2 mins) Save Share Zelenskyy warns Russia planning significant New Year’s Eve missile attack on social media share-nodes Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 23:12:08 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Palestinian-American Hatem Mohtaseb was on his way back to the US after visiting family in Jerusalem when he was detained by Israeli forces. He’s being held in Ofer prison, notorious for torture. His wife, Jenna Hassan, told Al Jazeera’s Hala Al Shami that nob",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+   "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 21:44:57 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy. Listen Listen (9 mins) Save Share Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine? on social media share-nodes Share facebook x",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 21:39:58 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "“We are willing to shed blood to protect it.” Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby. The group rejects disarmament and says seized explosives were meant to confront Israeli forces occupyi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Driver rescued alive after four days buried under snow in Kashmir",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 21:17:55 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris. Heavy snowfall and avalanches have killed at least 23 people across Jammu and Kashmir, while hundreds of tourists remain stranded. Published",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+   "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 21:06:31 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors. Listen Listen (4 mins) Save Share Over 5,700 people died trying to reach Spain this year, aid group says on social media share-nodes Share facebook x whatsapp-stroke co",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why a white man is fighting to keep a Caribbean island Black",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 20:45:22 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis. Al Jazeera’s Ahmed Ghoneim explains why some residents fear a new form of colonialism. Published On 29 Dec 2026 29 Dec 2026 Save Share Why a white man is",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why has Trump attacked Cuba now?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 20:42:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Western allies say the US strike violates international law. Read more US President Donald Trump is warning Cuba it could face more attacks, and is threatening a repeat of the operation in Venezuela. Criticism has been mounting at home and abroad, with many ca",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+   "link": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 20:10:37 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country. Listen Listen (2 mins) Save Share Argentina raises price of ‘golden passport’ offering investors citizenship on social media share-nodes Share facebo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 20:01:36 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "From Japan to Canada, protesters have rallied against US air strikes on Cuba. Demonstrators condemned what they call American imperialism and questioned Washington’s justification for the attack. They are demanding respect for Cuba’s sovereignty. Published On",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "MSF suspends South Sudan clinics after staff attacks",
+   "link": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 20:01:23 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "French aid group halts operations at two clinics after staff faced armed threats and harassment. Listen Listen (3 mins) Save Share MSF suspends South Sudan clinics after staff attacks on social media share-nodes Share facebook x whatsapp-stroke copylink google",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "UN Security Council members spar over US strike on Cuba, international law",
+   "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 19:15:05 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "China and Russia were among the members warning that the US was destabilising the international order, despite the Trump administration’s arguments. Listen Listen (7 mins) Save Share UN Security Council members spar over US strike on Cuba, international law on",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israel joining UNICEF board despite killing over 20,000 children",
+   "link": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 19:13:28 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "The Israeli military remains on the UN blacklist for grave violations against children. Listen Listen (3 mins) Save Share Israel joining UNICEF board despite killing over 20,000 children on social media share-nodes Share facebook x whatsapp-stroke copylink goo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 18:52:52 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "“Damn right to give that order.” US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council. He claimed Havana’s alleged offensive weapons programme threatened US energy shipping routes, likening Cuba to Yemen’s",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+   "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 18:51:11 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence. Listen Listen (4 mins) Save Share India says Bangladesh’s ousted PM Hasina wants to return voluntarily on social media share-nodes Share facebo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+   "link": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 18:48:27 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas. Listen Listen (4 mins) Save Share US expands Tesla door handle probe to almost all vehicles in the country on social media share-nodes Share facebook x whats",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+   "link": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+   "published": "Tue, 29 Dec 2026 18:43:30 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Sudan Doctors Network warns of further deaths as disease spreads in an overcrowded prison in Sudan’s Darfur region. Listen Listen (5 mins) Save Share At least 69 die in Sudan’s RSF-run prison in a week, doctors group says on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
+   "link": "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/",
+   "published": "Tue, 29 Dec 2026 23:29:41 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Cleanup underway at Havana port after U.S. strikes, satellite imagery shows",
+   "link": "https://www.washingtonpost.com/world/2026/12/29/cleanup-underway-havana-port-after-us-strikes-satellite-imagery-shows/",
+   "published": "Tue, 29 Dec 2026 21:58:34 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Photographer recounts the extreme poverty he witnessed in Cuba",
+   "link": "https://www.washingtonpost.com/world/2026/12/29/photographer-recounts-extreme-poverty-he-witnessed-cuba/",
+   "published": "Tue, 29 Dec 2026 19:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump's remarks raise concerns in Taiwan over US policy shift",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
+   "published": "Tue, 29 Dec 2026 13:54:24 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "For most Cubans, day-to-day survival remains the priority",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW5ZTm1RZXplTEN2RFI5aVlaSlRpbWdRMmlETnNjQWVHRFVxUUJMUmJLY01QTW8td1AtQ3djYjVnbzV4UnFaYWtxWGc2emtCd3ZpbmxWUHhpY1c1czBMVGI0OVdTM2Y3SzlaLXdFZGRYZ2ZVOU1VTjd3THllNVFhRE84dzRaWHFUaGJ4bURJRFJDckNDdnZjNGtIYjgwR1FR?oc=5",
+   "published": "Tue, 29 Dec 2026 18:36:10 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+   "published": "Tue, 29 Dec 2026 19:41:19 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjNTWkpsNU5yZnBubFl5SnRUMHhYTGpTSzczTmtpMzlKclg2SVFvME9uY1pPZFlJZVFtd0tQZDVaWkhXTWoxUDFxeE1TTTJRb2l1TUIxRUtjbjc5VFR6cmYxWkpMRFRrVVdIa0FzdDNhSXFEaGp1aTZfYzVaYmZsaWdOY0tFZzlWZnpxUG5wbDVJZzllZWczTlhTc3pic21nWWVVNUJmUHowNWpmS0dYYVVkWEUwdWdJdUNEMnQyS182NkV5R1E?oc=5",
+   "published": "Mon, 28 Dec 2026 11:46:14 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Iran says Iraq capable of resolving tensions with armed factions",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXo3RnJhOE1PenBxU0pkaUk0MmUxNEhQU0h2Qi1sSTRHWVRXRm82czFvaGh0SWJReDM4VUcwbkpGMFRHODFxbFlGWFJBU1Q2ME5IUVBlQ0tqUkZzZXR5clBJUl9Xb0YyZzREZXVBY1JReDVvMHlRVTdNaUttYmZ3cFV2SXZRck5NOEZZWWFkWnR6bjBuQnByVkNWem1WNUV3QTRsQ054MzJ4RFhKNVh6T3NaOWZZZw?oc=5",
+   "published": "Mon, 28 Dec 2026 09:43:49 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
    "summary": "",
    "summary_status": "skip"
   }
