@@ -1,1699 +1,9 @@
 {
- "updated_at": "2026-12-30 08:40:44",
+ "updated_at": "2026-12-30 15:56:22",
  "window_hours": 48,
  "family": "taiwan",
  "total": 420,
  "items": [
-  {
-   "source": "自由时报（国际）",
-   "title": "古巴總統首度在空襲後於電視露面 稱無意攻擊美國",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686376",
-   "published": "Tue, 29 Dec 2026 04:12:04 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "古巴外交部長羅德里格斯（左，Bruno Rodriguez）、古巴總理馬雷羅（左二，Manuel Marrero）、古巴總統狄亞士－卡奈（中，Diaz-Canel）和他的妻子奎斯塔（Lis Cuesta）當地時間28日手持小幅古巴國旗，在首都哈瓦那的美國大使館前「反帝國主義廣場」遊行。（法新社） 美國政府主張，稍早空襲哈瓦那是因為古巴對美國構成「威脅」。古巴總統狄亞士－卡奈今天就此反駁稱，古巴「絕對不會攻擊美國」。他也批評美國政府試圖「消滅」古巴。法新社報導，狄亞士－卡奈（Diaz-Canel）今天在美國空襲古巴首",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "焦點股》華新科：法說報喜 股價勁揚",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686499",
-   "published": "Tue, 29 Dec 2026 10:10:36 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "被動元件二哥華新科（2492）昨日舉行法說會，預估明年AI營收比重將達25-30%；華新科一度衝上最高225元，截至9:54分為止，股價上漲13.5元、暫報222.5元、漲幅超過6%，成交量超過5500張，不少散戶高喊「等很久了」、「晚餐吃牛排」。華新科昨日表示，明年產能年增約10%、不過，價格預估將上漲20%以上，預料營收及獲利將更上一層樓，未來營運仍將聚焦於AI、車用、低軌衛星相關產品的規格提升及新品推出，產品如高壓電容、高溫高可靠度被動元件、薄膜電阻等；法人則表示，看好2027年華新科的營運發展，主要是產業仍",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "美股最危險的不是半導體！研究揭2產業崩盤風險 機率最高80％",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686426",
-   "published": "Tue, 29 Dec 2026 09:57:40 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "美股近期走勢受到市場關注，不過最新研究指出，目前美國整體股市出現大幅崩盤的風險，並未明顯高於歷史平均水準，投資人暫時無須過度恐慌。然而，部分產業因過去漲幅過大，估值風險逐漸升高，其中以石油與天然氣煉製及行銷業、黃金產業最值得警惕，未來崩跌機率最高可能達80%。根據《MarketWatch》報導，這項名為《Bubbles for Fama》的研究，由哈佛大學學者 Robin Greenwood、Andrei Shleifer，以及香港大學學者 Yang You 共同完成，主要用來預測市場崩盤風險。研究將「崩盤」定義為",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "台灣人熟悉的一風堂出事了！獲利暴跌財報亮紅燈 原因很現實",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686460",
-   "published": "Tue, 29 Dec 2026 09:54:59 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "日本知名豚骨拉麵連鎖品牌「博多一風堂」（Ippudo）過去憑藉海外展店與觀光商機快速擴張，如今卻面臨獲利急速下滑的困境。營運母公司「力之源控股」（Chikaranomoto Holdings）公布的最新財報顯示，2027年會計年度上半年（2026年4月至9月）淨利僅1億7300萬日圓（約3463萬元新台幣），較去年同期暴跌82.8％，營業利益也大減51.9％。其中，海外門市事業更從去年同期獲利2億9500萬日圓（約5905萬元新台幣），轉為虧損5100萬日圓（約1021萬元新台幣），成為拖累整體獲利的重要因素。日媒",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "美國空襲古巴引發美元搶購潮 日圓貶至7月以來最低點",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686424",
-   "published": "Tue, 29 Dec 2026 09:52:25 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "美軍週一（28日）對古巴首都哈瓦那的軍事設施發動攻擊，引發美元搶購潮，日圓兌美元匯率一度貶至162.91，隨後跌幅收窄，週二（29日）早盤持續在162.6上下波動。由於日圓匯率再次接近美日兩國今年稍早干預時的水位，交易員們正密切關注當局準備再次出手的跡象。《彭博》報導，美銀策略師科恩（Alex Cohen）表示，即使佳節交易環境發揮了一定作用，市場明年仍應保持警惕，密切關注市場動態，尤其是在市場波動變得毫無秩序的情況下。預計在實際介入發生之前，口頭干預的力道會逐漸增加。請繼續往下閱讀... 週一，美國總統川普表示，",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "美國卡中國晶片、盟友卻先受傷？外媒一文揭「這2家受傷最深」",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686418",
-   "published": "Tue, 29 Dec 2026 09:50:20 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "美國新一輪晶片出口管制措施即將上路，不僅可能加劇美中緊張關係，也可能衝擊全球半導體供應鏈。《美聯》報導，從美國晶片商、荷蘭設備大廠艾司摩爾（ASML），到日本及南韓的人工智慧（AI）硬體供應商，都可能受到影響。對此，中國也發出警告將採取反制措施。據報導，艾司摩爾可能是受該法案影響最嚴重的企業之一。因為新法要求美國盟友在150天內配合相關限制，艾司摩爾可能因此必須停止向中國銷售DUV微影設備，或為已安裝的設備提供維護。此外，日本東京威力科創也恐受重大影響。請繼續往下閱讀... 據報導，這項晶片法案獲美國國會參眾兩院通",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "黃金大跌！2027「挑戰價」曝光",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686476",
-   "published": "Tue, 29 Dec 2026 09:45:12 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "週一（28日）黃金價格下跌，而專家認為，地緣政治、油價和通膨風險在2027年仍將至關重要，並預期，2027年金價有望反彈至每盎司4000至4200美元。黃金現貨下跌1.4%，報每盎司3590.04美元。請繼續往下閱讀... 美國黃金期貨下跌1.2%，報每盎司3603.10美元。《路透》報導，StoneX資深市場策略師帕維洛尼斯（Daniel Pavilonis）說：「我認為最主要的因素是美元走強，而大宗商品普遍下跌，這會對金屬價格造成壓力。我認為金屬可能還會再跌一波。」 投資人接下來將關注Fed週三公布的最新會議紀",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "焦點股》欣興：投信停損賣壓終於結束！報復性反彈強攻漲停",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686454",
-   "published": "Tue, 29 Dec 2026 09:24:19 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "IC載板廠欣興（3037）近來因投信停損賣壓罩頂，股價表現疲弱，欣興預計買回3000張庫藏股已於本月22日提早執行完畢，累計買回3000張、總金額約17.57億元，平均每股買回價格為585.73元，昨日投信反手買超欣興1065張，欣興今日早盤7分鐘就亮燈漲停，收復5日線與10日線。截至9:17分左右，欣興緊鎖漲停板，漲停價608元，成交量約8272張，漲停委買張數逾5500張。請繼續往下閱讀... 欣興11月合併營收達197.5億元，連續9個月改寫單月歷史新高，並上調2027年資本支出至891億元，同時將長交期設備",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "美國一邊卡中國晶片、美企卻想買中國記憶體？智庫揭供應鏈兩難",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686412",
-   "published": "Tue, 29 Dec 2026 09:22:24 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "美國持續限制中國取得先進晶片技術，但人工智慧（AI）資料中心需求快速成長，也讓傳統記憶體供應承壓，部分科技企業開始考慮中國供應商。美國智庫戰略暨國際研究中心（CSIS）指出，美國企業面對的不只是缺貨問題，還須評估採購中國記憶體可能帶來的政策、資安及長期供應鏈風險。該文章指出，在全球市場供應緊張的情況下，尋求取得傳統DRAM晶片的美國公司面臨著進退兩難的境地。它們必須權衡短期需求與長期考量。由於現有製造商的產能已排至2030年代，因此迫切需要可持續的解決方案，以利用美國盟友和合作夥伴的力量來擴大未來的記憶體晶片供應。",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "財富自由》每日最看好股",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686458",
-   "published": "Tue, 29 Dec 2026 09:21:48 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "精選【每日最看好股】，讓您投資理財更輕鬆！〔財經頻道／綜合報導〕自由時報電子報新推出 《財富自由》 頻道，提供最全面的證券財經新聞，精選 【每日最看好股】 ，讓您避雷投資理財更輕鬆！請加入自由財經粉絲團 基金查詢 more 進階查詢 + 熱門新訊 more 台灣大哥大連10年獲運動推手獎 23年力推台灣好手征戰世界 華南金控「一球圓一夢」20年有成 秉持初心續助基層棒球扎根 超級英雄再集結！3招打造理財超能力… 玖木這次 究竟在哪裡蓋房子？注目新聞 財經即時 財經政策 國際財經 證券產業 房產資訊 財經週報 基金查",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "焦點股》吉晟生技：今掛牌上櫃 啟動蜜月行情",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686447",
-   "published": "Tue, 29 Dec 2026 09:12:58 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "由宏遠證券輔導的吉晟生技（7762），於今（29）日以每股承銷價36.38元正式掛牌上櫃，早盤股價小漲開出，啟動蜜月行情。隨著全球精準醫療發展及核醫藥物應用由影像診斷逐步延伸至標靶放射治療，吉晟將以既有產品市場拓展、新世代核醫藥物研發及多核種製造為三大發展主軸，持續深化核心技術及產業布局，拓展長期營運成長動能。吉晟成立於2011年，為臺灣首家設置迴旋加速器並通過PIC/S GMP認證之民營核醫藥廠，長期累積放射性核種選擇、藥物合成、放射標定、純化、製劑及無菌針劑生產等專業技術。該公司已取得禮曼生技100%股權，成為",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "美國空襲古巴、國際油價急漲後卻收跌！分析師揭原因很現實",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686448",
-   "published": "Tue, 29 Dec 2026 09:11:04 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "儘管美軍對古巴發動軍事打擊後，國際油價一度短暫飆升，但隨著市場一方面評估美國與伊朗是否有望透過外交途徑取得突破，另一方面也密切關注中東地區石油設施再遭攻擊的情勢，國際油價週一（28日）收盤仍小幅下跌。分析師認為，古巴並非主要石油供應國，因此這次空襲對油價的實質影響有限。布蘭特原油期貨下跌65美分，跌幅0.7%，收在每桶90.15美元。請繼續往下閱讀... 美國紐約西德州中級原油（WTI）期貨下跌1.04美元，跌幅1.3%，收在每桶79.89美元。美軍戰機稍早轟炸古巴首都哈瓦那的軍事設施，造成1人受傷。消息傳出後，油",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "台股開盤》環球晶、台積電領漲 指數漲近500點",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686446",
-   "published": "Tue, 29 Dec 2026 09:08:47 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "美國打古巴局勢震盪，美股週一4大指數僅費半收紅，而台股週二在台積電、中美晶、聯電、台光電、環球晶、欣興、南電等電子股開盤上漲，指數開盤漲359.99點開出，以38230.33點開出，在1464家上市櫃齊揚下，指數開高走高，終場漲904.1點，收38774.44點，成交量5271億元。前10大成交額一片紅通通，台積電漲20元，收2140元，成交額為343.06億元，排名第1；聯發科漲200元，收3675元，成交額為186.39億元，排名第2；穩懋以漲停577元作收，成交額為172.87億元，排名第3；南亞漲9.5元，",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "北市市區辦公大樓面臨高齡化 企業選擇到新興商圈砸逾百億掃樓",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686437",
-   "published": "Tue, 29 Dec 2026 08:56:39 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "北市市區辦公大樓高齡化且單價仍高，部分企業主乾脆到新興辦公大樓聚落掃貨，而多數新興辦公聚落，擁有不少新建辦公大樓、且完整大坪數，不論是包棟還是包層，選擇都比市區高齡辦公室來得多元。根據商仲業者彙整實價揭露資訊，2026年前三季台北市辦公室成交金額累計達200億元，其中交易熱區落在中山、內湖等兩個行政區，前三季辦公室交易金額累計各約67億、55億元，兩個行政區辦公室交易金額占整體比重逾6成。請繼續往下閱讀... 信義全球資產總經理林三智指出，過往企業買辦公室多以市區指標大樓為優先，但隨著市區辦公大樓屋齡老化且每坪單價",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "川普兩度直言「台灣就是中國」！《紐時》警告美近半世紀對台政策恐迎重大轉變",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686407",
-   "published": "Tue, 29 Dec 2026 08:32:25 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "美國總統川普近期兩度公開將台灣與中國連結，甚至稱台灣是中國的一部分，加上先前凍結總額140億美元（約新台幣4620億元）的對台軍售案，並多次批評台灣總統賴清德，讓外界憂心，美國維持近半世紀的對台政策可能出現重大轉變，進一步削弱台海嚇阻力，也讓美國是否出兵協防台灣再度受到質疑。《紐約時報》報導，川普週日（27日）在社群平台發文，談及限制先進半導體晶片流向中國的法案時表示，不會簽署相關法案，並寫道：「別忘了，幾乎所有晶片都是在中國（台灣！）製造的。」這已是他近期第二度發表類似言論。12月18日，川普與南韓總統會晤時，也",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "沒用過也中招！LINE MUSIC遭非法登入 約1.5萬人受波及",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686360",
-   "published": "Tue, 29 Dec 2026 08:19:36 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "日本 LINE Yahoo（LY Corporation）於12月28日發布安全公告指出，近日發生第三方疑似利用從外部服務等處取得的資訊，嘗試非法登入LINE MUSIC網頁版應用程式的事件，導致部分使用者資訊遭第三方閱覽。其中受影響人數約為日本境內1,200人、海外約1萬4,000人，合計約1萬5,200人。根據公告（ https://www.lycorp.co.jp/ja/privacy-security/announcement/021110/ ），事件發生於12月13日至14日，第三方非法登入LINE MU",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "熟人傳來也別點！LINE流傳「稅務審查」ZIP檔 恐藏木馬與釣魚程式",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686336",
-   "published": "Tue, 29 Dec 2026 08:18:51 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "LINE近期流傳名為「2027年最新稅務審查通告，請電腦查閱.zip」的壓縮檔，民眾若收到訊息，千萬不要下載、解壓縮或轉傳附件。（截自MyGoPen網站） 〔記者邱巧貞／台北報導〕近期社群平台與LINE流傳名為「2027年最新稅務審查通告，請電腦查閱.zip」的壓縮檔。有網友表示，收到親友甚至主管傳來的檔案後誤開，LINE帳號隨後在本人不知情下向親友傳送相同附件，因而發文提醒民眾提高警覺，即使訊息來自熟人，也不要輕信、下載、解壓縮或轉傳原檔。根據網友截圖顯示，這波攻擊除了利用熟人信任鏈擴散，檔名也刻意標註「請電腦查",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "川普擬祭晶片禁令！中國手握「3張報復王牌」曝光",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686406",
-   "published": "Tue, 29 Dec 2026 08:06:58 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "美國國會已通過進一步限制中國取得先進人工智慧（AI）晶片及半導體製造設備的法案，美國總統川普也表態將讓法案成為法律。彭博報導，面對美國升高晶片管制，北京可能祭出3大報復手段，包括收緊稀土及關鍵礦物出口、鎖定美國AI基礎設施與機器人產業，以及動用法律工具懲罰配合美國禁令的企業，荷蘭、日本等第三國業者也可能遭波及。首先，稀土及關鍵礦物是中國最具威力的經濟籌碼，去年美中貿易戰期間，中國就曾透過相關出口管制，促使美國重返談判桌。彭博經濟研究估計，美國仰賴稀土的產業約占國內生產毛額（GDP）的4%，規模達1.2兆美元（約新台",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "中國建商萬科處理境內債 陸媒：二次展期不順利",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686329",
-   "published": "Tue, 29 Dec 2026 07:05:46 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "經歷一年多單筆債務展期後，國際信評機構惠譽信評日前將中國大型住宅建商萬科公司長期發行人違約評等調降至RD（限制性違約）。萬科今晚公告表示為妥善處理境內債券，正積極研究解決方案。但陸媒報導，萬科二次展期不順利。惠譽信評（Fitch Ratings）17日在官網公布，將中國萬科企業股份有限公司的長期外幣及本地貨幣發行人違約評等（IDR）由CC（瀕臨違約）調降至RD，並確認中國萬科全資子公司萬科房地產（香港）有限公司（Vanke HK）的長期IDR評級為CC。請繼續往下閱讀... 惠譽表示，此次調降是因為中國萬科於202",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "LTN經濟通》AI投資軍備競賽 金融風險如鯁在喉",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5683607",
-   "published": "Tue, 29 Dec 2026 07:00:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "AI基礎建設正在擴張，摩根士丹利估計，2027年全球AI相關舉債金額將來到約9400億美元。（法新社） 2027年AI產業舉債9400億美元 〔財經頻道／綜合報導〕人工智慧（AI）熱潮席捲各行各業，包含資料中心在內的基礎建設蓬勃發展，進一步讓金融機構的曝險隨之升高。摩根士丹利估計，2027年全球AI相關舉債金額將從今年的約6700億美元增加40%，來到約9400億美元，面對這個局面，包含官員、銀行在內的業界人士已經感到憂心。隨著各國監管機關愈來愈擔憂金融穩定面臨的威脅，相關風險也受到高度關注。《金融時報》報導，聯準",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "美股收盤》美國打古巴局勢震盪！美股多收黑 台積電ADR小跌0.02％",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686383",
-   "published": "Tue, 29 Dec 2026 06:42:57 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "南投公告土地現值平均調漲0.76％ 草屯地王18連霸",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5686382",
-   "published": "Tue, 29 Dec 2026 06:30:47 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "涉非法轉移53億元伺服器 新加坡起訴Megaspeed",
-   "link": "https://ec.ltn.com.tw/article/paper/1784097",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "11月景氣燈號連12紅 續刷最長紀錄",
-   "link": "https://ec.ltn.com.tw/article/paper/1784092",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "盤勢分析》變數多 避免追高殺低",
-   "link": "https://ec.ltn.com.tw/article/paper/1784106",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "出口東南亞占比增 台留意美晶片管制衝擊",
-   "link": "https://ec.ltn.com.tw/article/paper/1784093",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "熱門股》盟立爆量留上影線 200元站不上",
-   "link": "https://ec.ltn.com.tw/article/paper/1784108",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "立法院公聽會》傳銷業轉許可制？ 公平會、業界反對",
-   "link": "https://ec.ltn.com.tw/article/paper/1784104",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "台灣人壽9連霸最佳壽險品牌",
-   "link": "https://ec.ltn.com.tw/article/paper/1784110",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "美蟬聯45季最大曝險國 中唯一衰退",
-   "link": "https://ec.ltn.com.tw/article/paper/1784096",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "熱門股》機器人題材火熱 廣積強漲",
-   "link": "https://ec.ltn.com.tw/article/paper/1784107",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "財經青紅燈》外資轉買是假象",
-   "link": "https://ec.ltn.com.tw/article/paper/1784111",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "法人︰明年石英元件族群營運看旺",
-   "link": "https://ec.ltn.com.tw/article/paper/1784105",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "不簽署不否決 川普胡扯晶片管制升高兩岸危機",
-   "link": "https://ec.ltn.com.tw/article/paper/1784094",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "台海",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "川普稱 晶片是在中國（台灣）製造… 外交部：錯誤言論無助於SI民主供應鏈",
-   "link": "https://ec.ltn.com.tw/article/paper/1784095",
-   "published": "Tue, 29 Dec 2026 05:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "美國前聯合國大使反擊川普：台灣不是中國 習近平永遠不是朋友",
-   "link": "https://www.ettoday.net/news/20261229/3296303.htm",
-   "published": "Tue,29 Dec 2026 09:51:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "矽晶圓狂奔！環球晶填息衝漲停 類股3檔亮燈",
-   "link": "https://finance.ettoday.net/news/3296302",
-   "published": "Tue,29 Dec 2026 09:51:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "快訊／中榮名醫鄒錫凱貪污起訴！收35％回扣665萬...現金按月送上",
-   "link": "https://www.ettoday.net/news/20261229/3296301.htm",
-   "published": "Tue,29 Dec 2026 09:51:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "麥當勞男聽到「蛤」就暴怒！前主播回敬1字 再喊：還欠道歉",
-   "link": "https://www.ettoday.net/news/20261229/3296277.htm",
-   "published": "Tue,29 Dec 2026 09:51:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "不選總統？被問2028是否成馬英九2.0 蔣萬安頭也不回拒回應",
-   "link": "https://www.ettoday.net/news/20261229/3296300.htm",
-   "published": "Tue,29 Dec 2026 09:46:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "士林分署新年首拍有好康！雙北土地52萬起 百元服飾限時搶",
-   "link": "https://www.ettoday.net/news/20261229/3296284.htm",
-   "published": "Tue,29 Dec 2026 09:42:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "蒙古雪厚70公分釀「白災」 蒙原羚跳圍欄「跨國逃命」",
-   "link": "https://www.ettoday.net/news/20261229/3296282.htm",
-   "published": "Tue,29 Dec 2026 09:41:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "不只柯美蘭！蔡壁如也遭監察院調查3年前政治獻金 公文曝光",
-   "link": "https://www.ettoday.net/news/20261229/3296275.htm",
-   "published": "Tue,29 Dec 2026 09:41:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "元旦上路！ 最低工資調漲、軍公教調薪、普發1萬等12項福利",
-   "link": "https://www.ettoday.net/news/20261229/3296280.htm",
-   "published": "Tue,29 Dec 2026 09:38:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "東港大鵬灣跨年晚會12/31登場 4處交管點、車輛動線一次看",
-   "link": "https://www.ettoday.net/news/20261229/3296274.htm",
-   "published": "Tue,29 Dec 2026 09:38:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "為何說台灣是中國一部分？川普沒回記者追問「轉身離開」",
-   "link": "https://www.ettoday.net/news/20261229/3296253.htm",
-   "published": "Tue,29 Dec 2026 09:37:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "快訊／籌不出100萬！鄭正鈐「降保至28萬」辦保離去 助理20萬交保",
-   "link": "https://www.ettoday.net/news/20261229/3296279.htm",
-   "published": "Tue,29 Dec 2026 09:32:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "國泰世華銀行攜警政署、國教署連續兩年推動校園識詐教育",
-   "link": "https://www.ettoday.net/news/20261229/3296075.htm",
-   "published": "Tue,29 Dec 2026 09:30:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "新一代TOYOTA Corolla油電「售價新台幣60萬起」！明年發表上市",
-   "link": "https://speed.ettoday.net/news/3296267",
-   "published": "Tue,29 Dec 2026 09:28:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "快訊／大肚清晨惡火！34歲母、1歲女童經搶救恢復呼吸心跳",
-   "link": "https://www.ettoday.net/news/20261229/3296265.htm",
-   "published": "Tue,29 Dec 2026 09:27:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "LINE 付費功能掉漆！官方預告：跨年傳「新年快樂」恐延遲",
-   "link": "https://www.ettoday.net/news/20261229/3296258.htm",
-   "published": "Tue,29 Dec 2026 09:22:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "急凍！ 跨年後2波強冷氣團接力",
-   "link": "https://www.ettoday.net/news/20261229/3296254.htm",
-   "published": "Tue,29 Dec 2026 09:19:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "超強聖嬰破70年紀錄 WMO：將面臨高溫乾旱洪災糧食危機",
-   "link": "https://www.ettoday.net/news/20261229/3296257.htm",
-   "published": "Tue,29 Dec 2026 09:12:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "OpenAI推出Codex Cloud iPhone即時預覽 手機就能邊聊天邊開發iOS App",
-   "link": "https://ai.ettoday.net/news/3296247",
-   "published": "Tue,29 Dec 2026 09:09:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "台積電漲25元至2145 台股漲483點來到38353點",
-   "link": "https://finance.ettoday.net/news/3296249",
-   "published": "Tue,29 Dec 2026 09:02:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "交換禮物「抽到馬克杯」笑不出來 她一看價格傻眼了",
-   "link": "https://www.ettoday.net/news/20261229/3296017.htm",
-   "published": "Tue,29 Dec 2026 09:00:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "新年光明燈別亂點！ 命理師揭「2種人」有禁忌",
-   "link": "https://www.ettoday.net/news/20261229/3296241.htm",
-   "published": "Tue,29 Dec 2026 08:54:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "快訊／台中大肚民宅火警！34歲母與1歲女嬰命危 送醫搶救中",
-   "link": "https://www.ettoday.net/news/20261229/3296244.htm",
-   "published": "Tue,29 Dec 2026 08:53:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "為什麼要打古巴？ 川普：他們淪為外國勢力基地",
-   "link": "https://www.ettoday.net/news/20261229/3296238.htm",
-   "published": "Tue,29 Dec 2026 08:41:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "台灣現代「國產70萬級距改款休旅」新動力稅金更省 ！將改名Venue Cross",
-   "link": "https://speed.ettoday.net/news/3296235",
-   "published": "Tue,29 Dec 2026 08:40:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "快訊／鄭正鈐涉貪複訊後諭知100萬交保！ 覓保時間到上午10點",
-   "link": "https://www.ettoday.net/news/20261229/3296234.htm",
-   "published": "Tue,29 Dec 2026 08:33:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "女中尉墜樓亡 六軍團遭爆霸凌回應了",
-   "link": "https://www.ettoday.net/news/20261229/3296222.htm",
-   "published": "Tue,29 Dec 2026 08:31:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "76萬有找「台灣HONDA Fit」現行款完售！新改款1月現身接棒",
-   "link": "https://speed.ettoday.net/news/3296227",
-   "published": "Tue,29 Dec 2026 08:27:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "今晨國際頭條／美軍襲古巴全球譴責 中俄要求安理會召開緊急會議",
-   "link": "https://www.ettoday.net/news/20261229/3296220.htm",
-   "published": "Tue,29 Dec 2026 08:25:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "基隆驚悚死亡車禍！男騎士猛撞「插進」遊覽車尾 搶救1小時不治",
-   "link": "https://www.ettoday.net/news/20261229/3296232.htm",
-   "published": "Tue,29 Dec 2026 08:19:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "20多歲就存到400萬！ 省錢達人揭「1浪費錢習慣」很多人中",
-   "link": "https://www.ettoday.net/news/20261229/3296230.htm",
-   "published": "Tue,29 Dec 2026 08:16:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "ETtoday",
-   "title": "嘴破擦口內膏「黏得到處都是」！牙醫揭關鍵：最後要弄濕",
-   "link": "https://health.ettoday.net/news/3290130",
-   "published": "Tue,29 Dec 2026 08:08:00  +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "中央社",
-   "title": "立法院營造友善職場 設休憩空間供職員喘息",
-   "link": "https://www.cna.com.tw/news/aipl/202612290272.aspx",
-   "published": "Tue, 29 Dec 2026 18:19:14 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "面對立法院緊湊的工作步調，職員也需要空間喘口氣。立法院總務處長廖烱志今天表示，立法院近期在群賢樓7樓角落，設置第一處休憩空間，他私下稱為「靜靜」，透過暖黃色燈光與簡單桌椅，打造讓人獨處、放鬆的角落，「立法院要有點人味」。在立法院群賢樓7樓的角落，本週新出現一處溫馨的休憩空間，簡單擺放桌椅，搭配暖黃色燈光，並設有電源插座及USB充電孔，讓忙碌的工作人員能有片刻喘息的空間。廖烱志說明，立法院的辦公空間有限，但仍希望活化既有閒置空間，打造友善工作環境，讓人員在面臨心理壓力時，可以有短暫獨處的空間、放鬆的角落。至於休憩空間",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "劉方慈獲綠徵召補選立委 徵詢何欣純意見、賴清德拍板",
-   "link": "https://www.cna.com.tw/news/aipl/202612290265.aspx",
-   "published": "Tue, 29 Dec 2026 18:04:59 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "民進黨立委補選協調小組今天決議，台中市將徵召民視主播劉方慈。民進黨中常委陳茂松說，他個人支持4連霸的前議員何明杰，是有即戰力的在地人才；與會人士說，經徵詢台中市長何欣純意見，最終黨主席賴清德決定徵召劉方慈。九合一選舉結束，包括台中市、雲林縣、金門縣、嘉義縣、嘉義市、台南市、高雄市、彰化縣等8席區域立委須補選，中選會定於明年3月13日舉行投票，明年1月4日到8日受理候選人登記。民進黨提名協調小組今天開會，提出建議徵召名單，包括台中市為劉方慈，彰化縣為行政院中部聯合服務中心副執行長吳音寧、雲林縣為前縣長蘇治芬、嘉義縣為",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "前港議員李文浩：台警方示警跨國鎮壓風險 將續發聲",
-   "link": "https://www.cna.com.tw/news/acn/202612290250.aspx",
-   "published": "Tue, 29 Dec 2026 17:34:28 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "被港府通緝、現居台灣的前香港區議員李文浩今天表示，25日接獲警方通知，指國安局收到情報，認為他可能面臨跨國鎮壓風險，希望確認他的安全狀況。李文浩表示，感謝國安局重視，雖然感到憂慮，但會繼續發聲。李文浩昨天在臉書發文，開頭寫道：「我被捕了？聖誕日，早上九時，警察找上門。」 他向中央社進一步講述事發經過，25日上午約9時，他仍在睡覺，住所大樓的保全透過對講機將他喚醒，並告訴他：「李先生，你要快點下來，外面來了警車，也有警察找你。」 李文浩表示，他立即向窗外查看，發現有警車停在大樓外，心裡頓時感到不安，不知道警察找他的原",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "立委補選 民進黨協調小組建議徵召劉方慈、王義川等7人",
-   "link": "https://www.cna.com.tw/news/aipl/202612290244.aspx",
-   "published": "Tue, 29 Dec 2026 17:15:13 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "九合一選後8席區域立委將補選。民進黨今天說，提名協調小組建議徵召名單，包括台中市為民視主播劉方慈，另有行政院中部聯合服務中心副執行長吳音寧、高雄市前觀光局長高閔琳、立委王義川等7人，將在明天中執會通過徵召。劉方慈獲綠徵召補選立委 徵詢何欣純意見、賴清德拍板 九合一選舉結束，包括台中市、雲林縣、金門縣、嘉義縣、嘉義市、台南市、高雄市、彰化縣等8席區域立委須補選，中選會定於明年3月13日舉行投票，明年1月4日到8日受理候選人登記。民進黨23日召開立委補選協調小組首次會議，廣泛盤點各選區可能人選，今天下午再次開會，預計明",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "內政部都委會115年審決413案 較114年翻倍成長",
-   "link": "https://www.cna.com.tw/news/aipl/202612290197.aspx",
-   "published": "Tue, 29 Dec 2026 15:59:33 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "內政部國土管理署今天表示，內政部都委會今年共審決413案，相較去年共審決190案，成長超過一倍；內政部昨天發函提醒各縣市政府，請縣市首長檢視跨屆次的都市計畫內容，以利新市政推動。國土署今天透過新聞稿指出，內政部都委會今年共審決413案，例如彰化縣水五金田園生產聚落特定區、淡海新市鎮台灣民主教育園區及高雄新材料循環園區等重大案件，同時也完成全國審議137案公共設施通檢案，協助地方政府經社發展，保障人民權益。國土署說明，全國22縣市首長已於25日完成宣誓就職，內政部為協助地方落實都市發展與城鄉規劃願景，部長劉世芳、次長",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "宏都拉斯國會友台小組擬明年訪台 外交部：誠摯歡迎",
-   "link": "https://www.cna.com.tw/news/aipl/202612290193.aspx",
-   "published": "Tue, 29 Dec 2026 15:48:24 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "外媒報導，宏都拉斯外交部完成與台灣恢復外交關係的可能性評估，同時國會友台小組預計明年初訪台。外交部今天表示，樂見支持重建台宏友好關係的正面聲音，也誠摯歡迎宏國友台議員來台，共同探索未來合作契機。宏都拉斯2023年3月終止與台灣長達82年邦誼，轉而與中國建交。外媒近日報導，宏都拉斯外長阿奎洛（Mireya Aguero）指出，宏國外交部已完成與台灣恢復外交關係可能性評估，並分析政治、貿易及經濟等變數，提供總統阿斯夫拉（Nasry Asfura）決策依據。外交部上午舉行例行記者會，拉丁美洲及加勒比海司副司長徐繼忠表示，",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "元旦升旗總彩排 國防產業職人領唱國歌",
-   "link": "https://www.cna.com.tw/news/aipl/202612290188.aspx",
-   "published": "Tue, 29 Dec 2026 15:41:14 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "民國116年元旦總統府升旗典禮，將由國防產業代表領唱國歌，表演團體今天不畏風雨進行總彩排；主辦單位、台灣國防產業發展協會指出，當天將發送3500份國防飄帶與守護御守紀念小物，邀請民眾將守護家園的心意與平安祝福帶回家。116年元旦總統府升旗典禮首度由台灣國防產業發展協會主辦，國歌領唱由造船、航太、資安、無人載具及國防後勤等五大國防產業第一線職人代表，攜手海軍官校合唱團共同擔綱，主辦單位下午舉行總彩排並召開記者會。台灣國防產業發展協會理事長吳明蔚表示，民眾在安居樂業同時，有許多人在崗位上默默守護台灣，所以這次主題為「守",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "戒護人力缺口困境 審計長：追蹤改善方案、盼紓解問題",
-   "link": "https://www.cna.com.tw/news/aipl/202612290164.aspx",
-   "published": "Tue, 29 Dec 2026 14:55:23 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "立委關切，全台有34名三審定讞的死刑犯，看守所須投入比一般受刑人高出數倍的戒護人力，希望審計部針對法務部基層戒護人力員額缺口及人力比改善方案，進行追蹤。審計部審計長陳瑞敏表示，這是矯正機關長年困境，會找各種方法，盼紓解此問題。立法院會今天邀陳瑞敏列席，報告中華民國114年度中央政府總決算審核報告等案審核經過，並備諮詢。民進黨立委李坤城表示，近年兒少施用毒品的再犯和再通報率不降反升，且由於新興毒品流入校園，審計部也要求教育部採用快速準確的唾液毒品快篩試劑，但教育部採購的8000劑唾液快篩試劑目前尚未啟用。陳瑞敏指出，",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "外交部：台灣就是台灣 與美保持溝通",
-   "link": "https://www.cna.com.tw/news/aipl/202612290153.aspx",
-   "published": "Tue, 29 Dec 2026 14:28:59 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "外交部今天針對美國總統川普近期言論表示，台灣就是台灣，相關錯誤言論無助台美共同確保半導體民主供應鏈的全球領先地位。至於是否透過正式外交管道聯繫美方，外交部回應，都有與美方保持溝通。針對美國總統川普近期言論，外交部發言人蕭光偉29日在例行記者會上表示，台灣就是台灣，相關錯誤言論無助台美共同確保半導體民主供應鏈的全球領先地位。中央社記者謝怡璇攝 115年12月29日 外媒報導，美國總統川普近日透過私人助理向部分國會議員與內閣官員發送簡訊，宣稱「台灣就是中國」，並警告國會通過的晶片出口管制法案恐讓中國攻打台灣，甚至引爆第",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "蕭副總統宴請金映玉訪問團 盼深化台美經貿夥伴關係",
-   "link": "https://www.cna.com.tw/news/aipl/202612290152.aspx",
-   "published": "Tue, 29 Dec 2026 14:22:57 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "總統府今天表示，副總統蕭美琴昨天宴請美國聯邦眾議院外交委員會亞太小組主席金映玉訪問團，席間除品嚐台灣道地美食，並就台美雙向投資、經貿夥伴關係，以及台灣有意義參與國際組織等議題，廣泛交換意見。總統府透過新聞稿表示，蕭副總統昨天午間宴請金映玉（Young Kim）訪問團，歡迎金映玉再度率團來訪，並感謝美國國會跨黨派議員長期以實際行動，展現對台灣的堅定支持。透過 Google News 追蹤中央社 總統府指出，席間蕭副總統及訪團成員共同享用小籠包、湯圓等台灣道地美食，並就台美雙向投資、經貿夥伴關係、民主選舉、人工智慧等科",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "副議長選舉跑票 國民黨竹市黨部決議開除林慈愛",
-   "link": "https://www.cna.com.tw/news/aipl/202612290127.aspx",
-   "published": "Tue, 29 Dec 2026 13:38:04 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "國民黨新竹市議員林慈愛在副議長選舉中跑票，導致陳慶齡以1票之差落選。國民黨新竹市黨部今天決議開除其黨籍，將函送黨中央審查。林慈愛表示，願為自己的決定承擔責任。國民黨新竹市黨部今天召開紀律委員會審議林慈愛違紀案，黨部指出，林慈愛25日在新竹市議會副議長選舉中，未依規定投票給黨中央核定提名人陳慶齡，轉而支持無黨籍議員吳國寶，導致陳慶齡以1票之差落選。國民黨新竹市黨部表示，經與會委員一致決議，對林慈愛處以開除黨籍處分，決議結果將函送中央紀律委員會審查，待核覆後執行。國民黨新竹市議會黨團表示，依國民黨正副議長選舉提名作業規",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "美軍攻擊古巴 外交部發布紅色旅遊警示籲避免前往",
-   "link": "https://www.cna.com.tw/news/aipl/202612290115.aspx",
-   "published": "Tue, 29 Dec 2026 13:16:36 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "美國總統川普昨天下令對古巴發動精準打擊，外交部更新古巴旅遊警示燈號為「第四級：紅色儘速離境」，提醒民眾非必要勿前往。外交部拉丁美洲及加勒比海司副司長徐繼忠今天上午在外交部記者會表示，會持續密切關注相關情勢。目前沒有國人及僑民在古巴，另外依據外交部領事事務局出國登錄系統資訊，暫時沒有國人登記前往當地旅遊，外交部及兼轄古巴的駐哥倫比亞代表處將持續掌握相關情形。徐繼忠說明，國人在古巴期間若遭遇緊急狀況，請立即與駐哥倫比亞代表處聯繫。駐哥倫比亞代表處緊急聯絡電話為+57-315-649-2913，或請國內親友撥打「外交部緊",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "盧秀燕建議再推反廢死公投 國民黨團力挺：會再提出",
-   "link": "https://www.cna.com.tw/news/aipl/202612290113.aspx",
-   "published": "Tue, 29 Dec 2026 13:06:32 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "前台中市長盧秀燕建議國民黨再提反廢死公投。國民黨立法院黨團書記長許宇甄今天說，國民黨去年及今年6月都曾提出反廢死公投，黨團支持盧秀燕建議會再提出。盧秀燕28日在國民黨立委謝龍介陪同下，前往台南市議會拜會國民黨團，針對死刑議題，盧秀燕聽取謝龍介及議員意見後表示，國民黨曾提出反廢死公投，但遭中選會阻擋，將建議在2028年再度提案，希望屆時中央政府不要再施壓中選會，剝奪人民公投權利。許宇甄今天接受媒體訪問時表示，國民黨去年提出反廢死公投，但遭中選會否決，今年6月再度推動。由立法院提出的公投提案，依法中選會沒有否決權力，應",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "金門立委補選 無黨籍學者梁文韜表態參選",
-   "link": "https://www.cna.com.tw/news/aipl/202612290112.aspx",
-   "published": "Tue, 29 Dec 2026 13:05:30 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "金門縣立委補選，香港出身無黨籍學者、參與今年金門縣長選舉的梁文韜今天宣布參選，他表示，主張簽署金廈終戰協議，如能進入立法院也將推動12項優先民生修法。九合一選舉結束，原國民黨立委陳玉珍當選金門縣長，金門區域立委將補選；國民黨將由前金門縣長楊鎮浯參選，而國立成功大學政治學系教授梁文韜今天也舉行記者會宣布投入選戰。梁文韜表示，金門面對困境包括地緣政治帶來風險等，仍維持參選縣長時建議，金門跟廈門要成為共同非軍事太平區，確保當兩岸衝突或任何緊張升級狀況下能盡量免於受害。梁文韜說，向中央提出六大安全提問，包括面對兩岸武裝衝突",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "勞工育兒新制元旦上路 綠委籲凝聚共識速修公保法",
-   "link": "https://www.cna.com.tw/news/aipl/202612290105.aspx",
-   "published": "Tue, 29 Dec 2026 12:54:13 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "勞工育兒新制將在元旦上路，民進黨立委張雅琳、范雲今天呼籲朝野儘速凝聚共識，通過公教人員保險法及公務人員任用法，讓公教人員育嬰留職停薪津貼比照勞工制度，提高給付基礎並延長適用年齡，盼讓公教家庭享有更完善的育兒保障。立法院司法及法制委員會今天下午3時即將召開朝野黨團協商，討論公務人員任用法部分條文修正草案，以及公教人員保險法部分條文修正草案。民進黨立委張雅琳、范雲與民團今天上午在立法院召開「勞工育兒新制元旦上路 公教人員還要等多久？」記者會。張雅琳表示，立法院於11月13日三讀通過性別平等工作法及就業保險法，她以召委的",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "違反黨紀助選 民進黨嘉義縣黨部決議開除縣議員黃榮利黨籍",
-   "link": "https://www.cna.com.tw/news/aipl/202612290100.aspx",
-   "published": "Tue, 29 Dec 2026 12:48:02 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "民進黨嘉義縣黨部今天說，縣議員黃榮利於今年地方選舉期間公開為非民進黨提名太保市長候選人鄭淑分助選違反黨紀，經決議予以開除黨籍。黃榮利日前已自行宣布退黨。民進黨嘉義縣黨部今天發布新聞稿表示，在民進黨已提名呂慧瑜參選太保市長的情況下，黃榮利還為無黨籍鄭淑分助選，涉嫌違反黨紀，經縣黨部執行委員會查證並移送評議委員會審議，評議委員會於11月19日召開會議，決議開除黃榮利黨籍。評議委員會認定，黃榮利違反民進黨「紀律評議裁決條例」第十四條及第十五條第一項、第四項相關規定，經全體出席委員一致決議予以除名處分，並於11月20日出具",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "藍委：2028藍白合不悲觀 盼整合時間別拖太久",
-   "link": "https://www.cna.com.tw/news/aipl/202612290093.aspx",
-   "published": "Tue, 29 Dec 2026 12:18:47 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "國民黨立委吳宗憲今天表示，面對2028藍白合，他並不悲觀，因為藍白本就應該合作。他認為現在是藍白各自叫板時間，所以各有想法，但應該很快會趨於一致，希望整合的時間不要拖太久。面對2028年，前台中市長盧秀燕拋出聯合治理理念。民眾黨主席黃國昌表示，這是民眾黨過去這段時間在做的事，但國民黨真的這樣想嗎。吳宗憲上午接受中廣新聞網節目專訪表示，民進黨去年發起大罷免，雖然失敗，但成功分化台灣社會；只要不認同民進黨，就會被打成「親中、疑美、反日」，這將成為未來民進黨選舉的大利器。刻意分化，讓社會陷入極端對立、無法團結，最後葬送的",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "芝山安居動土 劉世芳：推動社宅多元興辦",
-   "link": "https://www.cna.com.tw/news/aipl/202612290091.aspx",
-   "published": "Tue, 29 Dec 2026 12:16:43 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "國家住都中心今天舉行「芝山安居」社會住宅動土典禮。內政部長劉世芳談及住宅政策時表示，考量土地取得不易，社宅政策由直接興辦轉向多元興辦，並透過租金補貼、包租代管等方式，以及都市更新，提升民眾生活品質。國家住宅及都市更新中心上午舉行「芝山安居」社會住宅新建統包工程動土典禮，這是中央在台北市動土的第12處社宅，共825戶居住單元，預計2030年竣工；劉世芳、立委吳思瑤、國家住都中心董事長花敬群、內政部國土署長蔡長展等人出席典禮。劉世芳致詞表示，前總統蔡英文與總統賴清德持續推動社會住宅政策，但現在考量土地不容易找到，所以社",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "憂教召新制配套不足 青年團體籲勿倉促上路",
-   "link": "https://www.cna.com.tw/news/aipl/202612290090.aspx",
-   "published": "Tue, 29 Dec 2026 12:15:41 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "國軍教育召集明年起調整為「1年1次、每次14天」。青年團體今天表示，國防部雖已提出配套，但免召範圍、照顧補助、高鐵核銷及準備假等問題，呼籲不應倉促上路。青年思潮今天針對明年教召新制相關配套發布新聞稿表示，國防部的配套方向雖然正確回應民間疑慮，但仍有上述4大未到位問題。其中關於免召條件，青年思潮認為，國防部推出的「育兒家庭和自營業者免召」幾乎只是重申既有規定，對更年輕、未成家，但還在求職或剛入職而更弱勢的青年，沒有獲得關注。青年思潮建議，應設計「結訓隔年應免召」，讓剛為國家付出4個月甚至1年的青年，有點餘裕找工作或在",
-   "summary_status": "ok"
-  },
-  {
-   "source": "中央社",
-   "title": "盧秀燕支持再推反廢死公投 綠委：台灣沒有廢死",
-   "link": "https://www.cna.com.tw/news/aipl/202612290083.aspx",
-   "published": "Tue, 29 Dec 2026 11:55:25 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "前台中市長盧秀燕建議國民黨2028年再推動反廢死公投，民進黨立法院黨團幹事長莊瑞雄今天表示，台灣目前沒有廢死，政府的政策與法令也沒有廢死，若要用公投否決廢死，是一件好奇怪的事。盧秀燕昨天到台南市議會與國民黨籍議員交流時表示，國民黨曾提出反廢死公投，但遭中選會阻擋，將建議在2028年再度提案，希望屆時中央不要再施壓中選會，剝奪人民公投權利。莊瑞雄上午在民進黨團輿情回應記者會表示，這是過度的政治語言。中選會是獨立機關，主委是游盈隆，游盈隆與民進黨及民進黨團的距離，有一點遠。莊瑞雄說，台灣目前沒有廢死，113年憲判字第8",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "年關將屆 金門海巡捍衛海疆 再驅離4艘中國海警船",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687168",
-   "published": "Tue, 29 Dec 2026 18:56:18 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "海巡署金馬澎分署表示，第12巡防區今天執行海上監控任務，再度發現4艘中國海警船編隊闖入金門限制水域，海巡艇立即採取一對一併航策略，全程監控，並透過中、英文廣播嚴正示警，下午5點多將海警船驅離。中國海警船繼12月24日「平安夜」白天侵擾金門水域，就在年關將近時，又被金馬澎分署於下午3點左右，偵獲到編號「14533」、「14608」、「14531」、「14606」的4艘中國海警船，以兩兩一組方式，分別自金門料羅南方、大帽山西南方闖入金門限制水域，海巡立即調派預置的巡防艇實施併航監控、全程蒐證，並持續透過中、英文無線電廣",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "遭國民黨團建請開除黨籍 竹市副議長選舉跑票議員林慈愛發6聲明細數委屈",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687175",
-   "published": "Tue, 29 Dec 2026 18:48:25 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "新竹市議會國民黨團今天做出決議建請黨部及黨中央，針對副議長選舉跑票的國民黨籍平地原住民議員林慈愛予開除黨籍，對此，林慈愛發出6大聲明，細數從退黨及提名到選舉過程的委屈與心酸。更道出副議長吳國寶在先生面臨健康與醫療時伸出援手，這份恩情讓她感念在心，如今她願意接受黨依照相關程序所做出的決定，無論結果如何，她都坦然面對。林慈愛說明，2023年她會退黨是為配合地方整體的安排及新竹市府的府會和諧，加入新聯線政團。但她對國民黨的感情從來沒有改變，包括2024年立委選舉，仍全力協助國民黨提名的平地原住民立法委員候選人黃仁。只是，",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "卓榮泰：食安無從打折 強化農產品農藥殘留源頭管理",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687189",
-   "published": "Tue, 29 Dec 2026 18:45:04 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "行政院長卓榮泰今天主持食安會報表示，食安無從打折，請農業部與衛生福利部強化農藥殘留跨部會檢驗情資的整合、共享及分析應用，做好農產品上市前安全把關，並滾動調整管理措施。卓榮泰也說，年關將近，各公司行號的尾牙、年節餐敘旺季來臨，請相關部會持續加強食材供應、餐飲業者的衛生監督，守護民眾飲食安全，安心過好年。請繼續往下閱讀... 行政院發布新聞稿指出，卓榮泰今天主持「行政院食品安全會報115年第4次會議」，並於致詞時表示，今年國內發生多起食安相關事件，從大型油脂廠、連鎖餐飲到校園營養午餐，影響層面相當廣泛，各相關部會與地方",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "盧秀燕批民進黨沒收「反廢死公投」！他爆藍營自己不提：別再說謊",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687134",
-   "published": "Tue, 29 Dec 2026 18:34:59 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "前台中市長盧秀燕日前砲轟民進黨「沒收反廢死公投」，呼籲國民黨2028年再推「反廢死公投」。對此，民進黨新聞部副主任黃子一批評，反廢死公投根本沒送到中選會，明明就是國民黨自己縮回去不提的，現在卻說民進黨沒收，讓他怒轟，「盧秀燕可不可以至少不要再說謊了啊？噁心死了」。黃子一在臉書發文表示，盧秀燕真的很噁心，她說今年選舉民進黨沒收反廢死公投，所以明年要再提一次，真的傻眼，當大家失憶嗎？今年8月，藍白送出立法院的公投案只有三案：鞭刑、交通罰鍰、廢除非核家園，反廢死公投連立法院院會表決都沒排進去，根本沒送到中選會，明明就是國",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "元旦升旗將首度由「國防產業職人」領唱國歌 發放3500份免費「國防飄帶」",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687138",
-   "published": "Tue, 29 Dec 2026 18:34:30 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "中華民國116年元旦總統府升旗典禮今天總彩排，北一女中學務主任蘇麗敏（右起）、樂隊隊長謝宜秀、儀隊隊長陳宣凝、旗隊隊長劉婕歆、台灣國防產業發展協會理事長吳明蔚、國歌領唱代表：奧義方界科技股份有限公司董事長邱銘彰、龍德造船工業股份有限公司專案經理歐臣峰、建國中學樂旗隊隊長（總隊長）陳立哲、指揮顏宏叡、旗隊隊長詹皓新。明年元旦升旗典禮首度由「台灣國防產業發展協會」主辦，以「守護和平，你我一起」為年度主題，將五大國防產業的真實工作聲響融入演出，更由第一線國防產業職人代表與「海軍軍官學校合唱團」共同領唱國歌，象徵產業研發與",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "綠營高雄立委補選將徵召高閔琳 黃彥毓力挺：捐出所有看板全力輔選",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687163",
-   "published": "Tue, 29 Dec 2026 18:31:19 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "民進黨補選提名小組今（29）日下午針對立委補選開會討論人選，高雄將徵召高閔琳；對此，另一位被點名的人選、前議員黃彥毓發表聲明說「尊重黨中央的徵召決定」，他將捐出所有看板，全力輔選高閔琳。賴瑞隆留下的高雄立委第8選區（前鎮、小港、旗津）缺額，主要競爭者是剛卸任的觀光局長高閔琳，及在地資深議員鄭光峰、此次未連任的議員黃彥毓等人。請繼續往下閱讀... 民進黨補選提名小組今天下午開會討論人選，7個選區6個有共識，包括高雄將徵召高閔琳，雖然名單還需經過民進黨明天中執會拍板定案，但鄭光峰今天下午已率先回應「尊重黨中央的徵召決定",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "統促黨解散案仍在審理卻高調慶祝中共全會！黑熊學院揭1大隱憂",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687117",
-   "published": "Tue, 29 Dec 2026 18:23:00 +0800",
-   "link_type": "original",
-   "subcategory": "台海",
-   "summary": "國安單位調查指出，中華統一促進黨涉入全國9縣市、25個宗教據點，引發外界高度關注；該黨27日更在台北市第二果菜市場樓上的一郎宴會館高調舉辦「中國共產黨十一屆三中全會48週年」紀念活動暨「和平統一、一國兩制」論壇。對此，黑熊學院示警，統促黨雖在台影響力式微，但其背後殘黨勢力仍盤根錯節，更點出憲法法庭解散案因大法官人數缺額恐面臨審議隱憂。黑熊學院在Threads發文表示，雖然統促黨在台灣影響力逐漸式微，但這類活動造成的危害仍然值得警惕，其背後仍有許多殘黨餘孽的勢力盤根錯節。這並非統促黨首次舉辦此類活動，他們長年以來就以",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "月薪破10萬！前社會局長姚淑文轉任有給職顧問 北市府證實",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687149",
-   "published": "Tue, 29 Dec 2026 18:17:35 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "台北市前社會局長姚淑文任內爭議頻傳，卻遭市長蔣萬安力保，直至總辭後才下台。然而，姚淑文今（29日）現身市政會議，引發媒體譁然。台北市政府今日也證實，姚淑文轉任市府顧問（有給職），提供市政諮詢與建議，人事任用均依法令辦理。根據北市府公布新人事，由原副秘書長王崇斌接任社會局長。姚淑文22日受訪說，社福工作需要長期投入，未來相關業務都會由新任局長接續辦理。也補充稱，社會局業務本就不容易，過去4年提供各項協助，已經非常的盡力跟努力，若有不周延之處，未來也會由社會局持續檢討調整，並強化相關市政工作。請繼續往下閱讀... 根據",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "姚淑文轉任北市府市政顧問 許淑華揭：替蔣萬安2028佈局",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687137",
-   "published": "Tue, 29 Dec 2026 18:15:31 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "台北市前社會局長姚淑文轉任市府市政顧問，引發討論。議員許淑華指出，姚淑文先前擔任多年社會局長，累積非常深厚的行政資源與社團脈絡，市長蔣萬安現在的態度，就是不讓姚繼續待在第一線承受輿論監督，而是轉移至幕後。轉任市政顧問後，能讓她專心在幕後協助社團與地方組織運作，為接下來的立委選舉，甚至是2028年的大選佈局。許淑華說，蔣萬安這兩年的執政缺乏作為，許多市政問題與弱勢照顧都沒有處理好，但最終依然當選，這顯示他根本不在乎市政。將姚淑文從社會局長移至「市政顧問」的位置，外界的輿論壓力看似減輕了，但她反而更能大剌剌地為蔣萬安及",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "徵召劉方慈參選中市大里太平立委補選 綠基層允全力輔選、也有抱怨不認識",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687139",
-   "published": "Tue, 29 Dec 2026 18:10:36 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "民進黨今天提早宣布徵召「美女刺客」民視主播劉方慈獲參選中市大里太平立委補選，消息傳出，地方綠營人士私下抱怨，根本不認識劉方慈，3月13日就要投票，此時勤跑基層會來得及嗎？對此，大里地區3位民進黨市議員張芬郁表示，劉方慈是民進黨在該區最有力的新戰力，一定會選贏；李天生則表示，認同主席的決定；林德宇則表示，劉方慈形象清新，民進黨團結，一定會配合市長何欣純全力輔選。請繼續往下閱讀... 中市大里太平的立委補選，民進黨因為黨主席賴清德最好是不要現任市議員，便傳出現任台灣港務國際物流公司董事長何明杰及曾輔選何欣純與黨團總召蔡",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "姚淑文轉任北市府有給職顧問 顏若芳批：是能給台北市什麼建議？",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687127",
-   "published": "Tue, 29 Dec 2026 18:03:29 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "台北市前社會局長姚淑文傳出轉任北市府有給職顧問，市府也證實，「姚淑文提供市政諮詢與建議，人事任用均依法令辦理」。議員顏若芳直批，劣跡斑斑的前社會局長姚淑文專任北市府有給職顧問，這種人是能給台北市什麼建議？顏若芳表示，姚淑文卸下社會局長不到一週，就轉任市府有給職顧問，月薪估約10萬元。這項人事消息最荒謬的地方，不是10萬元太多，是翻開她任內的紀錄，看不出哪一條值得市府再花錢請教她。請繼續往下閱讀... 顏若芳質疑，是請教怎麼管托育嗎？剴剴案發生後，監察院糾正北市府，說居家托育訪視不彰、管理流於形式。後續還有夏莉絲托嬰",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "電影《南榕》明年4月上映 網諷：侯友宜1989年就包場",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687033",
-   "published": "Tue, 29 Dec 2026 17:59:08 +0800",
-   "link_type": "original",
-   "subcategory": "娱乐",
-   "summary": "由鄭有傑執導的台片《南榕》耗時7年籌備與拍攝，宣布將於明年4月登上大銀幕，該部電影是改編自台灣社會運動倡議者鄭南榕的生平故事。然而電影還未上映，就已經在社群平台掀起討論度，還有網友提及1989年4月7日的自焚身亡事件與當時的刑事組組長，嘲諷「侯友宜是第一個包場看鄭南榕的人」。台片《南榕》是改編自台灣社會運動倡議者鄭南榕的生平故事，鄭南榕是第一位公開在演講中表態支持台灣獨立的人士，他在1981年以自由作家的身分為黨外運動雜誌撰稿，1984年創辦《自由時代周刊》，以「爭取百分之百的言論自由」為宗旨，而他1989年因於《",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "公保法卡關解套！ 翁曉玲不再堅持「育孫」改提附帶決議",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687119",
-   "published": "Tue, 29 Dec 2026 17:53:45 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "公教人員「公教人員保險法」修法此前因國民黨立委翁曉玲堅持納入「育孫」二字卡關。今下午朝野協商，翁曉玲在了解財源後同意放行，改提附帶決議促相關部會於本法通過3個月內研議實質津貼可行方案與配套。立法院11月13日三讀通過「性別平等工作法」及「就業保險法」，勞工育兒新制明年元旦上路，但公教人員「公教人員保險法」修法此前卻因國民黨立委翁曉玲堅持納入「育孫」二字卡關。今（29日）下午朝野協商，翁曉玲在了解財源後同意放行，改提附帶決議促相關部會於本法通過3個月內研議實質津貼可行方案與配套。立法院司法及法制委員",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "高雄立委補選民進黨將徵召高閔琳 鄭光峰：尊重黨中央決定",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687110",
-   "published": "Tue, 29 Dec 2026 17:43:12 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "對於立委補選，民進黨補選提名小組今（29日）下午開會討論人選，高雄將徵召高閔琳；對此，另一名強力爭取參選的市議員鄭光峰隨即發表聲明，大器表示「尊重黨中央的徵召決定」。賴瑞隆留下的高雄立委第8選區（前鎮、小港、旗津）缺額，主要競爭者是剛卸任的觀光局長高閔琳，及在地資深議員鄭光峰。鄭光峰曾於21日出面喊話，指60位里長完成連署推薦他，里長們並反對空降；但各社群平台反應不佳，質疑他若有心參加立委補選，當初就不該競選議員連任。請繼續往下閱讀... 民進黨補選提名小組今（29）日下午開會討論人選，7個選區6個有共識，包括高雄",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "普發1萬郵局臨櫃領現2/22起開放 首週採身分證尾數單雙數分流",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687111",
-   "published": "Tue, 29 Dec 2026 17:38:43 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "普發1萬元要來了！中華郵政公司表示，ATM領現是從2月15日開放，2月22日起將可至郵局臨櫃領取；首週將規劃身分證字號尾數單雙號分流進行，尾數單數選在週一、三、五領取，尾數雙數週二、四開放，第二週起就不再分流領取，預估今年郵局臨櫃領現人數與去年差不多、約330萬人。財政部日前說明，這次普發1萬領取資格及方式，比照前兩次普發現金方式，領取方式採「登記入帳」、「直接入帳」、「ATM領現」、「郵局領現」及「造冊發放」5種方式。請繼續往下閱讀... 中華郵政公司表示，普發現金將會配合財政部規劃辦理，民眾可選擇直接入帳或登記",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "盧秀燕控「沒收」反廢死公投 民進黨打臉：國民黨團自己拿掉的",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687038",
-   "published": "Tue, 29 Dec 2026 17:30:50 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "針對前台中市長盧秀燕指稱民進黨「沒收反廢死公投」，呼籲國民黨2028年再推「反廢死公投」，民進黨發言人林楚茵今反擊，今年的反廢死公投，根本是國民黨團自己從立法院討論事項中拿掉，連表決程序都未完成，遑論送交中選會審查，痛批盧顛倒是非，為了2028布局嫁禍民進黨。林楚茵指出，國民黨團今年6月26日再次提出反廢死公投，立法院於8月14日處理各項公投提案時，國民黨團卻將反廢死公投從討論事項中移除，最終立法院僅將鞭刑、交通罰鍰專用及廢除非核家園等三項公投案送交中選會審查，何來民進黨沒收公投之說？盧秀燕與其抹黑民進黨，不如先問",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "「公務人員任用法」修法朝野協商 廢「簡任官訓練」無共識保留送院會",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687066",
-   "published": "Tue, 29 Dec 2026 17:09:39 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "立法院司法及法制委員會今（29日）朝野協商「公務人員任用法」部分條文修正草案，其中針對第17條是否廢除「簡任官訓練」，民進黨、民眾黨團及銓敘部均支持刪除，並改由「陞遷法」與在職培育處理，國民黨立委翁曉玲則堅持保留作為客觀標準，最終決議第17條保留送院會處理，其餘照審查會通過。立法院今針對考試院函請審議的「公務人員任用法」部分條文修正草案進行朝野協商，由民進黨立委張雅琳擔任主席，出席者包括民進黨立委范雲、國民黨立委翁曉玲、民眾黨立委陳昭姿及銓敘部長施能傑等。審查會前已通過第10、22、28條之1及第40條等條文，其中",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "20年宿願實現！ 姚文智揭《南榕》幕後故事 試片燃起熊熊台灣魂",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687010",
-   "published": "Tue, 29 Dec 2026 17:02:40 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "由鄭有傑執導的台片《南榕》耗時7年籌備，終於宣布明年登上大銀幕，民進黨前立委姚文智受邀參加《南榕》試片，他讚除了燃起熊熊烈火般的台灣魂之外，竟不自覺生出「輕舟已過萬重山」之感。姚文智在臉書發文表示，早在擔任行政院新聞局長期間，便萌生「台灣人一定要拍出鄭南榕電影」的想法。2010年，姚文智曾自掏腰包舉辦鄭南榕電影百萬劇本獎，但因評審團認定未達標準而首獎從缺。請繼續往下閱讀... 2018年台北市長選戰敗選後，姚文智公開宣示轉行拍電影，首部目標便是拍攝鄭南榕的故事。隔年他成立「湠臺灣電影公司」，原定將其作為公司首部作品",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "何欣純背書！賴清德拍板徵召劉方慈 綠營7席立委補選定案",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687053",
-   "published": "Tue, 29 Dec 2026 16:56:10 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "民進黨立委補選徵召提名協調小組今天開會，針對一度出現異議的台中立委補選人選，經徵詢原任該選區立委的台中市長何欣純意見後，兼任黨主席的總統賴清德決定徵召劉方慈參選，除了金門不提名外，7個選區立委將於明天中執會通過徵召。民進黨表示，協調小組經充分討論，並綜合評估各選區地方經營、選戰即戰力及整體選戰佈局，提出徵召提名建議。有關台中市立委補選，協調小組認為劉方慈與何明杰均為適當人選，經徵詢何欣純意見，並由秘書長徐國勇向黨主席賴清德請示，經綜合評估後，主席決定徵召劉方慈參選。請繼續往下閱讀... 據了解，協調小組會議中對其他",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "何欣純及時說明公車自撞意外！網大讚：有市長的感覺",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687004",
-   "published": "Tue, 29 Dec 2026 16:47:52 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "台中市台灣大道2段下午發生公車自撞分隔島意外，造成22乘客受傷，台中市長何欣純也發文說明最新狀況，表示會盡速釐清事故原因，全面檢視公車行車安全，貼文一出讓網友大讚，「這就是有市長的感覺嗎」、「第一次感覺到台中有被重視到」。何欣純在Threads發文表示，台灣大道二段發生公車自撞事故，造成22名乘客受傷，市府團隊已立即掌握狀況，衛生局已啟動大量傷病患緊急醫療救護機制，除全力協助傷者就醫與後續照護，也會盡速釐清事故原因，全面檢視公車行車安全，願傷者平安、早日康復，也請大家經過附近時注意安全、放慢車速。請繼續往下閱讀..",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "網震驚！ 統促黨在北市第二果菜市場宴會館 慶祝「中共全會」倡導和平統一",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5686951",
-   "published": "Tue, 29 Dec 2026 16:43:53 +0800",
-   "link_type": "original",
-   "subcategory": "台海",
-   "summary": "近日國安單位調查指出，中華統一促進黨涉入全國9縣市、25個宗教據點，引發外界高度關注。沒想到該黨近日更直接於台北市第二果菜市場樓上的一郎宴會館高調舉辦「中國共產黨十一屆三中全會48週年」紀念活動暨「和平統一、一國兩制」論壇。現場畫面在Threads曝光後瞬間點燃眾怒，大批網友難以置信直呼「這不是在中國，這是在台灣首都台北」，紛紛點名台北市長蔣萬安與國安、警政單位「快動起來」。根據《台灣好報》專欄投稿，統促黨27日在論壇中歌頌中共1978年召開的十一屆三中全會，稱其定調停止政治運動與階級鬥爭、全力發展經濟並走上改革開",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "立委補選！民進黨6席人選拍板 台中推劉方慈黨內有異議",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687021",
-   "published": "Tue, 29 Dec 2026 16:39:29 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "民進黨立委補選協調小組今天下午開會，中常委陳茂松會後受訪表示，除了金門採「開放」之外，其餘6個選區皆已達成初步共識；然而，關於民視主播劉方慈被推薦參選台中立委，他明確表態力挺具有在地即戰力的前議員何明杰，質疑臨時推派尚未入黨的劉方慈「這種操作，我個人有意見！」 陳茂松透露，扣除金門因為沒有人報名採取「開放」之後，有六個選區大家已達成意見一致，包括彰化吳音寧、雲林蘇治芬、嘉義縣翁章梁、嘉義市律師曾錦源、台南王義川及高雄高閔琳。請繼續往下閱讀... 至於唯一尚未拍板的台中市，人選包括前議員何明杰與劉方慈，陳茂松表示，他",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "「牛津博士」梁文韜參選金門立委 提簽署「金廈終戰協定」",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5686937",
-   "published": "Tue, 29 Dec 2026 16:35:31 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "「牛津博士」梁文韜今天宣布，將以無黨籍投入明年3月13日的金門立法委員補選，將以「金門不做冤大頭」為主軸，呼籲中央政府正視金門的國防脆弱性與發展困境，並提出簽署「金廈終戰協定」及推動《離島建設條例》等12項優先法案，為金門爭取福利。梁文韜說，在敵對狀態未解除前，談「通橋」與「共用機場」都是空包彈，說來說去容易流於口水戰。金門目前享受的只是1979年無預警休戰下的脆弱和平。試想，若橋上平靜通車、橋下兩岸海防卻時刻對峙互嗆，所謂的民間交流，再多也難享真正太平。唯有先終結金廈間形式上的敵對狀態、簽署終戰協定，金門才有可能",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "2028花蓮立委選舉！綠營議員胡仁順開第一槍 推張峻是最大公約數",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687001",
-   "published": "Tue, 29 Dec 2026 16:34:09 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "民進黨花蓮縣議會議員胡仁順表態2028花蓮立委選舉民進黨應派人參選，合作對象應保留彈性，前議長張峻是「可以一戰的關鍵人物」。（胡仁順臉書） 「張峻是目前的最大公約數！」2028花蓮立委選戰，民進黨縣議員胡仁順今（29）日在臉書開第一槍！表態民進黨應派人參選，但合作對象應保留彈性，前議長張峻是「可以一戰的關鍵人物」。張峻隨即在社群回應，選後許多朋友鼓勵投入2028立委，「現階段我會審慎評估，也會廣泛聽取各界的意見」，未把話說死。胡仁順表示，花蓮立委是民進黨拿下過的選舉，當然應該派人，除了正副總統與不分區選票考量，最重",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "彰化立委補選綠營明拍板！吳音寧跨區參選成黑馬 本人回應了",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687006",
-   "published": "Tue, 29 Dec 2026 16:23:47 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "彰化縣長當選人陳素月留下的第四選區（員林、田中）立委懸缺，牽動地方政局。民進黨明（30）日將在中執會拍板補選徵召名單，除陳素月體系人馬、現任縣議員張欣倩與前彰化縣長魏明谷外，傳出黨中央認為短期選戰「名氣」是勝選關鍵，將具有全國聲量的行政院中部聯合服務中心副執行長吳音寧列入考量。對此，吳音寧表示，尚未接到通知。根據中選會時程，立委缺額補選將於明年1月4日至8日受理登記，3月13日投開票。民進黨協調小組日前開會討論，初步縮小名單。陳素月表示，九合一大選完後就開始向民間尋訪各領域人才，包含具網路聲量的網紅律師、企業家及退",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "鄭麗文學蔣萬安穿「小黃鞋」 樊啓明：坐等各種政治解讀",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5686990",
-   "published": "Tue, 29 Dec 2026 16:18:59 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "國民黨主席鄭麗文今天在社群分享自己的新鞋「小黃鞋」。她表示，上次看到台北市長蔣萬安市長穿這雙白沙屯媽祖跟美津濃聯名鞋，被蔣萬安燒到，「麗文理智線一秒斷裂，忍不住也下單了一雙黃色！」媒體人樊啓明則在臉書分享，鄭麗文腳踏「小黃鞋」，坐等各種政治解讀。鄭麗文表示，昨天鞋子終於到貨，果然沒買錯，又好看又好穿！她身為白沙屯媽祖的忠實信徒，這雙怎麼能錯過呢！以後就穿著小黃鞋，帶著媽祖的祝福四處趴趴走，希望媽祖保庇她每一步。下一則 彰化立委補選綠營明拍板！吳音寧跨區參選成黑馬 本人回應了 政治今日熱門 看更多！請加入自由時報粉絲",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "趙少康談藍轉紅批民進黨「對外省人太壞」 網酸：執政51年該檢討誰？",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5686892",
-   "published": "Tue, 29 Dec 2026 16:15:56 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "主持人趙少康日前登上網路節目「只能喝酒的圖書館」，談及兩岸關係以及國民黨現在的路線，更鬼轉直言「民進黨也要檢討」，認為國民黨現在有許多人由藍轉紅，可能是因為民進黨對外省人「太壞」。相關片段分享到社群平台討論，沒想到該文引來前總統陳水扁歪樓留言「老趙的肚子好圓」讓網友笑翻。趙少康在節目中談到兩岸相處之道，認為和平最重要、兩岸不該激怒彼此，台灣應該要「友中」，與中國做朋友，而不是當成敵人，也許可以維持1、200年。面對主持人追問「對方硬上怎麼辦」，趙少康則認為不是這麼容易，而且台灣有半導體等籌碼，並以烏克蘭為例，強調美",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "列出葉元之「7大失職」 民進黨轟：別再糟蹋人民信任",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5686975",
-   "published": "Tue, 29 Dec 2026 16:03:14 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "民進黨今天在臉書發文羅列國民黨立委葉元之七大爭議，痛批他根本在糟蹋人民賦予立委的權力，呼籲他記得自己是個立委，別再讓荒腔走板成為常態。民進黨表示，立委的工作本應是監督政府、審查法案、為民發聲，葉元之不只該做的事沒做好，爭議更是一樁接著一樁。請繼續往下閱讀... 民進黨列出葉元之七大爭議，首先，三度被抓包抄襲同黨立委羅廷瑋法案，一字不漏抄好抄滿；第二，曾提案刪除打擊黃牛經費，不把民眾權益當一回事；第三，機密預算審查竟然開直播，連基本保密意識都沒有。第四，沒看法案內容就表決，審查職責形同虛設；第五，跟著國民黨赴中，竟然",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "川普兩度稱「台灣是中國一部分」 民眾黨致函AIT提三呼籲、促六項保證入法",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5686883",
-   "published": "Tue, 29 Dec 2026 15:41:15 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "美國總統川普近期兩度公開將台灣與中國連結，甚至直言台灣是中國的一部分，昨在記者會面對追問更直接轉身離場。對此，民眾黨今天致函美國在台協會（AIT）處長谷立言表達嚴正關切與反對，強調台灣非中華人民共和國一部分，呼籲美方澄清對台立場、如實反映台灣疑慮，並重申「台灣關係法」與六項保證。民眾黨指出，美國長期奉行的「一個中國政策」，與中華人民共和國主張的「一個中國原則」存在根本性差異；美國雖承認中華人民共和國政府為中國唯一合法政府，但並未承認或背書其對台灣擁有主權。川普近日言論再三偏離此一政策架構，不僅可能向北京傳遞錯誤訊號",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "黃國昌稱「落跑」會吳乃仁害綠營輸表決 許智傑告誹謗 北檢不起訴",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5686878",
-   "published": "Tue, 29 Dec 2026 15:39:06 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "民眾黨主席黃國昌前年指控民進黨立委許智傑，在立法院表決「財政收支劃分法」修正案時，跑去與新潮流系大老吳乃仁聚餐，導致綠營輸掉表決。許智傑不滿遭指「落跑」，控告黃國昌及在節目上評論此事的許甫等人涉嫌誹謗，歷經2年偵查，因許智傑陸續撤告，台北地檢署對黃、許2人均予不起訴。據了解，北檢受理後先分「他」字案調查，期間陸續收到許智傑的撤告狀，去年僅將黃國昌、許甫2人改分「偵」字案被告，許智傑也先後對2人撤告。由於誹謗罪屬告訴乃論之罪，檢方依法處分2人不起訴。請繼續往下閱讀... 全案源於立法院2024年12月20日三讀通過公",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "台中立委補選鎖定主播劉方慈 陳培瑜大讚「驚喜」：確定就全黨大力輔選",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5686933",
-   "published": "Tue, 29 Dec 2026 15:34:51 +0800",
-   "link_type": "original",
-   "subcategory": "选情",
-   "summary": "民進黨立委陳培瑜下午出席協調小組前受訪表示，這是個驚喜的人選，如果劉方慈確定代表民進黨參選，全黨一定會大力輔選，期盼她進入立法院共同作戰、迎戰2028大選。陳培瑜指出，今天協調小組會議原則上是重新檢視可能提名的候選人名單，其中來自不同管道的推薦，也彙整了各地民意，小組將逐一討論後呈報給黨主席賴清德，讓賴快速地決策；相關可能人選皆已私下積極對話過，重點是要快速上手，並組成最有戰力的選舉團隊，進到立法院後面對預算與法規攻防也要立刻上手，必須具備即戰力。請繼續往下閱讀... 談到劉方慈可望投入台中立委補選，陳培瑜說，這個",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "卸任社會局長仍現身市政會議！傳姚淑文轉任北市府市政顧問",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5686888",
-   "published": "Tue, 29 Dec 2026 15:23:54 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "台北市前社會局長姚淑文任內爭議頻傳，市長蔣萬安力保，選前仍未更換首長，直至第二任小內閣名單出爐、總辭後才下台。姚淑文今（29）日現身台北市市政會議，引發關注，據傳，姚淑文轉任市政顧問，但記者查詢台北市政府人事處官網，市政顧問名單與相關資訊卻於今日中午更新，現在無法查找到市政顧問名單。姚淑文則說，該負的政治責任已經負了，無論現在位置在哪裡，都希望把工作做好。姚淑文任內發生社會局員工販毒案、剴剴虐童案、10歲女童安置案以及社工盜領長者財產等多起爭議事件，蔣萬安仍重用姚淑文，在各界要求下，不但沒有更換社會局長職務，更任命",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报",
-   "title": "統促黨志工涉宗教統戰 新港奉天宮澄清：志工查無此人、與廟無關",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5686848",
-   "published": "Tue, 29 Dec 2026 15:11:02 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "國安單位調查發現，統一促進黨幹部及黨員涉進入全國9個縣市、25個宗教據點，利用宗教進行統戰，其中新港奉天宮被點名有統促黨自忠黨部榮譽主委胡志偉擔任宮廟志工。新港奉天宮今聲明澄清，沒有胡志偉志工登記資料，報導與事實不符，且信眾個人身分與政治活動，不代表新港奉天宮立場，不得據此與奉天宮產生組織上連結。新港奉天宮表示，報導所提及的胡志偉並沒有奉天宮相關職務身分，也不曾登記擔任志工，奉天宮沒有其志工登記資料，相關報導將其描述為奉天宮志工，與實際的登記及管理紀錄不符。請繼續往下閱讀... 聲明指出，新港奉天宮一向秉持宗教信仰",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "力挺空襲古巴！佛州「綠扁帽」副州長：小心無人機「海上蜂群」突襲",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687002",
-   "published": "Tue, 29 Dec 2026 18:54:11 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "美軍F-35A戰機28日凌晨對古巴哈瓦那港疑似無人機與飛彈設施發動空襲，佛羅里達州副州長柯林斯（Jay Collins）對此表達肯定，但同時警告，低成本、易取得的無人機技術，不僅對距離古巴僅145公里的佛州，更對美國全境構成嚴重威脅。古巴距美僅145公里 據《紐約郵報》報導，曾任美國陸軍「綠扁帽」特種部隊的柯林斯指出，現代無人機戰爭已不再依賴過去那種大型軍用系統，而是體積小、靈活且易於替換的裝置。他根據川普政府公布的影像後研判，這些精密無人機很可能並非古巴自製，而是由伊朗、中國、俄羅斯及過去委內瑞拉馬杜羅政府等美國",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "11歲男童成蒙古國藏傳佛教領袖 恐觸動北京敏感神經",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687199",
-   "published": "Tue, 29 Dec 2026 18:54:04 +0800",
-   "link_type": "original",
-   "subcategory": "台海",
-   "summary": "蒙古國今天迎接一名11歲男童成為該國藏傳佛教領袖，並透過流傳數世紀的儀式，認定他為第10世哲布尊丹巴呼圖克圖；此舉可能引發蒙古國與北京之間的緊張關係。美聯社報導，這名男童身著金紅相間的華麗法衣，在高僧簇擁下出席在蒙古國首都烏蘭巴托（Ulaanbaatar）甘丹寺（Gandantegchenling Monastery）舉行的典禮，現場擠滿觀禮人潮，並向全國實況轉播。請繼續往下閱讀... 藏傳佛教是蒙古國的主要宗教，而哲布尊丹巴呼圖克圖（Jebtsundamba Khutuktu）又稱「博格多格根」（Bogd Geg",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "美軍揭轟炸古巴時機考量 五角大廈防備反擊 古巴卻未開火",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687183",
-   "published": "Tue, 29 Dec 2026 18:46:26 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "美國28日突襲古巴境內美方指稱的無人機設施，路透28日披露，五角大廈在動武前做好因應古巴可能反擊的準備，包括增兵強化位於古巴的關達那摩灣基地的防禦，以及必要時撤離駐古巴首都哈瓦那的美國使館人員。不過，最終古巴並未開火還擊。美軍參謀首長聯席會議主席凱恩（Dan Caine）28日上午說明指出，在總統川普於美東時間28日凌晨1時25分，下達空襲古巴的最終命令前，美軍27日下午就展開空襲行動的前置作業，艦艇、軍機、武器及人員開始就位，首先出動加油機和情報偵察機，取得攻擊發起前，攻擊目標相關最新情資。請繼續往下閱讀...",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "南韓出入境3網站遭駭 估39.8萬名外籍人士個資外洩",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687167",
-   "published": "Tue, 29 Dec 2026 18:36:13 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "南韓法務部今（29）日表示，旗下3個出入境相關網站本月稍早遭到一連串網路攻擊，估計約有39.8萬名外籍人士的個資外洩。《路透》報導，法務部分析異常存取紀錄後發現，「南韓簽證入口網站」（Korea Visa Portal）約有35.2萬筆簽證申請資料可能外洩，數量最多。另外，外國人居留服務網站HiKorea的約3.4萬筆居留資料，以及電子旅行許可（K-ETA）的約1.2萬筆申請資料，也可能外洩。請繼續往下閱讀... 法務部在聲明中表示，已通知可能受影響的民眾，解釋哪些資料外洩，以及如何防範後續損害，並在官網發布公告，",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "新聞360》美對8國動武背後藏共通點！學者解密「真假川普」",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687165",
-   "published": "Tue, 29 Dec 2026 18:30:00 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "2026/12/29 18:30 加入Google首選 留言 new 【更多內容 請見影片】 【自由追新聞】 ，記得開啟小鈴鐺哦！請加入自由時報粉絲團 熱門新聞 熱門新訊 台灣大哥大連10年獲運動推手獎 23年力推台灣好手征戰世界 華南金控「一球圓一夢」20年有成 秉持初心續助基層棒球扎根 超級英雄再集結！3招打造理財超能力… 玖木這次 究竟在哪裡蓋房子？大家都關注 全明星運動會4 AI晶片 中職 銀鎮 無人機 死亡車禍 民視主播 新兵日記 劉香慈 蔣萬安 台海和平 台中車禍 賴清德 國民黨 AI最新動態 劉嘉玲",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "韓國出入境網站遭攻擊 近40萬筆外國人個資外洩",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687161",
-   "published": "Tue, 29 Dec 2026 18:21:04 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "韓國法務部今天表示，出入境相關網站遭外部網路攻擊，約39萬8000筆外國人個人資料外洩，包括K-ETA、簽證入口網站及Hi Korea網站，外洩資料包括姓名、出生年月日、國籍、護照號碼等。根據韓聯社報導，法務部今天表示，根據截至目前分析的異常存取紀錄等資料，掌握約1萬2000筆電子旅行許可（K-ETA）申請資料、約35萬2000筆簽證入口網站的簽證申請資料，以及約3萬4000筆Hi Korea居留資料等，共約39萬8000筆個人資料外洩。請繼續往下閱讀... 法務部推測外洩的資料，包括姓名、出生年月日、國籍、護照號",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "共和黨議員稱美襲古巴後 英國海外領土或成下個目標",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687057",
-   "published": "Tue, 29 Dec 2026 18:20:22 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "共和黨籍市議員蘭傑文暗示，在美國攻擊古巴後，英國海外領土可能成為下一個目標。蘭傑文還在社群媒體上分享，1張以美國國旗為背景的百慕達地圖。對此1名共和黨籍市議員警告，在美國攻擊古巴後，英國海外領土可能成為下一個目標。根據《獨立報》報導，在川普宣布美國對古巴發起軍事行動前，佛州棕櫚灣市議員蘭傑文（Chandler Langevin）28日就在社群媒體上暗示，美國不會就此停手。蘭傑文說「我們不會只停在古巴，下一個就是英國海外領土。這些地方不應該屬於他們，且我們也不需要西半球出現伊斯蘭哈里發國島嶼。」 請繼續往下閱讀...",
-   "summary_status": "ok"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "古巴駐中大使：譴責美國對古巴發起軍事行動",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687151",
-   "published": "Tue, 29 Dec 2026 18:12:03 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "美國軍事打擊古巴 英外相稱英國政府「無法支持」",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687148",
-   "published": "Tue, 29 Dec 2026 18:06:03 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "AI太耗電！美企打造火箭狀海上機房 靠「這招」發電免接纜",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687126",
-   "published": "Tue, 29 Dec 2026 18:00:20 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "自由說新聞》烏克蘭奇襲炸克里米亞！俄國為這事罕見認錯",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687080",
-   "published": "Tue, 29 Dec 2026 17:56:02 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "美國空襲古巴 美參議員示警：不能忽視對台灣安全的意涵",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687113",
-   "published": "Tue, 29 Dec 2026 17:46:09 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "美軍空襲古巴 北韓前外交官：恐加深平壤對華府不信任",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687093",
-   "published": "Tue, 29 Dec 2026 17:21:03 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "不敵大雪！北海道遊覽車側翻 港、台遊客苦中作樂拍團照",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686913",
-   "published": "Tue, 29 Dec 2026 17:15:19 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "慘！德國公寓爆炸倒塌 釀2死4傷6失蹤",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687022",
-   "published": "Tue, 29 Dec 2026 16:51:37 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "南韓國會拍板！「清海部隊」派駐延至明年底 作戰範圍逼近荷姆茲",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686959",
-   "published": "Tue, 29 Dec 2026 16:30:26 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "美國大使館外數千人抗議 古巴總統喊話「絕不投降」",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687027",
-   "published": "Tue, 29 Dec 2026 16:30:04 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "馬來西亞再改組內閣 阿末扎希不復任副首相",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687026",
-   "published": "Tue, 29 Dec 2026 16:30:03 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "美襲古巴引不滿 民主黨議員籲彈劾川普",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686943",
-   "published": "Tue, 29 Dec 2026 16:18:31 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "給北京難看！中國總理李強1月訪倫敦 英國國會拒邀發表演說",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686984",
-   "published": "Tue, 29 Dec 2026 16:13:42 +0800",
-   "link_type": "original",
-   "subcategory": "台海",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "卡斯楚女兒長年流亡美國 喊話古巴掌權家人：認清你們已經輸了",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687000",
-   "published": "Tue, 29 Dec 2026 16:12:05 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "韓薪資防衛隊盼減輕上班族負擔 擬依物價調課稅級距",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686998",
-   "published": "Tue, 29 Dec 2026 16:12:04 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "遭美國空襲 凸顯加拿大與古巴80年特殊外交關係",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686994",
-   "published": "Tue, 29 Dec 2026 16:12:04 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "哈瓦那遭襲軍事設施 古巴官員稱生產爐具、整修漁船",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686978",
-   "published": "Tue, 29 Dec 2026 16:00:05 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "韓國擬終結兒童海外送養 2026年將掛零70年首見",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686977",
-   "published": "Tue, 29 Dec 2026 16:00:04 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "美軍空襲古巴哈瓦那 泰國深表關切籲和平談判",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686969",
-   "published": "Tue, 29 Dec 2026 15:54:03 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "穿軍服帶槍現身！古巴總統爆粗口嗆絕不投降 下秒補一句：不攻美國",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686921",
-   "published": "Tue, 29 Dec 2026 15:38:23 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "日本元旦起收緊行動電源登機限制 跨年客當心回程帶不了",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686938",
-   "published": "Tue, 29 Dec 2026 15:30:03 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "奈及利亞客機墜毀 4死1送醫",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686886",
-   "published": "Tue, 29 Dec 2026 15:25:03 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "濟州航空空難兩週年 韓總理致歉承諾給家屬交代",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686931",
-   "published": "Tue, 29 Dec 2026 15:21:05 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "美軍轟古巴北京為何不敢動台灣？ 美智庫點破 關鍵在川普這特質",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686840",
-   "published": "Tue, 29 Dec 2026 15:03:27 +0800",
-   "link_type": "original",
-   "subcategory": "台海",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "川普稱古巴威脅石油出口合理化動武 專家質疑",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686863",
-   "published": "Tue, 29 Dec 2026 14:30:06 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "忠犬守護車禍亡主不肯離去 澳洲暖警學義語送牠返鄉",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686853",
-   "published": "Tue, 29 Dec 2026 14:21:04 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "白宮指北京利用古巴為據點 監控美國敏感軍事通信和活動",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686844",
-   "published": "Tue, 29 Dec 2026 14:12:04 +0800",
-   "link_type": "original",
-   "subcategory": "台海",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "東國原英夫相隔16年再掌宮崎縣 承諾若政見跳票捐200萬元",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686814",
-   "published": "Tue, 29 Dec 2026 13:45:04 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "川習4度會晤 中國外長：元首外交引領中美關係",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686793",
-   "published": "Tue, 29 Dec 2026 13:36:15 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "俄烏年底大規模換俘 俄國會議員曝雙方將各釋700人",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686791",
-   "published": "Tue, 29 Dec 2026 13:36:12 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "卡斯楚之女發聲力挺美國！直指空襲古巴帶來希望",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686733",
-   "published": "Tue, 29 Dec 2026 13:24:02 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "樟宜機場T5帶動人力需求 新加坡跨國培育航空人才",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686778",
-   "published": "Tue, 29 Dec 2026 13:21:03 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（国际）",
-   "title": "美國空襲古巴 民眾盼改變也憂局勢失控",
-   "link": "https://news.ltn.com.tw/news/world/breakingnews/5686767",
-   "published": "Tue, 29 Dec 2026 13:12:04 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "仲恩生醫競拍今截止 1/4公開申購 預計1/12掛牌上市",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5687187",
-   "published": "Tue, 29 Dec 2026 18:56:01 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "中磊、奧義賽博-KY創等9檔 12/30起打入處置",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5687166",
-   "published": "Tue, 29 Dec 2026 18:40:03 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "史上最嚴晶片出口管制將上路 經長：對台影響中性、訂單仍看增",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5687162",
-   "published": "Tue, 29 Dec 2026 18:35:40 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "六福布局北橫生態金三角 明年1/8開放棲蘭神木園",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5687155",
-   "published": "Tue, 29 Dec 2026 18:26:13 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "輝達風暴持續延燒 費城半導體指數波動程度創24年來最大",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5687128",
-   "published": "Tue, 29 Dec 2026 18:05:31 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "陽明54周年總公司重返台北 南港大樓今啟用",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5687124",
-   "published": "Tue, 29 Dec 2026 18:03:46 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "聖育搶AI資料中心商機 明年Q1掛牌",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5687123",
-   "published": "Tue, 29 Dec 2026 17:55:09 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "台灣大 MyVideo TV 結盟頻道商與MSO 看用戶數、營收雙位數成長",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5687104",
-   "published": "Tue, 29 Dec 2026 17:37:55 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
-  {
-   "source": "自由时报（财经）",
-   "title": "PChome推2027年元旦服務升級 超商取貨免運門檻降低",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5687088",
-   "published": "Tue, 29 Dec 2026 17:32:28 +0800",
-   "link_type": "original",
-   "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
-  },
   {
    "source": "自由时报（财经）",
    "title": "東元攜手氫谷動能、供應鏈夥伴 首開發國產氫能巴士",
@@ -1701,8 +11,8 @@
    "published": "Tue, 29 Dec 2026 17:19:16 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "機電大廠東元（1504）今日出席在高雄舉行的「國產氫能巴士與零組件成果發表暨MOU簽署儀式」，攜手氫谷動能及國內產研單位、產業夥伴簽署「氫巴與次系統合作開發備忘錄」，共同推動氫能巴士及關鍵零組件國產化。東元表示，將提供高效能直驅動力系統，參與國產氫能巴士開發，展現東元在新能源商用車領域的研發實力與多元應用布局。請繼續往下閱讀... 東元電機機電系統事業群總經理王榮邦表示，隨著全球商用車加速電氣化，純電及氫能等多元動力方案將帶動高效能電動驅動系統的市場需求，東元將憑藉自主研發及動力系統整合優勢，深化與產業夥伴的合作，",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1711,8 +21,8 @@
    "published": "Tue, 29 Dec 2026 17:10:36 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "南茂宣布參與捷創科技私募現增，取得7.74%股權。（公司官網） 〔記者林薏茹／台北報導〕封測廠南茂（8150）今（29）日宣布，規劃以新台幣2.278億元參與半導體設備與智慧製造廠捷創（7810）私募普通股現增案，預計取得7.74%股權，深化雙方在半導體測試設備技術服務、維修量能與智慧製造系統整合領域的策略合作。南茂表示，藉由此次策略投資與雙方簽訂的長期服務合約，南茂科技將取得捷創科技維修量能優先支援權，以及具競爭力的長期合作優惠條件；捷創科技也能將其已在晶圓廠落地驗證的智慧製造解決方案拓展至半導體封測代工（OSA",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1721,8 +31,8 @@
    "published": "Tue, 29 Dec 2026 17:03:22 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "針對近期美國對台政策及半導體出口管制的相關發展，台灣美國商會（台美商會）今（29）日重申台灣在美國經濟中扮演不可或缺的戰略角色，並強調維護台海和平與穩定的重要性。美國總統川普近期兩度公開將台灣與中國連結，稱台灣製造晶片等同於中國製造，加上先前凍結總額140億美元（約新台幣4620億元）的對台軍售案，引起各界關注美國對台政策是否轉彎。德國馬歇爾基金會台灣問題專家葛來儀（Bonnie Glaser）認為，川普接連發言已削弱嚇阻力、損害台灣安全，也降低台灣民眾對美國的信心。請繼續往下閱讀... 台美商會今日發布新聞稿強調",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1731,8 +41,8 @@
    "published": "Tue, 29 Dec 2026 16:52:14 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "美國國防部已將中國記憶體半導體大廠長鑫存儲技術（CXMT），從涉嫌支援中國軍方企業的黑名單中移除。在美中圍繞AI半導體管制問題持續對峙之際，這項決定出乎外界意料。美國國防部表示，已決定將長鑫存儲從「1260H名單」中除名，並援引今年8月的一項法院裁決作為依據。該裁決認定，國防部在將禾賽科技（Hesai Technology）列入名單時，未給予企業提出異議的機會，因而侵害其合法權益。請繼續往下閱讀... 長鑫存儲是中國最大的動態隨機存取記憶體（DRAM）晶片製造商、全球第四大DRAM晶片製造商，該公司在8月曾對被列入",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1741,8 +51,8 @@
    "published": "Tue, 29 Dec 2026 16:50:48 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "隨著量子運算技術快速發展，全球資安防護正面臨新一波升級需求。合勤投控旗下勤晁科技積極布局後量子密碼（Post-Quantum Cryptography, PQC）技術，已成功將PQC防護技術導入單向閘道器，並完成量產出貨，合勤控指出，未來將進一步擴大PQC技術於VPN閘道器及其他產品的應用，掌握全球資安升級趨勢，拓展高附加價值產品市場。隨著美國國家標準與技術研究院（NIST）於2024年正式發布首批後量子密碼標準，全球政府及企業已逐步關注量子運算對現有資安防護機制帶來的潛在影響。傳統非對稱加密技術，例如RSA及橢圓",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1751,8 +61,8 @@
    "published": "Tue, 29 Dec 2026 16:49:03 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "渣打銀行近期公告將修訂《開戶總約定書》，未來存款沒滿50萬元，就要繳每月最低100元的帳戶管理費，消息傳出後引民眾怒火；中華郵政公司今天（29日）表示，有三大原因不會這樣做，包括服務民眾、弱勢戶保障、以及配合政府發放補助金等任務。中華郵政公司說明，雖然沒有相關法規規定中華郵政公司不能收帳戶管理費，但國營企業主要還是要服務民眾，加上許多弱勢戶都使用中華郵政的儲匯服務，且要配合政府政策發放相關補助金，因此不會收取帳戶管理費。請繼續往下閱讀... 目前中華郵政沒有公開郵政儲金結存總額的即時統計數字，但評估應有數兆元的郵政",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1761,8 +71,8 @@
    "published": "Tue, 29 Dec 2026 16:45:42 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "不畏美國攻打古巴，台股週二（29日）在矽晶圓、ABF載板、晶圓雙雄等熱門股領漲，指數開高走高，終場漲904點，外資續買超224.44億，而擁有逾118萬股東的聯電則成為大贏家，繼昨買超2091張，今再大舉買1.96萬張，不僅外資買，自營商也同步買超2748張，受此激勵，股價開高走高，終場漲3.92%，收84.8元。外資週二買超前10大個股，依序為聯電（2303）1萬9686張、華南金（2880）1萬3459張、鴻海（2317）1萬1736張、群創（3481）1萬1685張、友達（2409）9944張、華邦電（234",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1771,8 +81,8 @@
    "published": "Tue, 29 Dec 2026 16:38:11 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "AI巨頭Anthropic旗下Claude爆發隱私與合規爭議。開發者發現桌面版內藏隱藏裝置檢查模組後，Anthropic於29日緊急關閉測試，並進一步坦承iOS與Android手機版應用程式也曾包含類似程式碼，目前正著手刪除蒐集到的數據。科技媒體《Tom's Hardware》報導，技術調查人員拆解Claude桌面版內部名為「Umber Finch」的加密模組後發現，其在離線執行環境下可進行高達153次系統查詢，並產生包含136個資料欄位的報告。這項發現引發社群「間諜軟體」質疑，擔憂AI工具在背景窺探用戶電腦。請繼",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1781,8 +91,8 @@
    "published": "Tue, 29 Dec 2026 16:36:36 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "政府MyData系統爆發資安事件，多達45萬8986戶的戶籍資料可能遭不當下載或讀取。數位發展部今（29）日公布事件經過並向社會致歉，表示自明（30）日上午10時起，透過內政部協助提供查詢服務，讓民眾確認自身資料是否受影響。數發部表示，近期國內外多起資安事件皆與AI自動化攻擊及應用程式介面（API）遭濫用密切相關。今年12月16日下午4時20分，數發部資料司同仁發現MyData系統服務量異常升高，經檢查研判疑似發生個資外洩，隨即依《資通安全管理法》規定，於一小時內通報資安署及行政院為第3級資通安全事件，並立即採取措",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1791,8 +101,8 @@
    "published": "Tue, 29 Dec 2026 16:35:07 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "路易莎因應成本上漲，今天宣布12月30日起，飲品、餐食及甜點全品項每項調漲5元，搭配早餐優惠11點前，餐加飲折5元，整體漲幅約3% 路易莎表示，因應近期原物料持續上漲及基本工資調漲等成本壓力，路易莎咖啡宣布自2026年12月30日起調整大部分商品售價，飲品、餐食及甜點全品項每項調漲5元。請繼續往下閱讀... 同時推出早餐派對期間限定優惠活動，即日起至2027年1月31日，每日上午11點前，凡購買餐點搭配飲品，即享有5元優惠，免黑卡會員資格，讓消費者以更優惠的價格享用豐富早餐組合，整體平均漲幅約3%。路易莎濾掛咖啡每",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1801,8 +111,8 @@
    "published": "Tue, 29 Dec 2026 16:32:11 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "彭博報導，移居美國的中國地產大亨、Soho中國創辦人潘石屹夫妻可能須繳納26億人民幣稅金（128.1億台幣），該金額約是其持有該公司股權價值約4倍之多。英國廣播公司BBC報導，潘石屹夫妻自2020年起已定居美國紐約，如今這對夫妻之所以再度引發關注，乃源於本月23日北京市稅務部門公布5份《稅務事項通知書》，要求潘妻張欣等5人申報離岸信託個人所得稅。當局表示，由於多次嘗試仍無法聯絡到相關人士，因此採取公告送達方式，公告期為30日。若經通知後仍拒絕申報，可能面臨稅務調查及處罰。請繼續往下閱讀... 今年7月，中國財政部及",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1811,8 +121,8 @@
    "published": "Tue, 29 Dec 2026 16:31:23 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "不畏美國攻打古巴，台股週二（29日）在矽晶圓、ABF載板、晶圓雙雄等熱門股領漲，指數開高走高，終場漲904點，雖然外資連4買，續買超224.44億，卻對擁有逾21萬股東提款，短短4天，已賣超3.47萬張，受此拖累，股價同步下滑，跌4.17%。外資週二賣超前10大個股，依序為華航（2610）9711張、彰銀（2801）6236張、永豐金（2890）6231張、臺企銀（2834）5342張、亞泥（1102）5152張、景碩（3189）4563張、大聯大（3702）4435張、聯茂（6213）4111張、臻鼎-KY（49",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1821,8 +131,8 @@
    "published": "Tue, 29 Dec 2026 16:26:39 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "「聯邦賴點卡」116年度優惠持續升級，聯邦銀行今（29）日公布新年度回饋方案，除了保留廣受好評的國外消費3%回饋無上限，更全面調升國內LINE Pay消費回饋至最高13%，新戶加碼上限也一舉拉高至3600點，穩坐116年LINE POINTS點數神卡寶座。愈來愈多發卡行大玩「權益切換」遊戲，聯邦賴點卡仍堅持「直覺消費」的核心理念，116年賴點卡國內消費無須切換即可輕鬆享2%優惠，包括1%原始回饋無上限，綁定聯邦銀行存款帳戶自動扣繳信用卡款並完成登錄，再享LINE Pay消費加碼1%回饋。請繼續往下閱讀... 此外，",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1831,8 +141,8 @@
    "published": "Tue, 29 Dec 2026 16:23:26 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "2026年受益人數正成長、配息金額逾4元的台股ETF。（資料來源：集保、CMoney，人數統計至2026/12/24，績效截至2026/12/28。） 〔記者王孟倫／台北報導〕根據CMoney統計，今年以來含息報酬，截至12/28止，表現最好的前十檔台股ETF名單中，屬台股半導體ETF共有6檔全數上榜；此外，截至最新上周五（12/24）止，台股半導體ETF總受益人數來到64萬8725人，較去年底大增41萬人，成長幅度倍增1.72倍。台股2026年封關倒數，只剩２個交易日，4萬點大關成為多空攻防焦點，受地緣政治與美國",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1841,8 +151,8 @@
    "published": "Tue, 29 Dec 2026 16:19:16 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "美國持續限制中國取得先進晶片，但最新公開採購紀錄顯示，遭美國列入出口管制實體清單近12年的中國人民解放軍國防科技大學，近期仍招標採購搭載輝達（Nvidia）RTX 4090顯示卡的工作站，並已選出預成交供應商。台灣研究人員指出，這類顯卡可用於AI模型測試、影像分析及電腦模擬。中國國防科技大學「高性能工作站」採購案結果公示顯示，共有9家供應商報價，並以人民幣4萬8000元選定「中瑞博信項目管理集團」為預成交供應商。（翻攝RFA） 《自由亞洲電台》（RFA）28日報導，國防科技大學11月17日首度招標，採購預算上限為人",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1851,8 +161,8 @@
    "published": "Tue, 29 Dec 2026 16:16:08 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "不畏美國攻打古巴，台股週二（29日）在矽晶圓、ABF載板、晶圓雙雄等熱門股領漲，指數開高走高，終場漲904點，投信雖續買超80.55億元，卻對擁有逾47萬股東的華南金大開殺戒，不僅連10賣，累計賣超達76.88萬張，所幸在外資反手力挺，股價不跌反漲，終場漲0.84%，收36.2元。投信週二賣超前10大個股，依序為華南金（2880）2萬4224張、兆豐金（2886）1萬8463張、中信金（2891）9254張、遠傳（4904）6519張、遠東銀（2845）6493張、可寧衛*（8422）5514張、南亞（1303）4",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1861,8 +171,8 @@
    "published": "Tue, 29 Dec 2026 16:15:27 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "新北市地政局今發布今年第3季不動產市場季報，觀察成屋及預售屋市場表現，全市房價與交易量均呈現「季減年增」，整體走勢屬「盤整築底」階段，以行政區來看，三重持續蟬聯新北市預售交易量冠軍；地政局指出，過去推案量體較大的外圍重劃區，以及本季新增推案量的主要區域，其待售量去化速度，將是檢驗新北房市能否穩步脫離谷底盤整的關鍵指標。地政局地價科科長蕭湘君表示，觀察本季價格走勢，全市預售屋平均成交單價每坪為74.8萬元，雖較上季歷史高點（每坪75.6萬元）微幅季減1.1%，但相較去年同期（每坪70萬元）仍穩健年增6.9%；成屋大樓",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1871,8 +181,8 @@
    "published": "Tue, 29 Dec 2026 16:13:00 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "根據報導，台積電計畫自2027年第1季起調漲先進製程晶圓價格，漲幅預估落在5%-10%。《Stocktwits》指出，台積電目前先進製程產能利用率高達97%，其中2奈米與3奈米產線已被主要AI加速器客戶及大型智慧型手機晶片業者預訂，訂單能見度延伸至2027年，5奈米製程也幾乎沒有多餘產能。請繼續往下閱讀... AI熱潮也打亂台積電過去的產能規劃模式。過去台積電通常不會在某一製程達到原定產能目標後，繼續擴大產能，但隨著市場對大型AI加速器、客製化晶片及中央處理器（CPU）的需求持續攀升，台積電也開始重新考慮擴產策略。",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1881,8 +191,8 @@
    "published": "Tue, 29 Dec 2026 16:05:57 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "全球最大規模的美國消費性電子展（CES）將於下個月登場，國科會台灣科技新創基地（TTA）將第10度帶領我國70家新創、137家新創供應鏈業者參展，國科會主委吳誠文今（29日）表示，將力拼10年累計國際訂單突破新台幣40億元。TTA近年都會帶領台灣新創團隊參展，國科會表示，這9年累計國際訂單已超過35億元，吳誠文表示，今年是TTA團隊第十度率領台灣新創團隊參加，我國政府持續以半導體和資通訊產業優勢為基礎，推動「台灣智慧國家行動方案」，協助中小企業與各行業都能享有AI紅利，並導入科技工具，進而建構完整的AI生態系，並且",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -1891,8 +201,8 @@
    "published": "Tue, 29 Dec 2026 16:02:27 +0800",
    "link_type": "original",
    "subcategory": "其他",
-   "summary": "",
-   "summary_status": "skip"
+   "summary": "不畏美國攻打古巴，台股週二（29日）在矽晶圓、ABF載板、晶圓雙雄等熱門股領漲，指數開高走高，終場漲904點，投信則續買超80.55億元，而擁有逾37萬股東的宏碁則成為最大贏家，出手大買1.79萬張，受此激勵，股價一路走揚，終場大漲6.51%，收31.1元，成交量放大到3.82萬張。投信週二買超前10大個股，依序為宏碁（2353）1萬7998張、光寶科（2301）6433張、和碩（4938）6008張、文曄（3036）4015張、華通（2313）3366張、陽明（2609）3250張、英業達（2356）3151張、",
+   "summary_status": "ok"
   },
   {
    "source": "自由时报（财经）",
@@ -4203,10 +2513,1698 @@
    "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
+  },
+  {
+   "source": "中央社",
+   "title": "想想論壇觀測中國經濟 延遲危機卻喪失自我修復力",
+   "link": "https://www.cna.com.tw/news/aipl/202612300111.aspx",
+   "published": "Wed, 30 Dec 2026 13:14:20 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "」指出，中國透過不斷將資源集中化、國有化與指令化，延遲金融危機發生並壓抑社會不滿的反抗，但這樣的「延遲韌性」並非沒有代價，由於已喪失市場經濟汰換無效產能、自我修復的「調適韌性」，終將進入類似前蘇聯長期停滯的狀態。報告指出，2026年是中國「十五五規劃」開局之年，國家政策繼續往國家安全的目的傾斜，其結果就是經濟不均衡的趨勢更加明顯，內需持續低迷不振、固定資產投資下滑更加嚴重、貿易順差再創歷史新高，整體經濟僅有居美中地緣政治競爭關鍵地位的人工智慧（AI）相關產業，投資與出口表現較佳，其餘經濟與社會指標都在2025年衰退",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "鄭銘謙否認國會說謊 高金枝稱兩人應向國會道歉",
+   "link": "https://www.cna.com.tw/news/aipl/202612300104.aspx",
+   "published": "Wed, 30 Dec 2026 12:57:05 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "法務部長鄭銘謙日前遭司法院秘書長高金枝指稱在國會說謊。鄭銘謙今天否認說謊，高金枝稱兩人太熟才鬥嘴，認為兩人應為情緒性發言向國會道歉。二人同意就爭執個案提書面報告。立法院司法及法制委員會今天邀請高金枝、鄭銘謙就「外役監及假釋審查應導入法官保留原則」、「法務部部長在國會說謊的法律責任」進行專題報告並備質詢。鄭銘謙、高金枝17日在立法院備詢時，因前主播「馬德」林宸佑涉共諜案是否適用國民法官審判及檢方舉證等問題爆發口角，高金枝當場指鄭銘謙說謊。鄭銘謙今天報告時強調，絕對沒有在國會說任何謊話，如果有不同意見，應彼此尊重。法務",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "統促黨辦統戰活動 民進黨團：警政、檢調應加強掃蕩",
+   "link": "https://www.cna.com.tw/news/aipl/202612300089.aspx",
+   "published": "Wed, 30 Dec 2026 12:13:32 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "遭內政部向憲法法庭聲請解散的統促黨，近日舉辦統戰活動，引發爭議。民進黨立法院黨團幹事長莊瑞雄今天表示，這種政黨假借宗教名義，涉嫌受到境外勢力指揮、收受資金，企圖顛覆台灣民主憲政秩序，是國人所不容，警政及檢調單位應加強掃蕩。中華統一促進黨（統促黨）於本月27日在台北市第二果菜市場樓上的一郎宴會館，舉辦「中國共產黨十一屆三中全會四十八週年」紀念活動暨「和平統一、一國兩制」論壇。莊瑞雄上午在黨團輿情回應記者會表示，台灣是一個高度言論自由的國家，但是，假借宗教的幌子，受到境外勢力指揮、收受資金，企圖要來顛覆台灣的民主憲政秩",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "MyData爆資安事件 國民黨團要求依法賠償",
+   "link": "https://www.cna.com.tw/news/aipl/202612300088.aspx",
+   "published": "Wed, 30 Dec 2026 12:07:30 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "數發部的個人化資料自主運用平台MyData爆發資安事件，45萬8986戶的戶籍資料可能遭不當下載或讀取。國民黨立法院黨團書記長許宇甄今天說，行政院應依個人資料保護法，依法賠償受影響的家庭及個人，且除了究責，還要預防。MyData近46萬戶籍資料恐被不當下載 數發部公布查詢方式 MyData爆資安事件 綠：司法機關應介入調查 數發部29日表示，駭客利用人工智慧（AI）工具，繞過個人化資料自主運用（MyData）身分驗證程式，透過內政部戶籍資料庫與MyData系統的程式介面（API），取得戶籍及國民身分證資料，共45萬",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "MyData爆資安事件 綠：司法機關應介入調查",
+   "link": "https://www.cna.com.tw/news/aipl/202612300086.aspx",
+   "published": "Wed, 30 Dec 2026 12:06:26 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "數發部的個人化資料自主運用平台MyData爆發資安事件，民進黨立法院黨團幹事長莊瑞雄今天表示，數發部「要打屁股」，民眾個資掌握在政府手上，發生外洩，應該嚴查，該追究就追究，司法機關也應趕快介入調查。MyData近46萬戶籍資料恐被不當下載 數發部公布查詢方式 MyData爆資安事件 國民黨團要求依法賠償 MyData是政府提供民眾線上下載戶籍、所得等個人資料平台，數發部昨天表示，駭客利用人工智慧（AI）工具，繞過個人化資料自主運用（MyData）身分驗證程式，透過內政部戶籍資料庫與MyData系統的程式介面（API",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "藍白聯手變更議程 人工生殖法審查重新納入代理孕母版本",
+   "link": "https://www.cna.com.tw/news/aipl/202612300083.aspx",
+   "published": "Wed, 30 Dec 2026 12:03:19 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "立法院衛環委員會日前初審「人工生殖法」修正草案，決議僅審查不涉代理孕母版本。但今天民眾黨及國民黨立委聯手再通過變更議程，要求審查含代理孕母條文草案。最終會議主席、民進黨立委王正旭宣布，本案仍需社會溝通凝聚共識，先行散會。此法案仍待擇期再審查。立法院社會福利及衛生環境委員會7月16日初審「人工生殖法」修正草案時，民進黨立委提案僅審查不涉代理孕母相關版本，經表決通過。因當日法案未審完，衛環委員會排定繼續審查。長期倡議代理孕母法制化的民眾黨立委陳昭姿，本會期為立法院司法及法制委員會召集委員，並在此週負責擔任會議主席。她今",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "國史館再公開兩蔣日記 蔣中正督導雷震案堅持不減刑",
+   "link": "https://www.cna.com.tw/news/aipl/202612300079.aspx",
+   "published": "Wed, 30 Dec 2026 11:50:10 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "國史館今天公開第12批兩蔣日記，揭露前總統蔣中正親自督導雷震案起訴書、判決書，堅持「決不能減刑」，並多次批評反對他三連任總統的胡適。另蔣經國日記透露，1964年彭明敏案發生後，曾託人送魏廷朝母親千元過年，卻遭批評是「政治收買」。國史館自2024年3月起按季公開兩蔣日記目錄與影像圖檔，今天公開第12批數位檔，包括1958年至1960年蔣中正日記、1964年至1966年蔣經國日記，共3038件、4836個數位檔，累計已開放72個年度。國史館指出，胡適、雷震等人創辦的「自由中國」雜誌，1959年6月起陸續發表文章反對蔣中",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "賴總統：中國侵擾 民主友邦強化第一島鏈集體嚇阻",
+   "link": "https://www.cna.com.tw/news/aipl/202612300056.aspx",
+   "published": "Wed, 30 Dec 2026 10:54:21 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "總統賴清德今天表示，中國不斷透過軍演及公務船巡航等灰色地帶侵擾，企圖片面改變台海與區域現狀，理念相近的民主友邦正透過更緊密的安全合作及實際行動，共同強化第一島鏈的集體嚇阻；台灣更必須肩負起自我防衛的責任。賴總統主持「中華民國116年1月將官晉任授階典禮」，晉任者包括蔡則明晉任中將，傅群、簡銘儀、潘昱宏、王仰志、韓豫台、李克威6人晉任少將。賴總統致詞表示，即將邁入新的一年，放眼當前國際局勢，全球地緣政治快速變動，威權主義擴張也持續挑戰區域秩序。在印太區域，中國不斷透過軍演及公務船巡航等灰色地帶侵擾，企圖片面改變台海與",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "聲請解散統促黨 內政部：大法官人數不足尚未審理",
+   "link": "https://www.cna.com.tw/news/aipl/202612300055.aspx",
+   "published": "Wed, 30 Dec 2026 10:53:18 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "內政部政務次長董建宏今天表示，內政部已向憲法法庭聲請解散中華統一促進黨，但因大法官人數不足，無法開會審理，內政部仍將持續蒐證。中華統一促進黨27日在台北舉辦「和平統一、一國兩制」論壇，同時紀念「中國共產黨11屆三中全會48週年」。董建宏上午列席立法院內政委員會，接受媒體聯訪時表示，台北市警方事前已嚴密部署，現場共盤查580人，查獲1名通緝犯，另有32人是幫派分子。董建宏表示，不論政黨人員或幫派分子，只要涉及不法，內政部、警政署都會本於權責調查，確認事證後，與檢察官合作偵辦、逮捕。他強調，內政部、警政署不容許任何人藉",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "元旦氣溫轉冷 國家公園署籲留意高山雪季管制與保暖",
+   "link": "https://www.cna.com.tw/news/ahel/202612300051.aspx",
+   "published": "Wed, 30 Dec 2026 10:42:10 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "元旦連假將至，中央氣象署預報指出，31日晚間起氣溫再度下降，元旦至1月3日受冷氣團影響，各地天氣轉冷，1月2日至3日高山可能出現零星降雪及結冰情形。內政部國家公園署今天提醒民眾，留意高山雪季管制及防寒保暖。國家公園署今天發布新聞稿指出，元旦連假期間民眾安排登山、健行、露營及其他戶外遊憩活動，應密切關注最新氣象資訊，適時增添衣物做好保暖，並留意高山雪季及道路交通管制措施，以確保遊憩安全。國家公園署提到，自元旦起至3月底，玉山、雪霸及太魯閣等3座高山型國家公園進入雪季服務期間，針對高海拔及易積雪結冰路段，將依各園區公告",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "攜手奔奔抱抱插畫家、設計師 民進黨推新春聯名斗方",
+   "link": "https://www.cna.com.tw/news/aipl/202612300047.aspx",
+   "published": "Wed, 30 Dec 2026 10:33:01 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "迎接2027年，民進黨今天表示，攜手知名IP「奔奔」、「抱抱」插畫家徐慧利及設計師馬詩韻，推出新春聯名斗方，向民眾傳遞新年祝福。將於明年1月11日到15日在中央黨部及各縣市黨部、黨公職服務處，開放免費索取。民進黨新媒體中心透過新聞稿表示，斗方以「羊帆起航」為概念，結合羊年與「揚帆起航」諧音，象徵重新啟程、勇敢向前。Q版總統賴清德與副總統蕭美琴向前奔跑，搭配小綿羊，展現攜手同行；花生寓意「好事發生」、橘子象徵「大吉大利」，祝好事連連、吉祥如意。民進黨新媒體中心說，斗方將於明年1月11日到15日開放免費索取，地點包括中",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "美國防部「中國軍力報告」：中國未改變可能對台動武方針",
+   "link": "https://www.cna.com.tw/news/aipl/202612300039.aspx",
+   "published": "Wed, 30 Dec 2026 09:48:44 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "美國國防部今天發布2026年「中國軍力報告」指出，中國沒有任何跡象顯示有意大幅改變對台可能動武的方針；北京推動軍事現代化，目標在2027年建立「3大戰略能力」，其中包括在美國介入的情況下，以可接受的代價，贏得如入侵台灣等衝突。美國國防部這份提交給國會的年度「 中國軍力報告 」（China Military Power Report）共有85頁，台灣出現88次。在台灣嚇阻中國能力的進展方面，報告提及2025年台灣在提升國防預算、加強社會防衛韌性、強化軍事演習及戰略訊息傳遞、增加軍隊編制人數、後備動員等方面的努力。報告",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "金映玉：美國會一再展現對台支持 台灣不需擔心政策改變【專訪】",
+   "link": "https://www.cna.com.tw/news/aipl/202612300035.aspx",
+   "published": "Wed, 30 Dec 2026 09:40:35 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "美國總統川普近日發言引起關注，美國聯邦眾議員金映玉接受中央社專訪時表示，美國國會一再展現對台支持，這些才是實際作為，勝過任何空談。「台灣不需擔心美國對台政策改變，因為它不會改變」。她說，美國政府更迭、國會議員來來去去，但始終受到台灣關係法、六項保證及三公報的約束，這是跨黨派、橫跨參眾兩院的長期承諾。美國聯邦眾議院外交委員會亞太小組主席金映玉（Young Kim）28日至31日訪問台灣，29日接受中央社專訪。金映玉此行，正逢外媒報導美國總統川普（Donald Trump）近日透過私人助理向部分國會議員與內閣官員發送簡",
+   "summary_status": "ok"
+  },
+  {
+   "source": "中央社",
+   "title": "2架駐美F-16戰機地面滑行碰撞 空軍：人員均安",
+   "link": "https://www.cna.com.tw/news/aipl/202612300023.aspx",
+   "published": "Wed, 30 Dec 2026 08:36:09 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "空軍司令部今天上午發布新聞稿表示，空軍派駐美國莫里斯基地2架F-16 BLK20型戰機（單、雙座各1架），在美國當地時間29日中午12時55分，於例行訓練地面滑行時發生碰撞，機體受損、人員均安。空軍指出，相關肇因現由美方專案調查中。（編輯：張均懋）1151230 #空軍司令部 #美國 延伸閱讀 2架F-16土桑機場滑行相撞 美FAA調查 影片／美亞利桑那2架F-16停機坪相撞起火 黑煙竄天 支持中央社 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 小額贊助 下載中央社「一手新聞」APP，即時掌握最新消",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "鄭銘謙與高金枝互槓後又挨轟 吳宗憲：被認證「說謊部長」別亂扯",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5688051",
+   "published": "Wed, 30 Dec 2026 15:50:06 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "法務部長鄭銘謙日前遭司法院秘書長高金枝直指「你都講謊話」，今赴立法院備詢被國民黨立委吳宗憲砲轟。吳宗憲針對死刑案件評議簿銷毀及一致決問題質詢鄭銘謙，不滿鄭屢次未正面回答，當場怒斥「部長，可不可以不要說謊？」鄭反駁「我沒有說謊」，吳再嗆「你已經被認證是個說謊的部長了嘛！」更直言鄭銘謙官做得很漂亮，總統講什麼都有做到，每次質詢卻都問不到答案。吳宗憲質詢指出，部分死刑確定案件的評議簿已依法銷毀，詢問法務部目前的政策，是否只要找不到評議簿，就推定法官當年並未以一致決判處死刑？鄭銘謙則表示，希望司法院能完整提供評議簿，若評議",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "又來！民眾黨再度發函北大 限期2日提供沈伯洋所有研究計畫",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687956",
+   "published": "Wed, 30 Dec 2026 15:48:40 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "民眾黨立法院黨團日前發函立委沈伯洋任教的台北大學，要求提供所有研究資料，引發輿論爭議，藍綠皆有人發聲認為此事不適當。沒想到，民眾黨29日再度發函台北大學要求提供資料，並限期31日前回覆及提供相關資料，若是被限制提供的資料，還要敘明具體法律依據及理由。根據《ETtoday》報導 ，民眾黨團並未死心，昨（29日）下午再度發函台北大學，要求提供沈伯洋2017年迄今所有經核准兼職清冊、經許可國內外研究計畫的詳細報告。請繼續往下閱讀... 據函文內容，民眾黨團以「問政研究之需要」為由，要求台北大學提供沈伯洋自2017年任職迄",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "嘉義縣市立委補選 「小商人」表態力挺翁章梁、黃敏惠掀論戰",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5688016",
+   "published": "Wed, 30 Dec 2026 15:45:38 +0800",
+   "link_type": "original",
+   "subcategory": "选情",
+   "summary": "2027年8席區域立委補選將於明年3月13日投票，1月4日至8日受理候選人登記。民進黨提名協調小組昨（29）日公布建議徵召名單，預計今（30）日中執會正式通過；其中嘉義縣擬徵召前縣長翁章梁，嘉義市則為律師曾錦源。然而網紅「小商人」在Threads發文呼籲「海縣支持翁章梁、嘉義市支持黃敏惠」，希望網友「借過嘉義、低調選過去」，貼文曝光後立刻引爆兩派論戰。民進黨表示，2027年立法委員補選徵召提名協調小組昨日召開會議，綜合評估各選區地方經營、選戰即戰力與整體選戰布局後，提出建議徵召人選名單，預計今日由黨主席在中執會正式",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "鄭麗文：立委補選名單加速作業中 鼓勵黃敏惠、吳品叡參選",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5688079",
+   "published": "Wed, 30 Dec 2026 15:45:04 +0800",
+   "link_type": "original",
+   "subcategory": "选情",
+   "summary": "九合一選後8席立委將補選，國民黨主席鄭麗文今天說，除了國民黨外，無黨、民眾黨的優秀人才都會一併考量，現在時間緊迫，會加速最後的行政作業，很快就會看到國民黨提名或支持的人選。她也點名前嘉義市長黃敏惠、以無黨參選嘉義縣長的吳品叡，是黨中央「高度鼓勵」的人選。九合一選舉結束，包括台中市、雲林縣、金門縣、嘉義縣、嘉義市、台南市、高雄市、彰化縣8席區域立委須補選，明年1月4日到8日受理候選人登記，3月13日投票。請繼續往下閱讀... 鄭麗文下午在國民黨中常會說，所有補選的選區，大致已在最後的作業，包括中央及嘉義市地方都對前嘉",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "消防署：試辦替代役進駐防災協作中心 設院級防災廳未定論",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5688078",
+   "published": "Wed, 30 Dec 2026 15:45:03 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "災害防救法修法擬要求公所設置防災協作中心，消防署長蕭煥章今天表示，明年先從65個較易致災的鄉鎮市區試辦替代役進駐，經費由中央支應；至於災防專責機關，是否成立院級防災廳還不確定。立法院內政委員會今天召開災害防救法修法公聽會。內政委員會16日初審通過部分條文，包括公務機關應置災防長，並得運用一般替代役協助災防工作，全案尚未送出委員會。請繼續往下閱讀... 蕭煥章說，試辦的鄉鎮市區初步各安排10名替代役，由退役軍士官、警消或具災防經驗者擔任的輔導員帶領，不會取代公所人力，試辦後再依發現的問題調整。全國368個協作中心地點",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "大病後暴瘦否認交棒 藍委林思銘：養好身體再拚2028",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5688042",
+   "published": "Wed, 30 Dec 2026 15:43:35 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "國民黨立委林思銘近期大病一場，體重驟降10多公斤、宛如「從鬼門關拉回來」，地方隨即傳出他可能評估交棒、甚至有人卡位搶位。林思銘今（30）日受訪痛批傳言是「亂講、亂寫」，他說昨天甫手術後出院，強調現階段以養病為重，2028年只要身體恢復健康，當然會爭取連任。回顧這段病程，林思銘坦言「第一次真的很嚴重」，今年10月31日抱病跑輔選行程，因腎結石掉進輸尿管等問題，結果引發敗血症、發燒到攝氏40多度，急診時全身發抖。他直言大病初癒後暴瘦10多公斤，「現在看到我，你會認不到我」，宛如「從鬼門關拉回來」，也深刻體會健康遠比名利",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "美食網紅柯莉絲汀表態代表白營戰嘉市立委 黃國昌證實已收到意願表達",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5688058",
+   "published": "Wed, 30 Dec 2026 15:42:29 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "美食網紅柯莉絲汀才以無黨籍參選嘉義市議員落選，今（30）日又在臉書宣布，有意願爭取代表民眾黨投入明年嘉義市立法委員補選。對此，民眾黨主席黃國昌今受訪證實，柯莉絲汀確實有透過黨內同仁表達意願，黨中央表示感謝，但具體是否提名仍須經黨內評估與程序後再報告。民眾黨今天召開「徵召吳皇昇、賴銀柱參選立委補選」記者會，會後媒體聯訪環節，黃國昌被問及嘉義市有人表達意願參選立委補選，自稱有黨籍、但2026年以無黨籍參選嘉義市議員的網紅「柯莉絲汀」是否為其中之一？請繼續往下閱讀... 黃國昌回應「是」，他表示，柯莉絲汀今天早上有透過同",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "被問是不是在「踩黃國昌」 鄭麗文對記者大秀「小黃鞋」",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5688043",
+   "published": "Wed, 30 Dec 2026 15:41:36 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "國民黨主席鄭麗文昨在社群分享新買的「小黃鞋」，引發外界各種解讀，指鄭麗文把黃國昌踩在腳下。鄭麗文今天在中常會會後被問到此問題，她沒有回答，倒是秀了兩次小黃鞋給記者看。鄭麗文今天在中常會會後被問到此問題，她沒有回答，倒是秀了兩次小黃鞋給記者看；文傳會主委陳以信也說，這是過度的政治解讀 鄭麗文昨天在臉書表示，上次看到台北市長蔣萬安穿這雙白沙屯媽祖和美津濃聯名鞋，被蔣萬安燒到，「麗文理智線一秒斷裂，忍不住也下單了一雙黃色！」不過，網友看到調侃說：「很讚，把黃踩在腳底」、「鄭麗文多日對黃國昌已讀不回，今日臉書PO出穿新黃鞋",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "雙北399元公車月票有譜？和李四川明赴行政院會 蔣萬安：盼中央給經費",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5688014",
+   "published": "Wed, 30 Dec 2026 15:35:24 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "雙北399元公車月票政策有望推進！新北市長李四川今（30）日宣布將優先推動，並將與台北市長蔣萬安明天共同出席行政院會，向中央爭取經費支持；蔣萬安下午證實，將與李四川共同向中央提出方案，盼中央挹注經費，推動雙北公車月票政策。李四川今天主持上任後首次市政會議，宣布將優先推動雙北公車399元月票，並預計明天與蔣萬安一同出席行政院會，向中央爭取支持。請繼續往下閱讀... 蔣萬安今天下午前往台北市議會拜會新任議長陳炳甫，並出席第15屆成立大會第一次會議，他受訪證實，明天將與李四川共同提出雙北399元公車月票政策，希望中央能給",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "中彰立委補選徵召吳皇昇、賴銀柱 黃國昌：與藍合作協議告一段落",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5688026",
+   "published": "Wed, 30 Dec 2026 15:32:23 +0800",
+   "link_type": "original",
+   "subcategory": "选情",
+   "summary": "8席區域立委補選將於明年3月13日投票，1月4日至8日受理登記，民進黨已敲定人選，國民黨除金門外，其餘尚未確認。對此，民眾黨今（30日）徵召政策會執行長吳皇昇、黨部副主委賴銀柱參選台中及彰化立委補選；黨主席黃國昌大酸，與國民黨的政黨合作協議已告一段落，且未接獲國民黨中央任何溝通。民眾黨今天召開記者會，宣布徵召吳皇昇參選台中市第7選區、賴銀柱參選彰化縣第4選區立委補選。黃國昌致詞指出，民眾黨中央委員會週一臨時會議已通過徵召2人，強調提名秉持「用人唯才、選賢與能」精神。請繼續往下閱讀... 他介紹，吳皇昇自幼在夜市擺攤",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "北市公托挨批「校校都在拖」 蔣萬安急端6處公托聯合開幕",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687986",
+   "published": "Wed, 30 Dec 2026 15:30:25 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "台北市長蔣萬安第2任期將「校校有公托」列為施政重點，但民進黨市議員何孟樺昨天質疑政策進度未達目標，北市府今（30）日上午隨即舉辦6家公托聯合開幕活動。蔣萬安下午受訪強調，6處公托正式啟用後，一口氣增加260個收托名額，過去4年收托名額也成長48%，市府會持續努力減輕育兒家庭負擔。至於公托活動臨時改由副市長林奕華出席，他則強調因另有既定行程，所以請林奕華代表出席。蔣萬安下午前往台北市議會拜會新任議長陳炳甫，並出席第15屆成立大會第一次會議。他受訪時表示，今天正式對外宣布6處公托啟用，增加260個收托名額，過去4年北市",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "法務部、司法院互槓延伸！ 藐視國會罰則判違憲 翁曉玲批：大法官住天龍國",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5688005",
+   "published": "Wed, 30 Dec 2026 15:26:56 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "司法院秘書長高金枝日前因共諜「馬德案」與法務部長鄭銘謙在立法院爆發口角，直指鄭「你都講謊話」，引起各界討論。國民黨立委翁曉玲今質詢時表示，兩人的口角應定位為「鬥嘴」，但官員閃躲質詢、虛偽陳述是長久以來存在的問題，並痛批大法官「活在天龍國」，竟將藐視國會相關處罰規定宣告違憲，質疑「憑什麼大官在立法院說謊不用被處罰？」更直言台灣司法制度不被人民信任，大法官難辭其咎。立法院司法及法制委員會今天邀請高金枝、鄭銘謙進行專題報告「外役監及假釋審查應導入法官保留原則」、「法務部部長在國會說謊的法律責任」等議題進行專題報告。請繼續",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "民眾黨人事出爐 柯文哲續任國家治理學院院長、徐永明任政策會副主委、",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687963",
+   "published": "Wed, 30 Dec 2026 15:25:18 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "首次上稿14:54 更新時間15:25（新增黃國昌說法） 民眾黨今（30日）公布黨中央第一波人事名單，涉「京華城案」及「政治獻金案」的創黨主席柯文哲出任「國家治理學院」院長，甫入黨的前立委徐永明擔任政策會副主任委員，律師賴苡安出任國際事務部主任；副秘書長則由謝泊泓及兼任文宣部主任的李頂立出任。請繼續往下閱讀... 民眾黨主席黃國昌去年初即邀創黨主席柯文哲出任國家治理學院院長，民眾黨今稍早公布黨中央第一波人事名單，涉「京華城案」及「政治獻金案」的柯文哲仍擔任國家治理學院院長；曾因被爆婚外情請辭的前新竹市政府行政處長謝",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "沈伯洋直播遭「靈魂提問」！小水滴1句話讓他苦笑：Saber會哭",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687896",
+   "published": "Wed, 30 Dec 2026 15:15:12 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "民進黨立委沈伯洋爭取台北市長失利後，除了持續在社群平台針對政治時事發聲，也固定透過每週直播與支持者互動。近日他趁著假期與家人赴日旅遊，睽違9天終於再度開播與粉絲「小水滴」相見，沒想到才剛坐下開聊，聊天室裡竟有網友盯著他桌上的金髮公仔拋出一句「靈魂提問」，讓沈伯洋當場哭笑不得，脱口直喊：「我覺得Saber會哭！」意外掀起跨世代動漫迷的熱烈討論。這段直播插曲被網友截圖分享至Threads，迅速累積超過9.8萬次瀏覽與7千人按讚。原來，當時有小水滴在聊天室好奇發問，沈伯洋桌上那尊金髮公仔是不是日本經典動漫《獵人》裡的角色",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "盤點美援被部內告狀「查舊帳」 蔣經國日記轟：國防部腐爛已久",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687991",
+   "published": "Wed, 30 Dec 2026 15:09:30 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "國史館今公開1964-1966年的《蔣經國日記》，揭露蔣經國在1965年接任國防部長後的沉重壓力與整頓決心；蔣經國在日記中提及，剛上任時想盤點美國軍援狀況，部內卻有人向前部長俞大維說他「查舊帳」，10個月後，他又在日記痛批國防部工作效率低、高級人員虛偽背信，決難適應戰時要求，內部腐爛已久，決定著手改革。1965年1月13日蔣經國被任命為國防部長，隔天他在日記坦言誠惶誠恐，「自知此時此地出任此職，責任繁重異常」。1月底又寫道，多少年來為黨國負責，從沒像現在感到自己負荷之重。以國防部而言，他10多年前雖當過政治部主任、",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "教育部為張廖萬堅辦歡送會 鄭英耀笑虧爬山278次「從沒邀過我」",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687978",
+   "published": "Wed, 30 Dec 2026 15:02:05 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "教育部今為甫卸下教育部政務次長職務，接任台中市副市長的張廖萬堅補辦歡送會，部長鄭英耀致詞時首先邀請同仁給張廖「掌聲30秒」，還強調「這不能打折」，並提到，在其2年7個月又5天的任期中，他爬山278次，邀了很多朋友爬山，「但從來沒有邀我」，而這是慈悲心的展現，「因為他知道我不適合爬山」，引發哄堂大笑。今天歡送會在教育部禮堂舉辦，小小的空間擠滿數百位同仁，各單位也準備了花束、禮物、卡片等，還呼喊口號表達祝福。歡送會以回顧點滴的影片揭開序幕，紀錄了張廖萬堅任期以來的影像、政績等等，過程中他數度紅了眼眶甚至拭淚。請繼續往下",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "劉建國提中藥草改「台草藥」 中國國台辦反應曝光",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687983",
+   "published": "Wed, 30 Dec 2026 15:00:09 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "雲林縣長劉建國近日提出，待本土藥草產業達到一定規模後，計畫將台灣種植的中藥草正名為「台醫藥草」或「台草藥」，引發討論。對此，中國國台辦發言人朱鳳蓮今（30）日在例行記者會表示，民進黨當局為了謀「獨」政治私利，無所不用其極，已經到了毫無底線、荒唐可笑的地步，必將遭到兩岸同胞的反對和抵制。中國國台辦今天舉行例行記者會，有媒體詢問，新任民進黨籍雲林縣長劉建國近日稱，希望將台灣種植的中藥草改名為「台醫藥草」或「台草藥」，引發台灣熱議，請問對此有何評論？請繼續往下閱讀... 對此，朱鳳蓮稱，中醫藥文化是中華優秀傳統文化的重要",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "盧秀燕籲藍營推反廢死公投 李四川：我反廢死",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687969",
+   "published": "Wed, 30 Dec 2026 14:59:09 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "前台中市長盧秀燕日前砲轟民進黨沒收「反廢死公投」，她呼籲國民黨2028年再推動反廢死公投。對此，新北市長李四川表示，他反對廢死，希望政府也能聽到這樣的聲音。針對近日台南殺警案嫌犯林信吾，原遭判處死刑，後來改判無期徒刑，引發社會關注。盧秀燕認為，國民黨應再次提出「反廢死公投」提案，讓人民行使公投權利。請繼續往下閱讀... 李四川今天在市政會議後，被問及對「反廢死公投」的看法。李回應，他的態度很清楚，他反對廢死，也希望政府能聽到這樣的聲音。黃捷事後發聲了 下一則 劉建國提中藥草改「台草藥」 中國國台辦反應曝光 政治今日",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "陳昭姿衝到台前大罵爆激烈言語衝突！ 黃捷事後發聲了",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687891",
+   "published": "Wed, 30 Dec 2026 14:57:50 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "立法院衛環及司法法制委員會今聯席審查「人工生殖法」修正草案，期間民眾黨立委陳昭姿與民進黨立委黃捷爆發激烈言語交鋒，相關影片在網路上瘋傳引發討論。對此，黃捷在社群上發文吐露心聲，表示自己花一年不斷疾呼「代孕脫鉤」，沒想到就在今年即將結束前又差點遭到突襲闖關，她也痛批藍白突襲變更議程，讓無數苦苦等待的女性，被迫耽誤本來就不該被延宕的權益。立院今聯席審查「人工生殖法」修正草案，民眾黨立委陳昭姿提案變更議程，要求將代理孕母相關版本納入併案審查。黃捷發言未畢，陳昭姿質疑對方發言時間過久，突然衝到台前出聲抗議，甚至對主席大吼「",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "逮到機會？ 中國國台辦兩度用「罄竹難書」大作文章",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687968",
+   "published": "Wed, 30 Dec 2026 14:53:56 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "內政部長劉世芳日前在高雄市長交接典禮上，稱讚陳其邁政績時誤用「罄竹難書」一詞，對此，中國國台辦發言人朱鳳蓮今（30）日在例行記者會連兩度以「罄竹難書」稱民進黨推行「去中國化」教育令人貽笑大方。中國國台辦今天舉行例行記者會，媒體詢問，劉世芳在高雄參加活動時，以「罄竹難書」形容卸任民進黨籍市長陳其邁的政績，網友紛紛留言，「語文老師哭了」、「她只是說出實話」，外界也擔憂台灣教育水平向下沉淪、恐成為無根之島？請繼續往下閱讀... 對此，朱鳳蓮表示，民進黨當局的所作所為，確實是罄竹難書。僅在推行「文化台獨」和「去中國化」教育",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "被指表態不選2028是「政治欺敵戰」 蔣萬安：哪來那麼多內心戲？",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687952",
+   "published": "Wed, 30 Dec 2026 14:48:07 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "國民黨2028總統大選布局備受關注，台北市長蔣萬安日前多次強調，未來4年都會是台北市長，要求民調不要將自己列入，遭資深媒體人周玉蔻解讀，此舉可能是一場「政治欺敵戰」，意在鬆懈總統賴清德的心防。對此，蔣萬安今（30）日聽聞後，笑著反問「哪來那麼多內心戲」，並強調市民才剛託付他新的4年責任，接下來4年他就是台北市長。周玉蔻昨天分析，蔣萬安表態不參選並要求民調不要將自己列入，是為了鬆懈賴清德心防、瓦解民進黨的戰略警戒。蔣萬安今天下午前往台北市議會拜會新任議長陳炳甫，並出席議會第15屆成立大會第一次會議，他受訪時反問「鬆懈",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "LIVE - 民進黨召開2027立委補選提名記者會",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687527",
+   "published": "Wed, 30 Dec 2026 14:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "选情",
+   "summary": "政治今日熱門 看更多！請加入自由時報粉絲團 熱門新聞 熱門新訊 華南金控「一球圓一夢」20年有成 秉持初心續助基層棒球扎根 2027數位帳戶好康來了！聯邦NewNewBank存刷三大10%優惠 嘉義縣親子友善場域認證出爐 16家業者獲證 帶孩子出遊更安心 超級英雄再集結！3招打造理財超能力… 大家都關注 蒙古 哲布尊單巴 轉世靈童 活佛轉世 轉世活佛 國民黨 陶儀芬 中國觀測報告 蔡英文 晶片管制法案 台積電 詐領研究經費 北科大 台北科技大學 假發票 郭聰榮 林律吟 區域立委補選 蔣萬安 沈伯洋 爆 即時 熱門",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "板橋4連霸藍營議員連任路止步 劉美芳預告服務處搬新家：服務不打烊",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687923",
+   "published": "Wed, 30 Dec 2026 14:28:47 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "今年度九合一選舉，新北市議員第五選區（板橋）呈現12搶9激烈局面，最終4名新人成功搶進議會，國民黨籍4任資深議員劉美芳意外落馬。身分轉變為前任市議員，劉美芳今（30）日透過粉專表示，「人生沒有白走的路，更沒有白受的挫折」，她會持續前行、服務不打烊，服務處搬家到板橋區新民街7巷11號1樓。一番決策似頗有4年後持續參選意味。劉美芳說，身分可以改變，但熱情不會退場，人生可以轉彎，但服務絕不打烊，這段時間每一位鄉親的關心與鼓勵都是她繼續向前的力量，「十六年的深耕與陪伴，板橋早已不只是美芳服務的地方，更是心中最深的牽掛」，而",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "沈伯洋再推超萌「暖洋洋」斗方！索取方式還沒公布 4萬人已瘋狂敲碗",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687910",
+   "published": "Wed, 30 Dec 2026 14:22:52 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "設計師許家綸操刀設計超可愛的「暖洋洋」斗方。他今（30）日發文預告，除了「三羊」春聯外，還特別邀請「洋流」設計師許家綸操刀設計超可愛的「暖洋洋」斗方，希望能繼續用溫暖陪伴大家迎接新年。貼文才發布短短3小時，就火速湧入4萬人按讚，大批網友興奮敲碗，甚至笑喊「沒拿到就要一哭二鬧三上吊」。沈伯洋今日在Threads開心發文表示，今年除了「三羊」春聯之外，團隊也請許家綸設計了可愛的「暖洋洋」斗方，並感性寫下「希望這個新年可以繼續用溫暖陪伴大家」。他也預告，後續的索取方式很快就會公布，同時還會有發春聯活動，相當期待能在現場見",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "彰化首件！彰市光復里長千元買票 檢提當選無效之訴",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687909",
+   "published": "Wed, 30 Dec 2026 14:18:14 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "彰化市光復里當選人賴民宗，選前涉嫌以每票1000元向選民買票，今天遭彰化檢方提當選無效之訴，這也是彰化縣首件當選無效之訴。該案由民眾檢舉，檢方指揮彰化縣調查站、彰化縣警察局彰化分局於11月27日通知被告賴民宗及相關選民到庭說明後，認被告賴民宗涉犯公職人員選舉罷免法罪嫌重大，聲請羈押禁見，經法院裁定10萬元交保。請繼續往下閱讀... 檢方今偵結起訴，並對賴男提起當選無效之訴。檢方表示，被告賴男身為彰化縣彰化市光復里里長候選人，為求當選，竟於今年11月間，分別以新臺幣1000元之現金向此次光復里里長選舉有投票權之選民3",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "台灣大道公車釀22傷、跨年將迎30萬人潮 藍議員促補齊中市交通局長",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687889",
+   "published": "Wed, 30 Dec 2026 14:15:04 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "台中市長何欣純當選逾一個月，小內閣人事已公布四波，藍營議員今（30）日指出，攸關市民生命安全的交通局長卻遲遲未公布；對此，交通局表示，各項建設與施政計畫，現由代理局長持續帶領團隊推動，業務無縫接軌。昨日台灣大道公車事故造成22人受傷，明日又將迎來數十萬跨年人潮。市議員黃佳恬、邱愛珊、楊大鋐、陳文政指出，何欣純選前對台中交通問題如數家珍，選後卻連負責落實政見的交通局長都尚未公布，「選前塞車罵不停，選後局長找不到！選舉團隊準備好了，執政團隊準備好了嗎？」 請繼續往下閱讀... 黃佳恬表示，何欣純選前高喊AI智慧交通、改",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "AI幫抓弊！屏東政風篩45件高風險工程 助潮州追回144萬",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687880",
+   "published": "Wed, 30 Dec 2026 14:13:54 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "屏東縣政府政風處積極導入AI科技強化稽核，運用ChatGPT輔助Python資料分析，透過多項風險指標交叉比對，針對2024至2025年間辦理的「天然災害搶修暨災後復建工程」，從343件案件中精準篩選45件高風險案件辦理專案稽核，稽核範圍縮減約86.9%；另也透過主動預警機制，協助潮州鎮公所追回144萬2750元，展現科技稽核與主動防弊的具體成果。屏縣府政風處表示，2024至2025年間屏東歷經凱米、山陀兒、丹娜絲、楊柳及鳳凰等颱風侵襲，衍生多項災後搶修及復建需求，相關採購涵蓋道路、設施修復及雇工防汛等工程與勞務類",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "聽聞魏廷朝孝順！ 蔣經國託人送魏母千元過年 事後嘆外界攻擊「政治收買」",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687884",
+   "published": "Wed, 30 Dec 2026 14:11:06 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "國史館今公開1964至1966年《蔣經國日記》，披露蔣經國在「彭明敏案」期間，曾因同情獄中的台大學生魏廷朝非常孝順，在過年前託人送給魏母一千元過年，沒想到卻反被外界攻擊是「政治收買」；他也對駐美大使蔣廷黻當時來電要求保釋彭明敏表達強烈不滿，痛批有這種大使真是可悲。1964年9月，台大政治學系教授彭明敏與學生魏廷朝、謝聰敏印製〈台灣人民自救運動宣言〉，尚未發出就被情治單位破獲逮捕。蔣經國在同年10月底的日記坦言，看到許多有損於國家利益的事情如彭明敏之台獨叛亂案不斷發生，在精神上受到很大的打擊。請繼續往下閱讀... 回",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "市府路不封了！蔣萬安拍板：經評估維持通行",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687919",
+   "published": "Wed, 30 Dec 2026 14:09:50 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "台北市政府推動市民廣場改建，原規畫跨年後封閉市府路，引發交通爭議。台北市長蔣萬安今（30）日受訪表示，經聆聽各界聲音及整體評估後，決定維持市府路通行，保留既有交通功能，並兼顧廣場改造後的整體意象，正式拍板不封路。蔣萬安今天下午前往台北市議會拜會新任議長陳炳甫，會前受訪被問及市府廣場改造及市府路後續交通規畫時表示，這段期間市府確實聆聽各界聲音，經過整體評估後，決定維持市府路通行，保留既有交通功能，同時兼顧廣場改造後的整體意象。請繼續往下閱讀... 此前，市議員洪婉臻質疑，市府規畫跨年後封閉市府路，卻遲遲未清楚說明封路",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "力暘光電案判決出爐 陳亭妃：依法究責",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687871",
+   "published": "Wed, 30 Dec 2026 14:07:26 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "力暘光電案法院判決後，台南市府強調將逐案清查，若查獲業者偽造、變造文件，將依法撤銷原核准計畫。市長陳亭妃強調，「小二甲」案件中央法規已正式關門，不再受理新案，若查證業者對重要事項提供不正確資料或不完全陳述，致使機關作成行政處分，市府將依職權撤銷原核准的興辦事業計畫，絕無外界所稱包庇、買單情事。請繼續往下閱讀... 市府表示，尊重司法調查與判決結果，市長已要求法制處研議督導，並責成經發局儘速逐案審查力暘公司興辦事業計畫。針對法院認定涉及不法的土地租賃契約日期倒填、偽造或變造文書等情事，將依判決事實及各案卷證清查，若發",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "謝謝張善政！饒慶鈴婉拒任桃園副市長 投身公益續留台東",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687906",
+   "published": "Wed, 30 Dec 2026 14:03:29 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "去留決定了！前台東縣長饒慶鈴今天宣布，未來加入公益平台文化基金會及江賢二藝術園區的公益事業，婉拒擔任桃園市副市長，繼續為深愛的台東邁向永續。饒在臉書貼文表示：「感謝張善政市長對慶鈴的肯定和厚愛，我對台東仍有割捨不下的感情及原來就有的一些規劃與承諾。」 請繼續往下閱讀... 饒表示，「經一番長考後，我決定接受嚴長壽先生的邀約，加入公益平台文化基金會及江賢二藝術園區的公益事業，以不同的角色，繼續奉獻我深愛的台東邁向永續。請加入自由時報粉絲團 熱門新聞 熱門新訊 華南金控「一球圓一夢」20年有成 秉持初心續助基層棒球扎根",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "8字大讚劉方慈轉戰立委 王世堅：有即戰力的好「刺客」",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687894",
+   "published": "Wed, 30 Dec 2026 13:56:37 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "民進黨今（30日）召開中執會，預計通過7席區域立委補選徵召名單，其中台中市擬徵召民視主播劉方慈。民進黨立委王世堅盛讚，劉方慈「學養俱佳、才貌雙全」，兼具選戰及國會問政即戰力，是一位很好的「刺客」；台中市長何欣純則笑稱「尊重主席徵召」。九合一選舉後，全國有8席區域立委須補選，明年3月13日投票。民進黨立委補選提名協調小組昨提出7席建議徵召名單，台中市部分討論劉方慈及前市議員何明杰兩人，經徵詢何欣純意見後，由兼任黨主席的總統賴清德決定徵召劉方慈，今將提請中執會通過。請繼續往下閱讀... 王世堅受訪時直言，若要用8個字形",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "屏縣萬丹戶政破解門牌雜亂難題 獲「公務界奧斯卡」肯定",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687863",
+   "published": "Wed, 30 Dec 2026 13:54:15 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "屏東縣政府推動公共服務創新再獲肯定，萬丹戶政事務所以道路更名及門牌整編為核心，主動解決竹田鄉美崙、二崙兩村長期存在的道路名稱及地址混亂問題，透過整體規劃、地方參與、數位整合及跨機關合作，讓門牌地址從單純的戶政管理資料，轉化為提升公共安全與服務品質的重要基礎，獲有「公務界奧斯卡」之稱的第9屆「政府服務獎」肯定。屏縣府表示，該案源於竹田鄉美崙村反映當地門牌混亂問題，萬丹戶政主動安排實地踏查，發現周邊還存在「有路無名、一路多名、多路同名」等情形，進一步將美崙、二崙兩村納入整體規劃，協調竹田鄉公所及內埔鄉公所辦理道路更名，",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "獨家》傳藍營問殉職警凃明誠二姊選立委 凃大姊：姊妹都無參政規劃",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687859",
+   "published": "Wed, 30 Dec 2026 13:52:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "4年前台南發生雙警遭殘殺命案，凶嫌林信吾從一審判死刑到近期二審宣判逃死、改判無期徒刑，引發國內輿論與政壇、眾多國人譁然，批判二審法官為凶嫌開脫。遇害警察凃明誠的二姊凃怡婷數度出面為不幸的胞弟發聲，傳出國民黨接觸凃二姊詢問參政、補選台南立委的意願，被凃二姊婉拒。由於傳出國民黨主席鄭麗文已請台南市黨部主委謝龍介與家屬聯繫，希望將悲憤轉化為力量，有意徵召凃怡婷投入台南市第三選區立委補選。謝龍介表示，經他探詢凃怡婷的參選意願，凃二姊婉拒並說「我關心的是弟弟案子的司法判決，自己沒有從政規劃」。請繼續往下閱讀... 對於國民黨",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "殺警犯重度酒癮成免死考量 白委許忠信自曝：我連菸癮都會鬧事",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687861",
+   "published": "Wed, 30 Dec 2026 13:49:37 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "民眾黨立委許忠信今質詢詢問林信吾在監獄服刑期間是否曾因酒癮發作而鬧事。法務部長鄭銘謙表示，並無相關紀錄，監獄依規定禁止飲酒。許忠信質疑，林男在監獄裡面沒喝酒也沒鬧事，他更自爆過去抽菸時，連菸癮發作都會鬧事，據此質疑法院認定林男患有重度酒精使用障礙症的可信度。立法院司法及法制委員會今天邀請高金枝、鄭銘謙進行專題報告「外役監及假釋審查應導入法官保留原則」、「法務部部長在國會說謊的法律責任」等議題進行專題報告。請繼續往下閱讀... 許忠信質詢指出，林信吾被法院認定患有酒精使用障礙症，也就是俗稱的「酒毒」，若有重度酒癮，理",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "1960雷震案決策曝光 蔣介石下令轉辦匪諜、決不減刑",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687849",
+   "published": "Wed, 30 Dec 2026 13:40:55 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "國史館今公開1958至1960年《蔣中正日記》，揭露震驚中外的「雷震案」決策內幕。蔣介石不僅在抓人前就做好部署，事後更親自下令把偵辦方向轉向「劉子英匪諜案」；面對胡適在美國聲援、以及陳誠建議判刑後給予寬免，他堅持決不減刑，並將雷震與劉子英入監服刑視為台灣安定的唯一關鍵，譏諷「投機政客」胡適賣空與脅制政府未達目的。胡適、雷震等人創辦的《自由中國》雜誌從1959年6月起多次撰文反對蔣介石三連任，1960年雷震更籌組新政黨「中國民主黨」。蔣介石早在1960年7月底就在日記規劃好，逮捕雷震後要怎麼警告反動人士，強調民主自由",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "8席立委補選藍營進度緩慢 許宇甄：審慎提名不放棄藍白合",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687840",
+   "published": "Wed, 30 Dec 2026 13:33:34 +0800",
+   "link_type": "original",
+   "subcategory": "选情",
+   "summary": "九合一選舉後8席區域立委補選將於明年3月13日投票，1月4日至8日受理登記，民進黨、民眾黨已陸續敲定人選，國民黨除金門外，其餘尚未確認。對此，國民黨團書記長許宇甄受訪表示，8席中有7席屬艱困選區，黨中央須審慎提名，相信1月3日登記前會提出人選，也不會放棄藍白合。九合一選舉結束，包括台中市、雲林縣、金門縣、嘉義縣、嘉義市、台南市、高雄市、彰化縣等8席區域立委須補選。各區提名方面，台中市第7選區民進黨提名民視主播劉方慈、民眾黨提名政策會執行長吳皇昇；彰化縣第4選區民進黨提名行政院中部聯合服務中心副執行長吳音寧、民眾黨提",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "MyData逾45萬戶籍資料外流 民進黨團：司法應介入調查",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687842",
+   "published": "Wed, 30 Dec 2026 13:25:25 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "政府MyData系統爆發資安事件，約有45萬8986戶的戶籍資料，恐遭不當下載或讀取，內政部今（30）日提供個資查詢服務，讓民眾確認是否受影響。對此，民進黨立院黨團幹事長莊瑞雄表示，政府絕對責無旁貸，除了要對外向國人說明，提升資安風險，司法單位也應介入調查。數發部昨表示，今年12月16日下午4時20分，數發部發現MyData系統服務量異常升高，經檢查研判疑似發生個資外洩，隨即依「資通安全管理法」規定，於一小時內通報資安署及行政院為第3級資通安全事件，並立即採取措施阻斷攻擊。請繼續往下閱讀... 莊瑞雄今早在立法院受",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报",
+   "title": "藍白聯手將人工生殖法審查重納代理孕母版本 婦團強力譴責：人權災難",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5687809",
+   "published": "Wed, 30 Dec 2026 13:20:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "外界爭議極大的「人工生殖法」草案中關於代理孕母版本，原今年7月立院衛環委員會決議審查不涉及，但民眾黨立委陳昭姿今（30日）又提案將代理孕母版本草案放回議程，並獲藍白共9名委員贊成表決通過，婦團聯合發表聲明強烈譴責，痛批將是人權災難。立院社福衛環委員會今上午繼續審查「人工生殖法」草案，過去強力推動代理孕母法案的民眾黨立委陳昭姿提案，將涉及代理孕母版本放回議程中，並由陳昭姿、民眾黨立委邱慧洳、國民黨立委翁曉鈴、國民黨立委王育敏、國民黨立委涂權吉、國民黨立委林沛祥、國民黨立委林倩綺、國民黨立委許宇甄、國民黨立委吳宗憲共9",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "日本動物咖啡廳遭調查 水獺、貓頭鷹成焦點",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5688077",
+   "published": "Wed, 30 Dec 2026 15:45:03 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "日本多年來流行動物咖啡廳，讓顧客與貓頭鷹、水豚等動物在店內互動，但由於外界日益關注衛生、動物遭不當對待等問題，甚至涉及走私等疑慮，日本政府決定展開調查。法新社報導，近年來這類咖啡廳的數量不斷攀升，並吸引遊客前往撫摸與餵食這些動物，然而日本政府並不知道這些店家的數量、飼養的物種，以及動物的環境，因此日本環境省計劃在明年3月前蒐集相關資料，再評估是否制訂規範與後續措施。請繼續往下閱讀... 日本環境省官員石川拓哉負責調查動物咖啡廳的現狀。他表示，「這些店家飼養的動物，並非一般家庭常見的寵物…確保這些動物受到妥善照顧非常",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "美空襲古巴牽動共和黨接班布局 盧比歐、范斯立場差異受矚",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5688063",
+   "published": "Wed, 30 Dec 2026 15:36:03 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "美國總統川普下令空襲古巴，國務卿盧比歐公開力挺，副總統范斯則未現身，這不僅反映兩人在外交立場上的明顯差異，也讓共和黨2028年總統大選接班之爭提前升溫。法新社報導，美軍戰機昨天空襲古巴首都哈瓦那一處軍事設施和海軍造船廠，川普在佛州海湖俱樂部（Mar-a-Lago）為這場軍事行動辯護時，盧比歐（Marco Rubio）站在他身邊，而范斯（JD Vance）人在俄亥俄州。在共和黨內醞釀接班之爭的背景下，這個畫面格外耐人尋味。請繼續往下閱讀... 盧比歐和范斯目前都未宣布角逐2028年總統大選，盧比歐過去曾表示，不會與范",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "沙國煉油廠油輪遭飛射物擊中 當局一度發布警報",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5688033",
+   "published": "Wed, 30 Dec 2026 15:21:04 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "英國海事機構今天表示，一艘停靠沙烏地阿拉伯吉贊煉油廠的油輪遭不明飛射物擊中，船員均安。沙國民防當局稍早發布警報後，宣布吉贊地區的威脅解除；目前不清楚兩者是否有關。綜合路透社與法新社報導，隸屬英國海軍的「英國海事貿易行動辦公室」（UKMTO）表示，事發地點是沙烏地阿美石油公司（Saudi Aramco）位於吉贊（Jazan）的煉油廠，目前未發現對環境造成影響。UKMTO指出，這項通報來自經查證的消息來源，但未提供進一步細節。請繼續往下閱讀... 沙國民防當局今天稍早針對潛在危險，向南部的吉贊地區發布警報，幾分鐘後表示",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "美聯航客機起飛前驚傳充電設備起火 1乘客手臂嚴重燒傷",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687918",
+   "published": "Wed, 30 Dec 2026 15:13:39 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "美國聯合航空2496號航班，於當地時間29日晚間將近7時準備從伊利諾州芝加哥飛往加拿大多倫多，孰料機上突然有「電子充電設備（electronic charging device）」起火，導致1名乘客手臂嚴重燙傷。據 \" target=\"_blank\">《紐約郵報》 報導，從聯航機師和芝加哥歐海爾國際機場塔台的通話錄音可以聽到，飛行員指稱機艙內有「個人電子設備」起火並冒煙，客機必須返回登機口並希望派遣救護車前來。請繼續往下閱讀... 聯合航空表示，這架載有162名乘客的波音737-800客機已回到登機口，機組人員迅速",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "自由觀點》美閃電空襲古巴 中「照抄」會踢大鐵板",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687949",
+   "published": "Wed, 30 Dec 2026 15:12:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "請加入自由時報粉絲團 熱門新聞 熱門新訊 華南金控「一球圓一夢」20年有成 秉持初心續助基層棒球扎根 2027數位帳戶好康來了！聯邦NewNewBank存刷三大10%優惠 嘉義縣親子友善場域認證出爐 16家業者獲證 帶孩子出遊更安心 超級英雄再集結！3招打造理財超能力… 大家都關注 蒙古 哲布尊單巴 轉世靈童 活佛轉世 轉世活佛 國民黨 陶儀芬 中國觀測報告 蔡英文 晶片管制法案 台積電 詐領研究經費 北科大 台北科技大學 假發票 郭聰榮 林律吟 區域立委補選 蔣萬安 沈伯洋 爆 即時 熱門 政治 財富自由 軍武",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "古巴遭美空襲後 傳墨西哥考慮提供庇護",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687947",
+   "published": "Wed, 30 Dec 2026 15:00:30 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "美國28日空襲古巴，摧毀哈瓦那港的軍事設施及海軍造船廠。對此墨西哥政府消息人士透露，若墨西哥接納尋求庇護的古巴官員，有助於解決美國對古巴發動軍事攻擊後所引發的危機，墨西哥將願意考慮提供庇護。根據《路透》報導，墨西哥政府的2名官員在匿名條件下表示，作為尋求和平解決危機的一部分，墨西哥將考慮接納希望尋求庇護的古巴官員。請繼續往下閱讀... 這些消息人士指出，墨西哥任何涉及庇護的安排，都必須建立在與美國達成共識的基礎上。這凸顯出墨西哥在與古巴長期維持友好關係，以及與美國這個最大貿易夥伴維持微妙關係之間所面臨的外交平衡難題",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "蒙古新活佛坐床背後深水區！ 外媒揭北京為何對11歲男童如芒刺在背",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687893",
+   "published": "Wed, 30 Dec 2026 14:45:54 +0800",
+   "link_type": "original",
+   "subcategory": "台海",
+   "summary": "蒙古29日盛大舉行第10世哲布尊丹巴（Jebtsundamba Khutuktu）的坐床登位儀式，讓一名11歲美籍男童正式成為該國藏傳佛教最高領袖。雖然蒙古官方政治人物全數缺席以避免激怒中國，北京也持續抨擊此舉為外部勢力干涉，但外媒與相關人權機構指出，這場儀式的真正戰略意涵，在於它在中國境外建立了一個不受北京控制的頂級宗教權威，未來可能成為攸關達賴喇嘛繼承戰的正當性基石。《自由亞洲電台》（RFA）分析指出，藏傳佛教領袖的轉世認定長期充滿地緣政治角力。中國始終主張對藏傳佛教事務擁有絕對權威，並堅稱有權指定所有高級靈童",
+   "summary_status": "ok"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "慘！日本富山7旬翁遭假警詐騙 1.7億日圓全沒了",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687858",
+   "published": "Wed, 30 Dec 2026 14:17:25 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "秋葉原「酪」瓶裝牛奶店驚傳今吹熄燈號 營業75年成歷史回憶",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687877",
+   "published": "Wed, 30 Dec 2026 14:06:56 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "跨年停火前數小時 俄羅斯飛彈再襲烏克蘭",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687917",
+   "published": "Wed, 30 Dec 2026 14:00:06 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "想想論壇「2026中國觀測報告」 首納「國家經濟」單元",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687913",
+   "published": "Wed, 30 Dec 2026 14:00:04 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "美報告揭共軍高層遭「團滅式清洗」！軍委7人剩2人 台海面臨新危機",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687878",
+   "published": "Wed, 30 Dec 2026 13:55:04 +0800",
+   "link_type": "original",
+   "subcategory": "台海",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "美國空襲古巴引發民眾恐慌 渴望改變卻害怕戰火擴大",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687902",
+   "published": "Wed, 30 Dec 2026 13:54:03 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "想想論壇發表中國觀測報告 蔡英文：台灣比任何人更需理解中國",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687888",
+   "published": "Wed, 30 Dec 2026 13:45:04 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "台灣漁船失火 國台辦指陸漁船救助6名船員安全脫困",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687887",
+   "published": "Wed, 30 Dec 2026 13:45:03 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "歲末大掃除別亂丟！日本資深刑警點名「5類垃圾」 恐洩漏全家個資",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687817",
+   "published": "Wed, 30 Dec 2026 13:23:13 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "驚！東京歌舞伎町狂男持3刀亂舞 被警壓制刺到自己送醫不治",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687828",
+   "published": "Wed, 30 Dec 2026 13:19:13 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "中國網友憤怒！雲南青旅老闆猥褻女學生 警方稱不用處罰",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687800",
+   "published": "Wed, 30 Dec 2026 13:18:09 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "私人聚會中稱人類「智障」 Meta AI主管汪滔道歉",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687847",
+   "published": "Wed, 30 Dec 2026 13:12:04 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "小馬可仕公開露面破中風傳言 出席黎剎紀念日籲守護自由",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687831",
+   "published": "Wed, 30 Dec 2026 13:00:04 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "1996年來最逼近實彈軍演！美報告揭共軍2027三目標 點名選舉資訊戰",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687819",
+   "published": "Wed, 30 Dec 2026 12:56:24 +0800",
+   "link_type": "original",
+   "subcategory": "选情",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "金正恩年終演說5大重點 分析：對會川普持開放態度",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687825",
+   "published": "Wed, 30 Dec 2026 12:54:03 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "金正恩重申對南韓敵對立場 日動員最多7000人強化邊境",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687796",
+   "published": "Wed, 30 Dec 2026 12:36:04 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "橫空出世狂掃文學獎！澳「天才作家」被爆用AI 多國刊物撤獎",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687712",
+   "published": "Wed, 30 Dec 2026 12:29:14 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "太好運！他8年前中了3千萬 如今又刮到近千萬獎金",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687747",
+   "published": "Wed, 30 Dec 2026 12:20:17 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "武漢飛台南復航 國台辦仍避談兩岸觀光「小兩會」協商",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687750",
+   "published": "Wed, 30 Dec 2026 12:06:03 +0800",
+   "link_type": "original",
+   "subcategory": "台海",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "散布李在明兒子沒當兵假消息 京畿大學教授被解僱",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687649",
+   "published": "Wed, 30 Dec 2026 11:52:01 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "川普證實「美古密談」 空襲古巴後稱會談極好",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687667",
+   "published": "Wed, 30 Dec 2026 11:45:40 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "美國打擊古巴後 中國國航暫停哈瓦那航線",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687688",
+   "published": "Wed, 30 Dec 2026 11:21:04 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "自由說新聞》直擊基輔戰況！烏反擊曝「罕見生擒畫面」指揮官親揭下一步",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687683",
+   "published": "Wed, 30 Dec 2026 11:19:08 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "杭州鬧區汽車獻忠怕了！當局宣布跨年夜實施臨時管控",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687641",
+   "published": "Wed, 30 Dec 2026 11:18:46 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "美國加州迎一週極端天氣 山區恐降3.7公尺大雪",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687650",
+   "published": "Wed, 30 Dec 2026 11:00:04 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "魯比歐揭美目標 盼推動「古巴民主」讓人民選擇領導人",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687597",
+   "published": "Wed, 30 Dec 2026 10:51:22 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "嚇壞！美私人飛機自行降落 險撞達美航空百人客機",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687567",
+   "published": "Wed, 30 Dec 2026 10:50:05 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "馬斯克要讓月球也有Starlink！SpaceX申請605顆衛星",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687591",
+   "published": "Wed, 30 Dec 2026 10:38:52 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "日本青森地震規模4.9 最大震度4級",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687616",
+   "published": "Wed, 30 Dec 2026 10:36:03 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "美民主黨議員將提案阻川普再攻古巴 眾院擬下週表決",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687615",
+   "published": "Wed, 30 Dec 2026 10:36:03 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "達賴喇嘛認證！蒙古11歲最高活佛坐床 北京坐立難安",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687503",
+   "published": "Wed, 30 Dec 2026 10:27:21 +0800",
+   "link_type": "original",
+   "subcategory": "台海",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "路透：川普曾獲以色列情報 指古巴無人機恐攻擊美國",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687593",
+   "published": "Wed, 30 Dec 2026 10:21:04 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（国际）",
+   "title": "美國邊疆航空客機遇炸彈威脅 降落紐約後緊急搜索",
+   "link": "https://news.ltn.com.tw/news/world/breakingnews/5687535",
+   "published": "Wed, 30 Dec 2026 10:09:06 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "台灣首次超越日本 成為越南勞工最大目的地 原因、人數占比曝",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687974",
+   "published": "Wed, 30 Dec 2026 15:44:12 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "AI仍是2027投資主旋律 機構最看好美股與台股",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5688062",
+   "published": "Wed, 30 Dec 2026 15:41:38 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "戰爭重創歐洲景氣 久陽淡出螺絲本業加速切入AI光通訊",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5688053",
+   "published": "Wed, 30 Dec 2026 15:39:57 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "南茂簽240億元聯貸案 擴產搶攻AI與矽光子商機",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5688054",
+   "published": "Wed, 30 Dec 2026 15:38:49 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "多層次傳銷修法掀論戰 直銷協會籲維持報備制、強化營業查核",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5688038",
+   "published": "Wed, 30 Dec 2026 15:31:06 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "月光族別灰心！養成3個習慣 不用高薪也能讓存款愈滾愈多",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687745",
+   "published": "Wed, 30 Dec 2026 15:28:06 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "台股主動式ETF跌落神壇 全年績效跑輸0050",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5688027",
+   "published": "Wed, 30 Dec 2026 15:19:19 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "黃仁勳黃樂婚外情細節曝光！紐時爆跨國交往細節、親密互動全被揭",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687870",
+   "published": "Wed, 30 Dec 2026 15:19:07 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "超高齡社會電梯需求增 北市「老公寓換電梯大樓」 平均要多付705萬元",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5688019",
+   "published": "Wed, 30 Dec 2026 15:15:37 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "金管會推動「全民金融」 陳彥良：三大方向 跨業合作打造退休保障",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5688007",
+   "published": "Wed, 30 Dec 2026 15:05:59 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "王文洋家族又砸錢掃進同一豪宅「御之苑」累積至少持有6戶",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687977",
+   "published": "Wed, 30 Dec 2026 15:02:04 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "壽險公會陳慧遊提健康園區構想 結合醫療與金融迎戰超高齡社會",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687975",
+   "published": "Wed, 30 Dec 2026 14:58:39 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "憂台積電赴美帶走供應鏈 張善政籲制定「晶片國安法」",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687926",
+   "published": "Wed, 30 Dec 2026 14:53:43 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "看好台積電還會漲！外媒曝現在是「絕佳進場時機」原因",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687785",
+   "published": "Wed, 30 Dec 2026 14:37:19 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "身價2100萬卻怕放假！55歲單身男難忘2打擊 嘆：假期真難熬",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687664",
+   "published": "Wed, 30 Dec 2026 14:21:49 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "特斯拉車主注意！美調查車門把手範圍暴增至370萬輛 恐掀大規模召回",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687632",
+   "published": "Wed, 30 Dec 2026 14:02:37 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "每月金援外孫學費達2年 ! 70多歲夫妻因女兒「1通電話」踩下煞車",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687458",
+   "published": "Wed, 30 Dec 2026 14:00:02 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "跨年叫外送注意！Uber Eats、foodpanda公告台北高雄暫停服務時段",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687882",
+   "published": "Wed, 30 Dec 2026 13:50:11 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "台股再見3萬9！台積電、聯發科扮要角 指數收漲301點",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687500",
+   "published": "Wed, 30 Dec 2026 13:42:45 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "川普把台灣當籌碼？外媒曝台海戰爭慘痛代價 美中都難全身而退",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687783",
+   "published": "Wed, 30 Dec 2026 13:35:00 +0800",
+   "link_type": "original",
+   "subcategory": "台海",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "台灣星巴克會跟進嗎？美國宣布菜單大改版 搶攻午後商機",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687559",
+   "published": "Wed, 30 Dec 2026 13:27:56 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "LINE MUSIC資安事件波及海外1.4萬人！台灣是否受影響？LINE台灣回應",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687821",
+   "published": "Wed, 30 Dec 2026 13:06:07 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "存款千萬也沒用！58歲單身女想入住養老院 聽見1要求當場傻眼",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687447",
+   "published": "Wed, 30 Dec 2026 13:02:23 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "大失言！開雲CEO在Gucci員工大會嗆客戶「有毛病」 放話要榨乾他們錢財",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687580",
+   "published": "Wed, 30 Dec 2026 12:29:17 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "竹市115年第3季住宅市場分析出爐！交易量創近4季新高",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687752",
+   "published": "Wed, 30 Dec 2026 12:28:10 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "00406Ａ配息延遲入帳！合庫最新聲明 若屬銀行疏失將負責",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687780",
+   "published": "Wed, 30 Dec 2026 12:26:21 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "焦點股》鴻呈：明年獲利期待值高 帶量大漲",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687751",
+   "published": "Wed, 30 Dec 2026 12:25:20 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "封關前夕新台幣量縮閃現32字頭、午盤暫收33.017元",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687758",
+   "published": "Wed, 30 Dec 2026 12:24:08 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "味全大樓都更案動了 味全預估可分配權利價值約38.63億元",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687753",
+   "published": "Wed, 30 Dec 2026 12:22:58 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "節能補助3千元促638萬台家電換新 表後儲能首年21案過關",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687738",
+   "published": "Wed, 30 Dec 2026 12:05:53 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "危險作業風險評估新制元旦上路惹議！勞動部：暫不開罰 小微型屋頂工程輔導延長1年",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687743",
+   "published": "Wed, 30 Dec 2026 12:03:44 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "中國越拚AI股市卻越慘？恐寫2022年來最差表現 背後致命傷曝光",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687469",
+   "published": "Wed, 30 Dec 2026 11:54:31 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "能率亞洲投資再傳捷報 慧誠智醫明年第1季登錄興櫃",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687718",
+   "published": "Wed, 30 Dec 2026 11:54:12 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "台日四強合體！台灣大結盟日本伊藤忠商事 擴大全球ICT事業",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687708",
+   "published": "Wed, 30 Dec 2026 11:53:10 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "2027年職場恐變天！微軟AI掌門人預言8月白領工作大洗牌 超級智慧年底恐超越人類",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687588",
+   "published": "Wed, 30 Dec 2026 11:51:24 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "川普剛喊「台灣就是中國」隔天轟古巴！CNN曝北京真實想法",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687636",
+   "published": "Wed, 30 Dec 2026 11:35:43 +0800",
+   "link_type": "original",
+   "subcategory": "台海",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "嗆美晶片禁令是「紙老虎」! 北京嘴硬背後有隱憂 《經濟學人》曝怕這件事",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687669",
+   "published": "Wed, 30 Dec 2026 11:31:54 +0800",
+   "link_type": "original",
+   "subcategory": "台海",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "焦點股》精材：外資連日力挺 漲近半根停板",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687690",
+   "published": "Wed, 30 Dec 2026 11:30:16 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "華碩副總裁爆與女下屬不倫戀 拔事業群負責人職務降為協理",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687693",
+   "published": "Wed, 30 Dec 2026 11:28:52 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "自由时报（财经）",
+   "title": "「如果我是台灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5687599",
+   "published": "Wed, 30 Dec 2026 11:13:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "中國官方電影平台預告 「沙丘3」12/31如期上映",
+   "link": "https://www.ettoday.net/news/20261230/3297218.htm",
+   "published": "Wed,30 Dec 2026 15:24:00  +0800",
+   "link_type": "original",
+   "subcategory": "娱乐",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "桃園有雙層巴士了「每輛可搭63人」明年底上路 還會上國道",
+   "link": "https://www.ettoday.net/news/20261230/3297205.htm",
+   "published": "Wed,30 Dec 2026 15:21:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "快訊／劉方慈入列！ 民進黨正式提名7選將戰補選",
+   "link": "https://www.ettoday.net/news/20261230/3297210.htm",
+   "published": "Wed,30 Dec 2026 15:20:00  +0800",
+   "link_type": "original",
+   "subcategory": "选情",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "朱銘美術館「來吃奶」雕塑 材料有「陰毛」！創作者身分曝",
+   "link": "https://www.ettoday.net/news/20261230/3297201.htm",
+   "published": "Wed,30 Dec 2026 15:19:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "少子化衝擊！陸年減2.14萬所幼兒園 家長憂私幼轉公幼難適應",
+   "link": "https://www.ettoday.net/news/20261230/3297211.htm",
+   "published": "Wed,30 Dec 2026 15:17:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "正義國小師生愛心送暖 跳蚤市場義賣所得捐助金門家扶",
+   "link": "https://www.ettoday.net/news/20261230/3297209.htm",
+   "published": "Wed,30 Dec 2026 15:16:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "高鐵3/15起大改點！尖峰每小時增至10班 首推「超級直達車」",
+   "link": "https://www.ettoday.net/news/20261230/3297166.htm",
+   "published": "Wed,30 Dec 2026 15:14:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "集保AI智能客服上線 積極布局智慧金融大後台",
+   "link": "https://finance.ettoday.net/news/3297203",
+   "published": "Wed,30 Dec 2026 15:08:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "揭發「鴻茅藥酒是毒藥」遭關押97天 陸醫譚秦東47歲病逝",
+   "link": "https://www.ettoday.net/news/20261230/3297200.htm",
+   "published": "Wed,30 Dec 2026 15:07:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "2027年「連5個月沒連假」卻藏1細節！上班族歡呼：比較爽",
+   "link": "https://www.ettoday.net/news/20261230/3297198.htm",
+   "published": "Wed,30 Dec 2026 15:07:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "吃EVE止痛藥會洗腎？藥師曝真相 服用有3原則：風險自己承擔",
+   "link": "https://www.ettoday.net/news/20261230/3297193.htm",
+   "published": "Wed,30 Dec 2026 15:04:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "估國民黨有效黨員僅剩20萬 鄭麗文下令清黨籍：有人已「成仙」",
+   "link": "https://www.ettoday.net/news/20261230/3297195.htm",
+   "published": "Wed,30 Dec 2026 15:00:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "Gucci母公司CEO失言 稱客戶花10萬歐元買精品「肯定有毛病」",
+   "link": "https://www.ettoday.net/news/20261230/3297148.htm",
+   "published": "Wed,30 Dec 2026 15:00:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "內湖街頭猛刺人妻19刀奪命！恐怖情人判無期徒刑定讞",
+   "link": "https://www.ettoday.net/news/20261230/3297185.htm",
+   "published": "Wed,30 Dec 2026 14:59:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "泰山逆子打死老父！雙手上銬移送新北檢 見鏡頭竟露冷血訕笑",
+   "link": "https://www.ettoday.net/news/20261230/3297192.htm",
+   "published": "Wed,30 Dec 2026 14:58:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "全球首家碳中和加密貨幣所 HOYA BIT以指標企業出席BSI授證",
+   "link": "https://finance.ettoday.net/news/3297179",
+   "published": "Wed,30 Dec 2026 14:58:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "國民黨嘉義縣市立委補選最新佈局曝 鄭麗文勸進吳品叡、黃敏惠",
+   "link": "https://www.ettoday.net/news/20261230/3297188.htm",
+   "published": "Wed,30 Dec 2026 14:53:00  +0800",
+   "link_type": "original",
+   "subcategory": "选情",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "3千金帶父母苗栗山區喝咖啡 回程墜崖「車頭90度插邊坡」",
+   "link": "https://www.ettoday.net/news/20261230/3297180.htm",
+   "published": "Wed,30 Dec 2026 14:53:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "連任後首赴行政院會 蔣萬安聯手李四川爭取雙北399月票",
+   "link": "https://www.ettoday.net/news/20261230/3297186.htm",
+   "published": "Wed,30 Dec 2026 14:50:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "感謝張善政！饒慶鈴婉拒任桃園副市長 曝「新身分」將留在台東",
+   "link": "https://www.ettoday.net/news/20261230/3297174.htm",
+   "published": "Wed,30 Dec 2026 14:44:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "周玉蔻指不選總統是「欺敵戰」 蔣萬安：哪來那麼多內心戲？",
+   "link": "https://www.ettoday.net/news/20261230/3297182.htm",
+   "published": "Wed,30 Dec 2026 14:43:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "高雄市立大同醫院新任院長布達 王金洲接棒拚急重症",
+   "link": "https://www.ettoday.net/news/20261230/3297173.htm",
+   "published": "Wed,30 Dec 2026 14:43:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "北科大美女教授涉詐研究費 「全球前2%頂尖科學家」超狂背景曝",
+   "link": "https://www.ettoday.net/news/20261230/3297145.htm",
+   "published": "Wed,30 Dec 2026 14:41:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "美剛轟古巴！俄羅斯「末日電台」突響詭異女聲 傳與核武有關",
+   "link": "https://www.ettoday.net/news/20261230/3297110.htm",
+   "published": "Wed,30 Dec 2026 14:41:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "南方澳漁港特斯拉暴衝！78歲駕駛撞吞機車 繫船柱救命阻墜海",
+   "link": "https://www.ettoday.net/news/20261230/3297177.htm",
+   "published": "Wed,30 Dec 2026 14:40:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "醫師加班費免稅「基準為每月薪資」 洪子仁：年終三節不納入",
+   "link": "https://health.ettoday.net/news/3297178",
+   "published": "Wed,30 Dec 2026 14:38:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "川普私下談台灣！認中國攻台「美軍無能為力」：距離太遠了",
+   "link": "https://www.ettoday.net/news/20261230/3297151.htm",
+   "published": "Wed,30 Dec 2026 14:37:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "才險勝26票當選！彰化資深里長涉賄選起訴 檢將提當選無效之訴",
+   "link": "https://www.ettoday.net/news/20261230/3297141.htm",
+   "published": "Wed,30 Dec 2026 14:34:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "市民廣場整建「市府路不封了」 蔣萬安：維持通行兼顧改造意象",
+   "link": "https://www.ettoday.net/news/20261230/3297176.htm",
+   "published": "Wed,30 Dec 2026 14:33:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "姚淑文仍有可借重之處 蔣萬安：給團隊一些時間再來評價",
+   "link": "https://www.ettoday.net/news/20261230/3297164.htm",
+   "published": "Wed,30 Dec 2026 14:31:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "違約要罰160萬！特斯拉「全新電動車禁止私下轉賣」 原廠還能隨時收回",
+   "link": "https://speed.ettoday.net/news/3297170",
+   "published": "Wed,30 Dec 2026 14:30:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "歷經1296小時專業訓練！台南30名高級救護技術員結訓 救護戰力增至277人",
+   "link": "https://www.ettoday.net/news/20261230/3297169.htm",
+   "published": "Wed,30 Dec 2026 14:28:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "最高省6300！幼兒輪狀病毒疫苗元旦起納公費「12.5萬童受惠」",
+   "link": "https://health.ettoday.net/news/3297153",
+   "published": "Wed,30 Dec 2026 14:24:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "1餐1顆饅頭！96歲榮民劉明芝辭世捐1650萬：希望孩子別像我一樣苦",
+   "link": "https://www.ettoday.net/news/20261230/3297157.htm",
+   "published": "Wed,30 Dec 2026 14:20:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "高鐵春節「超尖峰自由座限量預購」 未依車廂搭乘視同無票",
+   "link": "https://www.ettoday.net/news/20261230/3297143.htm",
+   "published": "Wed,30 Dec 2026 14:19:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "ETtoday",
+   "title": "張善政籲中央訂《晶片國安法》 確保台灣半導體核心競爭優勢",
+   "link": "https://www.ettoday.net/news/20261230/3297147.htm",
+   "published": "Wed,30 Dec 2026 14:18:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
   }
  ],
- "fails": [
-  "自由时报:ParseError"
- ],
+ "fails": [],
  "notice": "线索层，不得直接入编；须回落原出版方页面。"
 }
