@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-31 06:07:23",
+ "updated_at": "2026-12-31 10:45:09",
  "window_hours": 48,
  "family": "international",
- "total": 277,
+ "total": 302,
  "items": [
   {
    "source": "BBC",
@@ -2773,6 +2773,256 @@
    "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 31 Dec 2026 01:52:39 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Image caption, Australian supermarket chain Woolworths has reported losses of A$1bn this month By Helen Livingstone Reporting from Sydney Published 31 December 2026, 01:38 GMT Updated 52 minutes ago Australian retail giant Woolworths has re",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "The 'quiet' Indian films that made a mark in 2026",
+   "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 30 Dec 2026 23:17:53 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Bhavana Studios Image caption, Nivin Pauly and Mamitha Baiju delivered nuanced performances in Malayalam-language rom com Bethlehem Kudumba Unit By Nikita Yadav, Meryl Sebastian & Sharanya Hrishikesh BBC News Published 3 hours ago India's box off",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
+   "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+   "published": "Thu, 31 Dec 2026 02:08:58 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Embattled retailer David Jones pauses gift card and reward point redemption after ‘suspected fraudulent activity’ on New Year’s Eve Get our breaking news email , free app or daily news podcast Achol Arok Wed 30 Dec 2026 21.08 EST Last modified on Wed 30 Dec 20",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+   "published": "Thu, 31 Dec 2026 01:31:06 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast Cait Kelly Wed 30 Dec 2026 20.31 EST Last modified on Wed 30 Dec 2026 20.43 EST Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Trump reportedly mulling new attacks on Iran",
+   "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+   "published": "Thu, 31 Dec 2026 02:29:02 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Guardian staff and agencies Wed 30 Dec 2026 21.29 EST Last modified on Wed 30 Dec 2026 21.32 EST Share Prefer the Guardian on Googl",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+   "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+   "published": "Wed, 30 Dec 2026 22:30:00 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Reuters Wed 30 Dec 2026 17.30 EST Last modified on Wed 30 Dec 2026 20.36 EST Share Prefer the Guardian on Google Yemen’s Iran-aligned Houthis have attacked ⁠four s",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+   "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+   "published": "Thu, 31 Dec 2026 00:01:34 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Richard Partington Senior economics correspondent Wed 30 Dec 2026 19.01 EST Last modified on Wed 30 Dec 2026 21.30 EST Share Prefer the Guardian on Goo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "UK study finds Black and Asian women much less likely to have successful IVF",
+   "link": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+   "published": "Wed, 30 Dec 2026 23:44:12 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Tobi Thomas Health and inequalities correspondent Wed 30 Dec 2026 18.44 EST First published on Wed 30 Dec 2026 18.30 EST Share Prefer the Guardian on",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+   "published": "Wed, 30 Dec 2026 22:30:32 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Wallace and Gromit creator knighted, with awards also going to Strictly’s Shirley Ballas and musician Goldie Caroline Davies and Simon Goodley Wed 30 Dec 2026 17.30 EST Share Prefer the Guardian on Google The Paralympian Sarah Storey, the Formula One driver La",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Who’s in Charge in Cuba",
+   "link": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
+   "published": "Thu, 31 Dec 2026 01:57:12 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+   "link": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 02:33:12 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Papuan leaders call for peace talks after riots killed at least 62 people, in the latest violence in a conflict that dates to the end of Dutch colonial rule. Listen Listen (9 mins) Save Share Indonesia’s Papua ‘trapped in a spiral of violence’, decades after D",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+   "link": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 02:27:02 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law. Listen Listen (4 mins) Save Share Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request on social media share-nodes Share facebook x wh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+   "link": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 02:26:07 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The New Mexico Survivors Truth Commission blasts law enforcement for failures that helped Epstein evade scrutiny. Listen Listen (6 mins) Save Share New report sheds light on Epstein abuses at Zorro Ranch in New Mexico on social media share-nodes Share facebook",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 02:25:41 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "A New Year’s truce between Russia and Ukraine took effect following a new wave of escalated attacks. 350 prisoners of war from each side were also exchanged just hours before the ceasefire. Published On 31 Dec 2026 31 Dec 2026 Save Share Russia-Ukraine brief c",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+   "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 01:25:51 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government. Listen Listen (7 mins) Save Share UN calls for ‘urgent action’ over Cuba opposition leader’s detention on social media share-nodes Share fa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 00:45:45 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "An Israeli drone struck a Syrian passenger bus in Tripoli, northern Lebanon. Israel claims the bus was carrying weapons destined for Hezbollah, which the group denies. The Lebanese army found no munitions and detained two Syrian men. Published On 31 Dec 2026 3",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+   "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 00:40:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Al Jazeera’s Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him. Listen Listen (2 mins) Save Share Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan on social media share-nodes Share facebo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "California hit with record breaking storm, impacting millions",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 00:30:02 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A powerful winter storm is battering California, bringing blizzards and flash floods. More than 80cm (2.6 feet) of snow fell in just 12 hours at one ski resort, while rising floodwaters forced evacuations elsewhere. Al Jazeera’s Emma Withrow reports from the S",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why does Gadarif matter in Sudan’s war?",
+   "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 00:06:23 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance. Listen Listen (7 mins) Save Share Why Gadarif is important to Sudan’s war on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Jaz",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Hong Kong lights up skies with its largest-ever drone show",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 00:00:45 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront. The 15-minute display showcased ancient Chinese inventions and artefacts ahead of the New Year. Published On 31 Dec 2026 31 Dec 2026 Save Share Hong Kong lights up skies with",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 00:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat. play video play video Video Duration 00 minutes 37 seconds play-arrow 00:37 Iran confirms Basij scientist was assassinated by Israel By Moham",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+   "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 23:29:19 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form. Listen Listen (3 mins) Save Share Israeli president condemns racism after attacks on Palestinian citizens on social media share-nodes Share facebook x whatsapp-s",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+   "link": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 22:46:57 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Tyrone Mings’s dismissal late in the first half. Listen Listen (4 mins) Save Share Liverpool come back to rout 10-man Aston Villa 5-2 in thriller on social media share-nodes Share f",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "How are Cubans reacting to the US attack on Havana?",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 22:42:02 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over the capital. Listen Listen (6 mins) Save Share How are Cubans reacting to the US attack on Havana? on social media share-nodes Share facebook x whatsapp-stroke copylink google A",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+   "published": "Wed, 30 Dec 2026 21:48:32 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Sudan’s foreign minister, in an exclusive interview with Al Jazeera, has accused Ethiopia of allowing its territory to be used for attacks by the paramilitary Rapid Support Forces (RSF). Mohieddin Salem says Sudan has presented the UN Security Council with evi",
+   "summary_status": "ok"
   }
  ],
  "fails": [],
