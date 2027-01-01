@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-01 08:40:27",
+ "updated_at": "2027-01-01 16:24:09",
  "window_hours": 48,
  "family": "international",
- "total": 303,
+ "total": 356,
  "items": [
   {
    "source": "BBC",
@@ -3031,6 +3031,536 @@
    "published": "Wed, 30 Dec 2026 14:13:48 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "黑海欧洲",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 01 Jan 2027 07:50:49 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Indian Air Force Image caption, The Indian Air Force shared this photo online showing rescuers lining up to enter a helicopter in the Gurez and Sonarwein areas By Nikita Yadav BBC News, Delhi Published 1 January 2027, 01:43 GMT Updated 19 minutes",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 01 Jan 2027 02:52:11 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images Image caption, A caravan was destroyed after the tornado hit Altadena By Grace Eliza Goodwin and Brandon Drenon   and   Christal Hayes ,  Reporting from Los Angeles Published 5 hours ago A tornado has ripped through the Los Angeles a",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 01 Jan 2027 01:08:55 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images By Christal Hayes Reporting from Los Angeles Published 7 hours ago Actor Kiefer Sutherland is facing several criminal charges after being accused of threatening and assaulting an Uber driver in Hollywood. The British-Canadian actor,",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "South Africans turn to drones to help tackle sky-high crime rate",
+   "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 01 Jan 2027 00:38:44 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "By Christian Parkinson Reporting from Johannesburg Published 7 hours ago In a darkened room in Johannesburg, eight drone pilots sit behind their desks, their faces illuminated by the blue glow of their monitors. Among them is 31-year-old Sylvester Mbuyane, who",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+   "published": "Fri, 01 Jan 2027 01:02:27 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Associated Press Thu 31 Dec 2026 20.02 EST Share Prefer the Guardian on Google Donald Trump has directed his administration to identify peo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+   "published": "Fri, 01 Jan 2027 07:48:50 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in Wagin and Dumbleyung south of Perth Get our breaking news email , free app or daily news podcast Australian Associated Press Fri 1 Jan 2027 02.48 EST Last modified on Fri 1 Jan 2027 02.5",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+   "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+   "published": "Fri, 01 Jan 2027 06:58:16 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Achol Arok Fri 1 Jan 2027 01.58 EST First published",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+   "published": "Fri, 01 Jan 2027 05:27:42 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast Nino Bucci Fri 1 Jan 2027 00.27 EST Last modified on Fri 1 Jan 2027 00.38 EST Share P",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+   "published": "Fri, 01 Jan 2027 04:55:18 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email , free app or daily news podcast Australian Associated Press Thu 31 Dec 2026 23.55 EST Share Prefer t",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+   "published": "Fri, 01 Jan 2027 04:49:47 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast Penry Buckley NSW state reporter Thu 31 Dec 2026 23.49 EST La",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+   "link": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+   "published": "Fri, 01 Jan 2027 08:00:14 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Jane Clinton Fri 1 Jan 2027 03.00 EST Share Prefer the Guardian on Google Energy bills for millions of British household",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+   "link": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+   "published": "Fri, 01 Jan 2027 08:00:13 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel Fiona Harvey Environment editor Fri 1 Jan 2027 03.00 EST Share Prefer the Guardian on Google High-carbon goods imported into the UK are to face financial penalties for th",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+   "link": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+   "published": "Fri, 01 Jan 2027 07:00:14 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise Energy bills jump: how to switch providers and is it worth it? Hilary Osborne Fri 1 Jan 2027 02.00 EST Last modified on Fri 1 Jan 2027 02.02 EST Share Pref",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+   "link": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+   "published": "Fri, 01 Jan 2027 06:00:13 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Jillian Ambrose Energy correspondent Fri 1 Jan 2027 01.00 EST Last modified on Fri 1 Jan 2027 01.02 EST Share Prefer the Guardian on Google Decades of falling",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+   "published": "Fri, 01 Jan 2027 06:00:11 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Kiran Stacey Policy editor Fri 1 Jan 2027 01.00 EST Share Prefer the Guardian on Google Britain’s economic growth and environmental targets could",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+   "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+   "published": "Fri, 01 Jan 2027 05:01:05 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran to host foreign ministers of five nations for regional security talks",
+   "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 08:07:19 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran. Listen Listen (2 mins) Save Share Iran to host foreign ministers of five nations for regional security talks on social media share-nodes Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+   "link": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 07:19:03 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks. Listen Listen (4 mins) Save Share Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+   "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 07:10:41 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians. By Xavier Abu Eid A political scientist. Published On 1 Jan 2027 1 Jan 2027 Listen Listen (7 mins) Save Share Eisenkot is carrying on Netanyahu’s se",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+   "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 07:10:27 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict. Listen Listen (8 mins) Save Share As Sudan war shifts to Ethiopian border, fears of a wider conflict mount on social media share-nodes Share facebo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 07:08:24 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show. Published On 1 Jan 2027 1 Jan 2027 Save Share Nigerian capital welcomes 2027 with first New Year fireworks on social media share-nodes Share facebook x whatsapp-stroke",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+   "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 07:06:38 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk. By Guillaume Long Guillaume Long is a senior policy analyst at the Center for Economic and Policy Research. Published On 1 Jan 2027 1 Jan 2027",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+   "link": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 07:04:16 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Ali al-Zaidi’s efforts to curb Iranian influence are straining relations with the parties that backed his appointment. Listen Listen (6 mins) Save Share Iraqi PM’s rift with key Shia alliance deepens amid disarmament push on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 06:48:22 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs in renewed protests against plans to bring the group’s weapons under state control. Demonstrators set tyres alight and fired fireworks as clashes erupted on New Year’s Eve. Publish",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+   "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 06:02:08 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid’s reserve team, which plays in the third division. Listen Listen (2 mins) Save Share JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit on social media share-nodes Shar",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Putin hails war effort as Russians wish for peace",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 06:01:15 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory in his New Year’s address. But in Moscow, residents celebrating the start of 2027 say their biggest wish is for peace and an end to war. Published On 1",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+   "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 05:59:38 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year. Save Share Photos: World welcomes 2027 with fireworks, music and tradition on social media share-nodes Share facebook x whatsapp-stroke copylink",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 05:54:42 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia’s invasion in his New Year’s address to the nation. Published On 1 Jan 2027 1 Jan 2027 Save Share Ukraine’s Zelenskyy urges country to stand strong against Russia on soc",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 05:17:12 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "From playing football to moving furniture and stacking shelves, Tesla’s new humanoid robots are demonstrating their abilities as Elon Musk eyes mass production amid growing concerns over AI-related job losses. Published On 1 Jan 2027 1 Jan 2027 Save Share Tesl",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+   "link": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 05:00:35 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "From the FIFA Women’s World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch in 2027. Listen Listen (5 mins) Save Share Biggest sporting events of 2027: AFCON, Cricket World Cup and more on social media share-nodes Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+   "link": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 04:47:57 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The outgoing governor sought to commute the sentences of all 548 prisoners on the largest death row in the Western Hemisphere. Listen Listen (3 mins) Save Share California Supreme Court blocks Newsom’s bid to commute all death sentences on social media share-n",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+   "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 02:47:11 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "North Korean leader has condemned Washington’s attack on Havana while saying he still harbours ‘good feelings’ towards Donald Trump. Listen Listen (3 mins) Save Share Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes on social media sh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Gaza families live in dire conditions as world ushers in New Year",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 02:45:44 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions, spending harsh winter nights in makeshift tents, without basic necessities this New Year, following Israel’s three-year genocide in Gaza. Published On 1 Jan",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+   "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 02:18:25 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act. Listen Listen (2 mins) Save Share Trump triggers Cold War-era anti-communist law to target ties to Cuba on social media share-nodes Share facebook x whatsapp",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump announces 15 percent tariff on copper imports to US",
+   "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 01:41:26 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028. Listen Listen (4 mins) Save Share Trump announces 15 percent tariff on copper imports to US on social media share-nodes Share facebook x whatsapp-stroke copylink goo",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Nigeria recalls UN ambassador over Cuba remarks",
+   "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 01:34:18 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Nigeria has recalled its ambassador to the UN, Jimoh Ibrahim, distancing itself from remarks attributed to the diplomat. Listen Listen (2 mins) Save Share Nigeria recalls UN ambassador over Cuba remarks on social media share-nodes Share facebook x whatsapp-str",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "European leaders address war, economic challenges in New Year messages",
+   "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 01:05:39 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Ukraine’s Zelenskyy hails military achievements, Germany’s Merz defends economic reforms and Italy’s Mattarella warns of a return to ‘gunboat diplomacy’. Listen Listen (4 mins) Save Share European leaders address war, economic challenges in New Year messages o",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Betting on the Cuba strike: What we know",
+   "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 00:58:06 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits after Cuba attack. Listen Listen (8 mins) Save Share Betting on the Cuba strike: What we know on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Ja",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Kenya aid cuts deepen refugee hunger",
+   "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 00:32:37 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "More than 625,000 refugees risk losing food assistance as funding runs short. Listen Listen (7 mins) Save Share Kenya refugees face deepening hunger on social media share-nodes Share facebook x whatsapp-stroke copylink google Add Al Jazeera on Google info Refu",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+   "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 00:17:15 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Trump says Canada has been ‘ripping us off for years’ as he ratchets up trade tensions with neighbouring country. Listen Listen (5 mins) Save Share US raises tariffs on Canadian autos from 25 to 35 percent on social media share-nodes Share facebook x whatsapp-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+   "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 00:16:17 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran. Listen Listen (2 mins) Save Share Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’ on social media share-nodes Share facebook x w",
+   "summary_status": "ok"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "In pictures: Ringing in 2027 around the world",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbXlPTVgtaXJvamNoZEV4a0xQbXBHYW4xY1gxM20yQXl0Z0J0VFJzOWRSWjdaNGQyWG9tYUZMSElXNG5BMEFDYTdjdjA2a1poUy0yZHQ0T19vY0RKbWF2ZzV5cy1RQmVBSGlPeGJmOTItd3YzV0Y1MjBrNlFNVXlGN0w2SFZOZw?oc=5",
+   "published": "Thu, 31 Dec 2026 17:13:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "What do Trump's new copper tariffs cover and who supplies the US?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlhLQUVoWV9fa0RkREZMUjg4OXNVNnVUNjdVMWdfZzJtUVJJX2thRXJ2enZ1dGtUbmUwZEtfX1lNZXFjX0lVWlNNN0tBUDhNaEVQOG5Rd1c3b3EwSGNSUzF1LTViUjBZcWpvNngxekp1Tk1zcGdBREZiazhRZkdlaEM1NW9uWnBqY2psc0RTcDVNbTNhRVprQl96MlpudEZ6akE?oc=5",
+   "published": "Thu, 31 Dec 2026 08:11:57 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+   "published": "Thu, 31 Dec 2026 03:12:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US raises tariff on Canadian autos, intensifying trade war",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+   "published": "Fri, 01 Jan 2027 03:02:28 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Dollar holds gains after Fed meeting minutes",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+   "published": "Wed, 30 Dec 2026 20:47:33 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+   "published": "Wed, 30 Dec 2026 20:05:16 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Pinheiro Braathen and Colturi take unconventional paths to World Cup summit",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzZCaTRPdm9iRFVfQW8wX3AwVWxDS2pJSmVlaldYVmdyb1lwU1NUQ0JSS0ItNTNOa016a0c0Zk04MVNyTzFuR3RoV3Z4UFVSLThLWFY5ZGZ3X1BRdDUyWVZHWjJGQkxVRzF3cXlDMmdKdXNOY01FLWlaNkZLZ1lhcmxGdTNqMDdxUldHTHVialFXVGptZEpfaXBXNG5LUGFJMm5zUW56NHdpUWl6MHE5bg?oc=5",
+   "published": "Tue, 29 Dec 2026 18:55:43 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5",
+   "published": "Tue, 29 Dec 2026 21:23:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Austrian police investigate suspected arson attack on Social Democrat headquarters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdTJDb0c0YXZKc0dROGxJbHhUdkZtcHdERjU1NkRDTVAtVmRtOFZ3cksyY1FWRllHdVRVT3lZTHJwTTlxQlN4S294Z2ZJVkd3Vzh0MTc0NTdPZ0R2RWJVaDc4V3JTNVZ6VUpEN2o1RTJaZ2pIQXlNNXBWNF9nMXhqcE1UQlp2a3hRTFduRGllS0hQM00zdHhpSFc4cGo2Y0FQX1ZSdGtkaXBZVHY3MHNkdDNVT3lnZ1lkTUpHNmdn?oc=5",
+   "published": "Wed, 30 Dec 2026 16:45:34 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Iranian scientist was assassinated by Israel, Tasnim news agency reports",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEV1RkM3YWN3bExZWHBacWJJdTdleThWaWc3dUlmYUQ2Q0dLaUd5ZVA1clhqeE1iRjF5SjRjb0NCUklZRG1Za0hvV0lrd3VwUjktRllucHFtOFl6dW9EWE12U0RkbGtEX0RoMXZFWEZzTlhpTUwzUmhoanBXTzR5SWQycGJkMzROSmdCVGlmXzF1TWh2cmE0Vi1mN2trS0t1LWVnZHJ2TUppZFlqdGt0dGtxWmpkaFpTRGUtWWtUaWg1Zms?oc=5",
+   "published": "Wed, 30 Dec 2026 11:51:31 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "South Korea exports post best year in more than half a century on AI boom",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5",
+   "published": "Fri, 01 Jan 2027 01:05:51 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Small boat migrant arrivals in UK fall to six-year low, government says",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmQ2UzVrYXc2bU1iM1V3M0lKU0xsZnZ0NExLTjJIWnFIa284UVluNWp6X09zYkQxa1FGYTlVVWx0TkQ3Tm83UlhNZUVzZXdEQmd1N01IS3I5bHdPMjRDLXF5czlvMVBDaFJoUFQtQ0tFTEs5dVBwSE9iR1J1cjdsSkhrMWxGeHJuOWozR3ZEamZicV9yalBNZFh4SGRENjJYQ2plWG5aUVUwdw?oc=5",
+   "published": "Thu, 31 Dec 2026 14:28:30 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
   }
