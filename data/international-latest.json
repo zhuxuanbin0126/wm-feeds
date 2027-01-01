@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-01 02:48:38",
+ "updated_at": "2027-01-01 08:40:27",
  "window_hours": 48,
  "family": "international",
- "total": 265,
+ "total": 303,
  "items": [
   {
    "source": "BBC",
@@ -2651,6 +2651,386 @@
    "published": "Thu, 31 Dec 2026 07:55:32 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 31 Dec 2026 23:49:15 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, AFP via Getty Images Image caption, Canadian Prime Minister Mark Carney called the tariffs approved by President Trump \"entirely unjustified\". By Nadine Yousif Senior Canada reporter Published 31 December 2026 President Donald Trump has raised US",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "'The toughest year for Cubans' - BBC reports from Havana",
+   "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 31 Dec 2026 21:09:02 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played 'The toughest year for Cubans' - BBC reports from Havana Close The BBC's Will Grant explains how it feels in the streets of Havana, Cuba, just days after the US laun",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 31 Dec 2026 21:46:27 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Bombs and severed ties: What's next after US strikes on Cuba? By Sheila Flynn Published 31 December 2026 US President Donald Trump has said his admin",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+   "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 31 Dec 2026 22:01:34 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Fireworks, drones and bell tolling at new year celebrations across the world Close New Year celebrations across large parts of Asia, Middle East, Africa and Europe w",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "'This is no way to live': Cubans call for change after US strikes",
+   "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 31 Dec 2026 17:51:20 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played 'This is no way to live': Cubans call for change after US strikes Close Cubans have been reacting to the US attack on a shipyard in the Cuban capital, Havana, with s",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "published": "Thu, 31 Dec 2026 23:20:27 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports Reuters Thu 31 Dec 2026 18.20 EST Last modified on Thu 31 Dec 2026 18.29 EST Share Prefer the Guardian on Google ⁠ Donald Trump has raised tariffs",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+   "published": "Thu, 31 Dec 2026 13:05:52 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Australia p",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "New Traitors contestants include professional poker player and wrestler",
+   "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+   "published": "Fri, 01 Jan 2027 00:01:04 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf Patrick Daly Thu 31 Dec 2026 19.01 EST Share Prefer the Guardian on Google A professional poker player, a farmer and a wrestler are among",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+   "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+   "published": "Thu, 31 Dec 2026 23:30:03 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Aletha Adu Political correspondent Thu 31 Dec 2026 18.30 EST Share Prefer the Guardian on Google Andy Burnham has said his gove",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+   "published": "Thu, 31 Dec 2026 22:14:26 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Nadeem Badshah Thu 31 Dec 2026 17.14 EST First published on Thu 31 Dec 2026 16.27 EST Share Prefer the Guardian on Google Mary Bell, who w",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
+   "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
+   "published": "Thu, 31 Dec 2026 23:33:45 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+   "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+   "published": "Fri, 01 Jan 2027 00:21:33 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
+   "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+   "published": "Thu, 31 Dec 2026 21:10:22 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Danes brave icy North Sea for New Year’s Eve swim",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 00:06:57 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Thousands gathered in Sondervig on Denmark’s west coast for an annual New Year’s Eve swim in the icy North Sea. Swimmers say the cold-water dip is a fun way to celebrate together and welcome the year ahead. Published On 1 Jan 2027 1 Jan 2027 Save Share Danes b",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+   "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 00:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "play video play video Video Duration 00 minutes 53 seconds play-arrow 00:53 Iran’s foreign minister sends warning to US on visit to Minab school By Mahmoud Sayed and Mohammed R Mhawish Published On 1 Jan 2027 1 Jan 2027 Save Share Iran warns of ‘immediate and",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+   "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 23:47:25 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Chinese president strikes a softer tone on Taiwan days after US President Donald Trump appeared to endorse Beijing’s claims over the island. Listen Listen (3 mins) Save Share China’s Xi urges Taiwanese to support ‘reunification’ in New Year address on social m",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+   "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 23:45:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus. Listen Listen (5 mins) Save Share DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting on social media share-nodes Share facebook x whats",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+   "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 22:27:48 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The appointment comes as current Ambassador Mike Waltz prepares to leave his UN post for a new role in the White House. Listen Listen (3 mins) Save Share Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations on social media share-nodes Shar",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 21:17:56 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Gadarif, Sudan, that killed Al Jazeera cameraman Eltayib Hassan and two others. The UN called for a prompt, independent investigation and reaffirmed the protection of journalists under in",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Lula excludes former environment minister from new cabinet",
+   "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 20:56:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The Brazilian president said environmentalist Marina Silva was ‘tired’, an assessment she disputes. Listen Listen (2 mins) Save Share Lula excludes former environment minister from new cabinet on social media share-nodes Share facebook x whatsapp-stroke copyli",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 20:46:16 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says. Listen Listen (2 mins) Save Share Pakistan says 23 soldiers, 45 fighters killed in two provinces on social media share-nodes Share facebook x what",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+   "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 20:34:16 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group. Listen Listen (3 mins) Save Share Colombian president warns of ‘intensified offensive’ after new drone attack on social media share-nodes Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Gurez avalanche in Kashmir region reported days after it struck",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 20:28:53 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27. Journalist Zafar Choudhary says delayed reporting and the authorities’ focus on evacuating tourists may have contributed to local residents rem",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Cities across the world are welcoming 2027",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 20:14:31 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "From fireworks over Sydney Harbour to ringing bells in Japan to rid people of their worldly desires, people around the world are celebrating the arrival of 2027. Published On 31 Dec 2026 31 Dec 2026 Save Share Cities across the world are welcoming 2027 on soci",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 19:53:38 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins to symbolically leave misfortune behind and welcome 2027. Known as ‘Norn Long Sop’, the annual ceremony represents spiritual rebirth and hopes for g",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+   "link": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 19:42:42 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Under mounting pressure to account for his disappearance, Cuban authorities move Manuel Cuesta Morua from incommunicado police custody to indefinite house arrest. Listen Listen (5 mins) Save Share Cuba opposition leader released after 57-hour detention, NGO sa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+   "link": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 19:25:01 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity. Listen Listen (3 mins) Save Share ‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN on social media share-nodes Share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Could the war in Sudan spread beyond its borders?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 19:24:50 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Tensions between Khartoum and Addis Ababa are surging. Read more Fighting has been intensifying in Sudan – and it’s raising concerns that the war could expand beyond its borders. The paramilitary Rapid Support Forces (RSF) has been upping its attacks against t",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+   "link": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 19:18:22 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "The US has ended Temporary Protected Status for 15 countries as part of Trump’s controversial immigration enforcement initiative. Listen Listen (3 mins) Save Share In rare move, Trump administration continues TPS legal status for Ukraine on social media share-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "FCC approves second US data centre project in space",
+   "link": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 19:05:20 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "US regulator approves Starcloud’s plan for 88,000 orbital satellites serving as data centres in low-Earth orbit. Listen Listen (3 mins) Save Share FCC approves second US data centre project in space on social media share-nodes Share facebook x whatsapp-stroke",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Cuba’s leaders offer defiance after U.S. strikes as revolution turns 68",
+   "link": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/",
+   "published": "Fri, 01 Jan 2027 00:07:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Dozens dead after avalanche sweeps into village in India-administered Kashmir",
+   "link": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/",
+   "published": "Thu, 31 Dec 2026 23:11:08 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Trump names Lee Zeldin acting United Nations ambassador",
+   "link": "https://www.washingtonpost.com/politics/2026/12/31/trump-names-lee-zeldin-acting-united-nations-ambassador/",
+   "published": "Thu, 31 Dec 2026 22:38:20 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
+   "link": "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
+   "published": "Thu, 31 Dec 2026 20:32:53 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Twice as many U.S. troops killed in action in 2026 as previous four years combined",
+   "link": "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
+   "published": "Thu, 31 Dec 2026 19:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+   "published": "Thu, 31 Dec 2026 23:28:09 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "PODCAST: Cuba, Israeli intelligence and a holy Chow",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFlfMjV1MWFzS09CbUFtQnZWT2FxTm1LcW8zN3pBalg2NmpiOVpMOHExNDdYUHZFWHhjbXN2dWZXY2M5TXFjRXdnZlVUSnptdUQtUGZtZEo4NlprNklBUU1tdzdRMkZLU0M2N3FvSGlRSzM0N1I5MVptY2laWEZNVnU2QlVidUU?oc=5",
+   "published": "Thu, 31 Dec 2026 09:51:57 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUF4d3FwdkZNaElnNTNibEFDcXVXMG5Yc2hhd0tlZlZiU0dTN3NzNTRENHlLNzhDM0tzUWk4QkhRaVpNZWlzcUllRHpvUW03Q1lvZEd5MW9sd1FMMV9rcGR1REdCUjIweEJJTkpkNEpKdGFTbnZEd1NuQjRZUFZJMDNTRE1uaWYyN3FQRHhfbFBQQ2c0V1BHaE1YUGZ5V3JHQTEyaVVLYVRSYWpHVTNTcjAtTTg2NmY4?oc=5",
+   "published": "Wed, 30 Dec 2026 14:13:48 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "黑海欧洲",
    "summary": "",
    "summary_status": "skip"
   }
