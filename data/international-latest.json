@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-02 01:27:36",
+ "updated_at": "2027-01-02 07:41:21",
  "window_hours": 48,
  "family": "international",
- "total": 223,
+ "total": 270,
  "items": [
   {
    "source": "BBC",
@@ -2229,6 +2229,476 @@
    "title": "Iranian state media carry video threatening Trump shooting",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFVZeklHSUwtM2twWFFxbjRlSXk3ZXh6SmdIYzQ0SlJDc0h6UjhCa0xlZ2V5Y0RRcEMtRVlNaHhESWVMelJsemlTMklvdUpPWVhtRlFBTlhnUzVLaTR1aGVCVTJZMDYtSC1JN0t6OXRYOFJIbEtKdmQwclRRS21PcEFIejBmVURZamMtNDZqYkhQT3B0ZlJkcnB3bF9FM0w4cEt0ak53YVVHMUFqVC1CYmtB?oc=5",
    "published": "Wed, 30 Dec 2026 22:13:20 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "BBC",
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Watch: BBC reports from inside Havana shipyard targeted by US strikes Close The BBC's Will Grant reports from the destroyed military facility and naval shipyard in C",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Watch: BBC's Will Grant tours Havana shipyard targeted by US strikes By Florence Freeman Published 5 hours ago Cuba has defended its drone programme,",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 01 Jan 2027 23:06:33 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Image source, ATTA KENARE / AFP via Getty Images Image caption, The Foreign Office said the action taken in Tehran was a \"precautionary measure\" By Emer Moreau   and   Doug Faulkner Published 1 January 2027, 19:10 GMT Updated 34 minutes ago Staff at the Britis",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Truck explosion in New York City injures eight people",
+   "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 01 Jan 2027 20:38:39 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Watch: Aftermath of New York City truck explosion By Brandon Drenon ,  Angus Thompson ,  Rachel Clun   and   Max Matza Published 1 January 2027, 17:5",
+   "summary_status": "ok"
+  },
+  {
+   "source": "BBC",
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 01 Jan 2027 19:52:32 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Image source, Getty Images By Olivia Ireland and Brandon Drenon Published 3 hours ago Celebratory gunfire during multiple New Year's Eve celebrations across Texas have left at least one person dead and more than a half a dozen others injured. In Houston, polic",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+   "published": "Fri, 01 Jan 2027 21:59:00 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast Australian Associated Press Fri 1 Jan 2027 16.59 EST Last modified on Fri 1 Jan 2027 17.38 EST Share Prefer the Guardi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+   "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "published": "Fri, 01 Jan 2027 23:31:29 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email LIVE  Updated  2m ago Ryan Fonseca Fri 1 Jan 2027 18.38",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "published": "Fri, 01 Jan 2027 23:28:45 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Guardian staff Fri 1 Jan 2027 18.28 EST First published on Fri 1 Jan 2027 17.58 EST Share Prefer the Guardian on Google The United States and Israel lau",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "published": "Fri, 01 Jan 2027 22:48:52 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Edward Helmore in New York Fri 1 Jan 2027 17.48 EST First published on Fri 1 Jan 2027 15.35 EST Share Prefer the Guardian on Google Donald Trump reportedl",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+   "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+   "published": "Fri, 01 Jan 2027 21:28:26 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khameni-strikes-mashad",
+   "published": "Fri, 01 Jan 2027 23:32:35 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Explosions heard in Tehran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+   "published": "Fri, 01 Jan 2027 23:30:11 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "In Israel, the sound of jets, sirens and cellphone warnings split the night.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night",
+   "published": "Fri, 01 Jan 2027 23:30:26 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "The Israeli military announced a joint U.S. operation against Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
+   "published": "Fri, 01 Jan 2027 23:32:23 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Israel closes its airspace to civilian flights.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights",
+   "published": "Fri, 01 Jan 2027 23:18:24 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Trump officials wrote to Iran in December seeking direct talks.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks",
+   "published": "Fri, 01 Jan 2027 23:33:11 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Blasts were heard in cities around Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
+   "published": "Fri, 01 Jan 2027 23:18:46 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Top Trump officials have been divided over resuming strikes.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-trump-officials-iran-strikes",
+   "published": "Fri, 01 Jan 2027 23:06:16 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Here’s the latest.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+   "published": "Fri, 01 Jan 2027 23:36:06 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries",
+   "link": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
+   "published": "Fri, 01 Jan 2027 23:17:52 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "New Year’s 2027: Celebrations Around the World",
+   "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+   "published": "Fri, 01 Jan 2027 08:55:18 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+   "published": "Thu, 31 Dec 2026 15:08:32 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+   "published": "Thu, 31 Dec 2026 20:51:03 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+   "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 23:14:56 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say. Listen Listen (2 mins) Save Share Blasts heard in Tehran, Mashhad and other Iranian cities on social media share-nodes Share facebook x whatsapp-stro",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "UK migrant crossings fall to lowest level in six years in 2026",
+   "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 22:52:42 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes. Listen Listen (3 mins) Save Share UK migrant crossings fall to lowest level in six years in 2026 on social media share-nodes Share facebook",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Did Iran supply Cuba with drones? What we know about US claims",
+   "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 22:32:50 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report. Listen Listen (9 mins) Save Share Did Iran supply Cuba with drones? What we know about US claims on social media share-nodes Share facebook x whatsapp-stroke c",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Several injured after truck explodes in New York",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 21:49:52 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day. Preliminary NYPD findings suggest the blast was accidental, caused by a propane tank connected to a makeshift stove inside the truck. Published O",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "New year storm hits California",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 21:46:06 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days. Parts of Los Angeles were flooded and new year celebrations have been cancelled across the state. Published On 1 Jan 2027 1 Jan 2027 Save Share New year",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "French police investigate new year explosion that injured dozens",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 21:27:54 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "French police are examining the wreckage after a New Year’s Eve bonfire explosion in northern France left 36 people injured. The blast shattered windows in surrounding buildings, prompting a major emergency response. Published On 1 Jan 2027 1 Jan 2027 Save Sha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 20:41:10 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis. Hundreds of civilians were killed and access to food, clean water and medical supplies was disrupted nearly a year ago when Rwanda-backed M23 rebels",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+   "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 20:18:34 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon. Listen Listen (3 mins) Save Share UN peacekeepers begin withdrawal from Lebanon after mandate ends on social media share-nodes Share facebook x whatsapp-stroke copylink google A",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Thousands take part in Dutch new year dive into sea",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 20:00:43 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "More than 10,000 people in the Netherlands have welcomed the new year by diving into the North Sea as part of an annual tradition. Published On 1 Jan 2027 1 Jan 2027 Save Share Thousands take part in Dutch new year dive into sea on social media share-nodes Sha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+   "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 19:59:05 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF – an accusation Addis Ababa rejects. Listen Listen (3 mins) Save Share Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war on social media share-nodes Share face",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 19:23:44 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "An Israeli military vehicle attempts to run over journalists covering a raid in the occupied West Bank, while six children watch their mother being arrested. Meanwhile, Netanyahu defends soldiers accused of using Palestinians as human shields and demands prote",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+   "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 19:15:02 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Maria Corina Machado is seeking to pressure the country’s interim government to commit to a presidential vote. Listen Listen (2 mins) Save Share Venezuelan opposition leader Machado calls for protests demanding elections on social media share-nodes Share faceb",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "What might happen if the global cost of living crisis continues?",
+   "link": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 18:37:02 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Governments grapple with domestic impact of international crises. Read more Making ends meet has become difficult for millions of people around the world. Conflicts, high energy prices and disruptions in the Gulf have all played a role, and finding solutions h",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 18:19:04 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz. Listen Listen (5 mins) Save Share Government accuses Houthis of shelling mosque in Yemen’s Taiz on social media share-nodes Share facebook x whatsapp-st",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Cuba relying on China to develop drones, US intel assessment claims",
+   "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 17:42:13 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The new report reveals Havana’s growing military ties with Beijing amid growing questions over the US attack. Listen Listen (2 mins) Save Share Cuba relying on China to develop drones, US intel assessment claims on social media share-nodes Share facebook x wha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+   "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 17:33:51 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off. Listen Listen (3 mins) Save Share Rescues continue as 72 die in two avalanches in Indian-administered Kashmir on social media share-nodes Share facebook x whatsapp",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "New Year floods and landslides hit Indonesia",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 17:11:11 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed in Central Sulawesi. Rescue operations to find missing people are ongoing. Published On 1 Jan 2027 1 Jan 2027 Save Share New Year floods and landslides hi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+   "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 17:06:40 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers. Listen Listen (3 mins) Save Share Two Palestinian children injured during Israeli settler attack in West Bank on social media share-nodes Shar",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Political violence rose in 2026, data shows. This year could be worse.",
+   "link": "https://www.washingtonpost.com/world/2027/01/01/political-violence-rose-2026-data-shows-this-year-could-be-worse/",
+   "published": "Fri, 01 Jan 2027 21:34:05 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
+   "published": "Thu, 31 Dec 2026 23:29:14 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
+   "published": "Fri, 01 Jan 2027 03:05:02 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+   "published": "Fri, 01 Jan 2027 15:39:31 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US weekly jobless claims edge up from cyber-attack induced lows",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYU53bEF0TDYyOWdWUVl0a0hoU1A3VmhKbmI2bHRlT2xXV3RsSzg1SHlwbC1HT21XM01ldV93Wms1dHZzM29WR3J2MWtpMzNHUzVDUExKbDEyQ05hNmNacEFPMFpLSW8xbkFkN1N2YS1FNDAwRElKTTRZWEVBWUFNSE0xdVd3SFNBUlZReGJUekk2dw?oc=5",
+   "published": "Thu, 31 Dec 2026 16:42:37 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2laV3RrdUxkcExybGF0c2tKQ2dISUxyY1hrNVZqemhOcm1lUDdTUXVKeER3RFByY3ktVXNwcjh6azlZYUNLVlROQTl6N1E2MXFjdUtoZXh3WmFrN251UTZRQi1iWGhreFd5TnBTQm1HN0M5Q1dtdXUzbXFpOXczdXoxMVB2cjM0RVZYLWJqV3I0SExENjZyWGV5TEJsYmZpYndlaGJJSWNlR0VVeDh6cnIzZm5kYVlaemVrX0Q4aHI2eER5bkh3YU5oX1I?oc=5",
+   "published": "Thu, 31 Dec 2026 14:32:40 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "中东",
    "summary": "",

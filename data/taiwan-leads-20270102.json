@@ -1,8 +1,8 @@
 {
  "date": "2027-01-02",
- "fetched_at": "2027-01-02 01:27:36",
+ "fetched_at": "2027-01-02 07:41:21",
  "family": "taiwan",
- "total": 102,
+ "total": 144,
  "items": [
   {
    "source": "中央社",
@@ -1023,8 +1023,431 @@
    "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
+  },
+  {
+   "source": "自由时报",
+   "title": "兩蔣移靈尊重家族？詹凌瑀揭這段往事酸蔣萬安：再等22年嗎",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5690043",
+   "published": "Sat, 02 Jan 2027 07:30:56 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "獨家》再次突破中共封鎖 蕭美琴訪奧地利今返台",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5690015",
+   "published": "Sat, 02 Jan 2027 05:55:00 +0800",
+   "link_type": "original",
+   "subcategory": "台海",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "反制無人機 動能攔截器首亮相",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784518",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "批國民黨有群「深藍轉紅」的混球 趙少康：接受中共統治 就是孫中山叛徒",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784548",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "台海",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "總統新年談話揭6大方向》賴：挹注地方1.3兆 建設不分政黨",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784544",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "專打無人機 中科院Skyron台美德三方合作",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784565",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "總統新年談話》經民連籲召開財政國是會議",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784547",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "總統新年談話》黃國昌：朝野放下對立 團結台灣",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784546",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "立委補選 藍白人選浮上檯面",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784549",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "选情",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "「卓揆有亮眼成績單」 賴總統：目前未考量內閣改組",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784567",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "新年談話 賴：和平不能寄望強權承諾 蕭美琴訪奧地利 今返台",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784517",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "國民黨自辦元旦升旗》鄭麗文許8願 喊話賴當面對話",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784545",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "總統府國防特展 無人載具大軍列陣",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784564",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "《台中立委補選 綠徵召劉方慈、藍白合推吳皇昇》何欣純：會帶劉方慈走遍大街小巷",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784573",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "选情",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "自由时报",
+   "title": "回應川普言論 賴總統：台灣就是台灣",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1784563",
+   "published": "Sat, 02 Jan 2027 05:30:00 +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "ETtoday",
+   "title": "快訊／伊朗首都、第二大城「傳出爆炸聲」 川普：美軍攻擊伊朗",
+   "link": "https://www.ettoday.net/news/20270102/3298493.htm",
+   "published": "Sat,02 Jan 2027 07:23:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者羅翊宬／綜合報導 美國與以色列於2027年元旦重新對伊朗發動空襲，距離上一次軍事打擊已超過3個月。伊朗首都德黑蘭、第二大城馬什哈德及伊斯法罕等多地傳出爆炸聲，伊朗官媒通報部分地區出現爆炸，以色列則發布全國預警，要求民眾提高戒備，防範可能遭到飛彈攻擊。美國總統川普則事發文證實，美軍攜手以色列軍攻擊伊朗。美國網路媒體《Axios》引述美以雙方官員指出，美國與以色列已於當地時間1日對伊朗境內多個目標發動攻擊。美國官員透露，美國總統川普（Donald Trump）前一晚已決定恢復軍事行動，並於1日與外交及國安高層召開安",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "快訊／美國、以色列對伊朗發動新一輪空襲",
+   "link": "https://www.ettoday.net/news/20270102/3298494.htm",
+   "published": "Sat,02 Jan 2027 07:19:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 美國與以色列2日對伊朗發動新一輪大規模空襲，首都德黑蘭及馬什哈德等多地傳出爆炸聲，美國總統川普（Donald Trump）證實動用飛彈、航空力量與無人機展開打擊。川普指出，這場空襲的規模在現代軍事史上實屬罕見。根據外媒引述了解此次軍事行動的消息人士透露，川普已下令發動新一輪大規模空襲，美國國會議員也接到相關通知，確認軍事打擊已經展開。伊朗發射飛彈醫院高度戒備 除了首都德黑蘭之外，伊朗第二大城市馬什哈德等地也傳出多次爆炸聲。伊朗國家電視台表示，伊朗武裝部隊已向敵方目標發射飛彈反擊。因應空襲帶來的",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "陳水扁談「兩蔣安葬」：蔣萬安有什麼資格講話 不然來驗DNA",
+   "link": "https://www.ettoday.net/news/20270102/3298491.htm",
+   "published": "Sat,02 Jan 2027 07:06:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 網友提案「兩蔣遺體火化及安葬處置」8天火速達標，台北市長蔣萬安稱應尊重家屬，前總統陳水扁2日回嗆「不然來驗DNA，是就講話，不是就閉嘴！」 近日有網友提案建請行政院成立跨部會小組，就兩蔣遺體火化及安葬處置與蔣家溝通，該案在8天內達標連署門檻。蔣萬安1日被問及此事時表示，「後輩尊重長輩意見，希望中央能夠以尊重歷史、尊重家屬為原則妥善處理。」 ▲慈湖園區為北橫著名國際觀光景點。陳水扁揭遷葬五指山卡關內幕 根據《NOWNEWS》報導，陳水扁2日表示，2004年他擔任總統時收到家屬",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "賈永婕同台蔣萬安喊「你的台北市」 陳揮文：幸好沒接話",
+   "link": "https://www.ettoday.net/news/20270102/3298487.htm",
+   "published": "Sat,02 Jan 2027 07:01:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "台北101董事長賈永婕在跨年晚會上邀請台北市長蔣萬安參加101觀景台開幕活動，卻因為一句「你的台北市」引發爭議。前立委郭正亮認為這件事情還好；但媒體人陳揮文不認同，表示幸好當時蔣萬安沒有回答，否則可能會被青鳥、小水滴罵死。賈永婕2026年12月31日在「台北最HIGH新年城-2027跨年晚會」上，邀請台北市長蔣萬安參加101觀景台開幕活動，並說出「你可以在最高的頂端看見你的台北市」，但當時蔣萬安沒有直接回答，只是尷尬笑回「謝謝」。賈永婕邀蔣萬安惹議 郭正亮認為不應太苛責 前立委郭正亮在",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "阮文紹尚有尼克森保證 在川普的交易時代「台灣能靠什麼換取和平」？",
+   "link": "https://forum.ettoday.net/news/3297867",
+   "published": "Sat,02 Jan 2027 07:00:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "阮文紹當年至少還握有美國總統的親筆保證，而將台灣安全高度寄託於美國的賴清德總統，在川普重返白宮後的全新局勢下，手上還握有什麼？●何豪毅／資深媒體人 1975年4月21日，南越總統阮文紹發表電視演說，痛斥美國背信忘義，宣布辭去總統職務，隨後倉皇逃往台灣。9天後，北越戰車撞開西貢總統府大門，美國扶植20年的南越政權，從此走入歷史。阮文紹至死恐怕都難以忘懷，1972年11月14日美國總統尼克森曾親自寫信向他保證，一旦北越違反和平協定，美國將迅速而強烈地作出反應。正是這些來自美國總統的鄭重承諾，讓",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "超商連假咖啡優惠！美式拿鐵買8送8 卡布奇諾買1送1",
+   "link": "https://www.ettoday.net/news/20270102/3297722.htm",
+   "published": "Sat,02 Jan 2027 07:00:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者林育綾／綜合報導 元旦連假第2天，超商咖啡優惠持續。今（2）日想現喝，7-ELEVEN門市特大濃萃美式「買2送2」，萊爾富大杯卡布奇諾「買1送1」，OKmart美式加茶葉蛋組合49元；想寄杯慢慢喝，7-ELEVEN APP特選美式、拿鐵「買8送8」，全家、萊爾富APP也有多杯組。★7-ELEVEN 即日起至1月3日，門市CITY CAFE特大濃萃美式「買2送2」，特大濃萃拿鐵、特大厚乳拿鐵「買2送1」。OPENPOINT APP「行動隨時取」新年慶，即日起至1月5日推出： • 特選美式「買8送",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "主張「好友中1.2億頭獎」幫還房貸 法官認定變態事實反轉關鍵",
+   "link": "https://www.ettoday.net/news/20270102/3298490.htm",
+   "published": "Sat,02 Jan 2027 06:52:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 潘姓男子2018年農曆年間中了約1.2億元大樂透頭獎，豪氣領現450萬元交給結識35年的連姓男子還房貸，沒想到7年後雙方卻因這450萬元是贈與還是借貸認定不同，2人鬧上法院。法官也罕見認定這是一起「變態事實」，連男最終敗訴。這起官司透過好友的法庭陳述，讓外界罕見一窺億萬得主中獎後的生活與人情考驗。根據《自由時報》報導，連男在庭上還原，潘男中獎當晚即分享喜訊，他連夜驅車赴潘男住處，2人在車內長談數小時，並提及年輕時曾說「日後若一人有成就，定當拉拔另一人」。豪喊房貸零頭還邀捐款行善 連男指出，潘男",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "輝達投資Starcloud太空資料中心 獲准部署8.8萬顆運算衛星",
+   "link": "https://www.ettoday.net/news/20270102/3298489.htm",
+   "published": "Sat,02 Jan 2027 06:38:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 美國FCC於2026年12月31日批准輝達（NVIDIA）投資的新創公司Starcloud，最多可部署8.8萬顆運算衛星建置太空資料中心，成為美國第二家獲准企業。根據FCC核准文件，Starcloud獲准部署的衛星將運行於距離地表約372至528英里的軌道，並搭載射頻通訊系統，主要用於資料備份及緊急應變管理，以因應超級智慧（Superintelligence）領域快速增長的算力需求。繼SpaceX後第二家獲准 這是美國第二項獲准的太空資料中心計畫。FCC先前已於2026年11月批准SpaceX",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "前美女主播卸任解放！ 元旦「轉大人」曬深V照",
+   "link": "https://www.ettoday.net/news/20270102/3298486.htm",
+   "published": "Sat,02 Jan 2027 06:27:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 前主播黃倩萍日前告別服務23年的三立電視台，跨年、元旦連續2天在個人粉專分享性感美照，從背影到正面造型展現不同以往的一面，正式預告轉往網路平台發展。元旦加碼正面照笑稱轉大人 美背照曝光後，不少粉絲留言敲碗希望她轉身分享正面照。黃倩萍沒有讓大家等太久，2027年1月1日加碼公開正面性感照，大方展現深邃事業線，還笑稱這是一次完美的「轉大人」考驗。黃倩萍表示，希望藉由這次突破，象徵未來能擺脫更多框架、擁有更大的自由空間。不過她也坦言，自己其實有點害羞，因此決定保留一點神祕感，沒有完全公開。轉戰自媒體",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "賴清德指示移置水庫光電板 陳沂：沒錯幹嘛移？",
+   "link": "https://www.ettoday.net/news/20270102/3298483.htm",
+   "published": "Sat,02 Jan 2027 06:25:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "總統賴清德1日表示，為了避免杯弓蛇影，已指示行政院研究將水庫光電板移到適合的地方，讓人民安心。對此，網紅陳沂質疑，「奇怪了，沒錯幹嘛要移？」 ▲水面型太陽能設備面板與水面保持距離，公部門強調不會汙染水質。關於水庫設置光電板的議題，賴清德1日在總統府接受媒體提問時表示，目前的科學研究並沒有證據顯示光電板在水庫會汙染水源，沒想到這件事情會成為九合一選舉的攻防焦點。賴清德指出，根據民意調查有四成民眾對此感到不放心，為了避免杯弓蛇影，已經指示行政院研究將水庫光電板移到滯洪池或是其他適合的地方。然",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "護國神山太強！晶圓代工每多賺10美元營收 台積電估拿下近9美元",
+   "link": "https://finance.ettoday.net/news/3298474",
+   "published": "Sat,02 Jan 2027 06:22:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者高兆麟／台北報導 全球晶圓代工業成長，最大贏家仍是台積電（2330）。據科技媒體《Wccftech》引述研調機構Counterpoint Research預測，2026年第4季全球晶圓代工營收增額中，近九成來自台積電，換言之，市場每新增10美元營收，就有近9美元進了台積電帳上。從全年來看，Counterpoint預估，2026年全球專業晶圓代工市場營收達2,360億美元，年增37%；其中台積電營收估達1,760億美元，年增44%，占全年市場約74.6%。相較之下，其餘晶圓代工廠合計營收估年增約18%，不到台積電",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "華爾街日報：五角大廈正調動軍事裝備 準備川普二次攻擊古巴",
+   "link": "https://www.ettoday.net/news/20270102/3298485.htm",
+   "published": "Sat,02 Jan 2027 06:18:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 美國官員向《華爾街日報》透露，五角大廈正調動進攻性軍事裝備，為總統川普（Donald Trump）可能下令對古巴發動第二輪打擊做準備。據《華爾街日報》2日引述美國官員報導，雖然美軍正進行相關部署，但川普目前尚未做出最終決定，仍希望為外交談判留出空間。美國政府自周一首次襲擊古巴後，持續加大對哈瓦那當局的壓力。美要求私有化與停合作 報導指出，川普政府已向古巴提出一系列要求，包括推動國有企業私有化、改革銀行體系、開放網路、釋放囚犯，以及停止與美國對手的安全合作。此外，美方據稱還曾向古巴部分高層提出流",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "川普談伊朗戰事：目前沒有「迫在眉睫」的計畫攻擊",
+   "link": "https://www.ettoday.net/news/20270102/3298484.htm",
+   "published": "Sat,02 Jan 2027 06:13:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 美國總統川普（Donald Trump）31日被問及是否可能再次對伊朗發動軍事打擊時表示，目前「沒有迫在眉睫的計畫」，但也強調伊朗近期行為不當。根據《彭博》報導，川普於佛羅里達州海湖莊園（Mar-a-Lago）出席跨年活動時做出上述回應，並直言自己從不談論軍事打擊。這番談話適逢外界憂慮中東可能爆發新一輪戰事之際，引發區域高度關注。美以官員指川普未拍板 《紐約時報》30日稍晚報導，川普正考慮對伊朗發動新一輪軍事打擊，美國政府官員已就相關選項展開討論，以色列軍方也進入高度戒備狀態。不過，該報引述美",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "紐約曼哈頓卡車爆炸 至少3傷",
+   "link": "https://www.ettoday.net/news/20270102/3298482.htm",
+   "published": "Sat,02 Jan 2027 06:05:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 美國紐約市曼哈頓東村（East Village）2日發生卡車爆炸事件，造成至少3人受傷送醫。爆炸威力震碎周邊建築物窗戶，初步調查疑與車內使用攜帶式爐具有關。紐約市消防局（New York City Fire Department）在社群媒體發布的照片顯示，爆炸發生後，街道上散落大量碎片，附近多棟建築物的窗戶也被震碎，其中包括住宅大樓。警指車內男用攜帶式爐具 美國ABC7電視台引述警方消息人士指出，一名住在該輛卡車內的男子，事發當時正在車內使用攜帶式爐具，隨後便發生爆炸。不過，確切的爆炸原因與事",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "股民ETF持有率升至31% 台灣居26國首位",
+   "link": "https://finance.ettoday.net/news/3296604",
+   "published": "Sat,02 Jan 2027 06:05:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者巫彩蓮／台北報導 資產管理公司東方匯理第三度發表年度《全球投資人調查》研究結果顯示，全球投資人持有ETF的比率已攀升至 31%，預估未來12個月將進一步提高至35%，相當於受調查市場中約3500萬名投資人，其中，台灣投資人的 ETF持有率為61%，居受調查市場之首，其次為德國（52%）、新加坡（49%） 及荷蘭 （47%）。東方匯理此次研究涵蓋26個國家的個人投資人，其結果顯示ETF對於個人投資人而言日益重要，年輕世代可望成為下一波ETF投資成長的主要推手，而專業投資建議以及數位化帶動的個人投資參與度提升，也將",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "尊重藍白合退出台中立委補選 林家興電話被打爆「還原過程」",
+   "link": "https://www.ettoday.net/news/20270102/3298476.htm",
+   "published": "Sat,02 Jan 2027 06:04:00  +0800",
+   "link_type": "original",
+   "subcategory": "选情",
+   "summary": "台中第7選區（大里、太平）立委補選，藍白合共推民眾黨發言人吳皇昇，對戰民進黨美女刺客劉方慈。而原本有意參選的台中工策會副總幹事林家興（國民黨），跨年夜在臉書發出長文表示，消息曝光後他的電話被打爆，但後續仍會繼續深耕地方，「忍辱負重，笑罵由人。」 ▲林家興宣布不參加台中立委補選。林家興不參加立委補選 臉書發文道歉 林家興原本有意投入台中第7選區立委補選，但他在跨年夜於臉書發文向支持者道歉，表示決定遵守市黨部支持藍白合的決議，不參加立委補選，至於有人質疑他是否怯戰，「我雖然不是什麼無法無天",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "美眾院候任議長呼籲暫停先進AI開發 直到我們能安心",
+   "link": "https://www.ettoday.net/news/20270102/3298481.htm",
+   "published": "Sat,02 Jan 2027 06:02:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 美國民主黨將於1月3日掌控國會，即將上任的聯邦眾議院議長傑佛瑞斯（Hakeem Jeffries）呼籲，確認先進人工智慧（AI）模型安全無虞前應暫停開發。傑佛瑞斯2日接受《金融時報》（Financial Times）專訪時，明確表達對AI發展速度的擔憂，同時也點出自己正密切關注市場逐漸形成的「AI泡沫」疑慮。民主黨將AI監管列為核心 傑佛瑞斯指出，「我們須放慢這些先進模型的開發速度，並暫停開發直到我們能以美國人民與全人類的安全為核心。」這番言論顯示，民主黨上台後AI監管政策可能趨嚴。民主黨去年",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "氣象專家：冰箱門還關不了！ 乾冷感受依然難熬",
+   "link": "https://www.ettoday.net/news/20270102/3298480.htm",
+   "published": "Sat,02 Jan 2027 05:57:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 強烈大陸冷氣團持續影響，今晨最低溫僅有9度。氣象專家林得恩直言「冰箱門，還關不了！」 林得恩於臉書粉專「林老師氣象站」發文指出，今、明2日，續受強烈大陸冷氣團南下影響，中部以北、基隆北海岸及花蓮以北地區天氣偏冷，且全天都冷；其它地區早晚亦冷。至於，降雨部份，迎風面的東半部地區有局部短暫雨機會，桃園以北地區及新竹至嘉義的山區亦有零星短暫陣雨，降雨區域減少、降雨強度減小；其它地區則維持為多雲到晴天氣。根據中央氣象署今晨最新氣象資訊顯示，台南以北及宜蘭地區最低溫在攝氏11至13度之間，高屏及花東地區",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "下週「緩降」剩不到7℃ 太平山、拉拉山追下雪機率高",
+   "link": "https://www.ettoday.net/news/20270102/3298479.htm",
+   "published": "Sat,02 Jan 2027 05:52:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 氣象專家吳德榮於「洩天機教室」發文指出，今、明(2、3日)兩天受「強烈大陸冷氣團」影響；今日西半部平地轉晴時多雲、東半部地區及中部山區偶有局部短暫雨(合歡山偶有飄雪機率)，北台白天偏冷、中南部白天偏涼微冷，各地早晚都很冷；明日西半部晴朗穩定、東半部偶有局部零星飄雨的機率，白天氣溫微升，早晚仍很冷。今晚、明晨中部以北縣市的平地最低氣溫大多在10度以下，竹苗的平地最低氣溫約可降至8度以下，農漁養殖業者應慎防寒害。今日各地區氣溫如下：北部9至15度、中部10至17度、南部12至19度、東部11至18",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "今晨最低9.1度！9縣市低溫特報 下週可能有寒流",
+   "link": "https://www.ettoday.net/news/20270102/3298478.htm",
+   "published": "Sat,02 Jan 2027 05:46:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 今(2)日強烈大陸冷氣團影響，氣象署針對中部以北等9縣市發布低溫特報，其中有5縣市是橙色燈號。今晨最低溫新北市石碇區凌晨03：00僅有9.1度。今天白天高溫僅13度，到下週一才會減弱。另外，下週四、五可能會有寒流報到。根據中央氣象署資料顯示，今天（2日）強烈大陸冷氣團影響，各地天氣寒冷，清晨台南以北及宜蘭低溫只有11-14度，其中北部及東北部有局部10度以下低溫發生的機率，至於高屏及花東低溫約15、16度，白天北台灣溫度上升幅度有限，高溫只有13-15度，其他地區雖然中午可以回升到17-21度",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "日本女優元旦宣布引退 曾窮到剩4000元下海",
+   "link": "https://www.ettoday.net/news/20270102/3298477.htm",
+   "published": "Sat,02 Jan 2027 05:34:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／綜合報導 去年開始「無限期休業」的日本AV女優七瀨愛麗絲，2027年1月1日在社群X宣布將於今年底引退，並透露會有引退作，詳情預計下周公布，感謝粉絲多年支持。七瀨愛麗絲在貼文中表示，如果引退讓粉絲感到失望，她覺得非常抱歉，自己心裡也非常捨不得，但有更想挑戰的事情。她同步在YouTube發布問答影片，詳細說明引退的決定與心路歷程。當年窮到剩2萬日圓才入行 七瀨愛麗絲坦言，當年入行並非懷抱夢想，而是窮到身上只剩下2萬日圓（約新台幣4068元），加上與男友分手、借住朋友家卻連房租都付不出。一名當星探的朋友當時",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "快訊／04:49台灣東部海域規模4.9地震 最大震度2級、嘉義有感",
+   "link": "https://www.ettoday.net/news/20270102/3298475.htm",
+   "published": "Sat,02 Jan 2027 05:21:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者葉國吏／台北報導 地牛翻身！根據中央氣象署地震測報中心資料，今天清晨4時49分台灣東部海域發生芮氏規模4.9的小區域地震，震央在花蓮縣政府東北東方90.7公里處，深度47.1公里，屬於淺層地震。氣象署指出，這起地震觀測到最大震度為2級，出現在花蓮縣鹽寮、雲林縣斗六市。根據氣象署測報資料，震度2級地區為花蓮縣、雲林縣，震度1級地區為宜蘭縣、新北市、南投縣、台北市、台東縣、新竹縣、台中市、彰化縣、嘉義縣、台南市、桃園市。資料來源：氣象署 每日新聞精選 《ETtoday電子報》 ET快訊 主張「好友中1.2億頭獎」幫",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "元旦連假迎新春 各國開運飲食與習俗一覽",
+   "link": "https://www.ettoday.net/news/20270102/3297447.htm",
+   "published": "Sat,02 Jan 2027 04:35:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者柯振中／綜合報導 元旦連假來到第2天，不少民眾在迎接2027年之際，也希望透過各種儀式為新的一年求得好彩頭。世界各地在新年期間存在許多有趣的開運習俗，從飲食習慣到日常動作，都寄託著人們對未來的美好期盼。無論是享用象徵財富的食材，還是進行傳統儀式，都能為連假增添濃厚的節慶氛圍與正能量。新年吃好料 魚、餃子象徵招財納福 據了解，華人飲食文化中，新年餐桌上的魚、餃子、年糕與長壽麵各有吉祥寓意，分別象徵年年有餘、招財進寶、步步高升及長壽健康。在美國南部，元旦享用眉豆（黑眼豆）與寬葉羽衣甘藍則是流傳已久的傳統。蔬菜的綠色",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "澎湖推毛孩生活故事卡 AI打造數位認養卡",
+   "link": "https://pets.ettoday.net/news/3297446",
+   "published": "Sat,02 Jan 2027 03:26:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者柯振中／綜合報導 元旦連假第2天，澎湖縣家畜疾病防治所率先全國導入「毛孩生活故事卡」與「體驗式送養」，透過結合AI技術與在地藝文活動，為公立收容所的狗狗貓咪建立數位身分證，盼能翻轉大眾對收容所的刻板印象，提升浪浪被認養的機會。AI打造毛孩數位身分證 讓浪浪故事被看見 由農業部指導、社團法人台灣互動設計協會（IxDA Taiwan）主辦，並由毛孩生活探險隊執行的「公私協力提升收容動物周轉效能及人員支持計畫」，選定澎湖作為示範縣市。這項計畫透過中央資源挹注與專業團隊協助，結合在地藝文跨界合作，替長期停留在收容所的毛",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "從國小走到出社會！永福星星幫元旦相約20多年 媽祖前許願世界和平",
+   "link": "https://www.ettoday.net/news/20270102/3298473.htm",
+   "published": "Sat,02 Jan 2027 02:45:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者林東良／台南報導 從昔日校園裡的小學生，到如今大學畢業、步入職場，唯一不變的是每年元旦的幸福約定！台南市永福國小「星星兒家族」延續20多年的元旦傳統，1日有10多名親師生及畢業校友自主相約，參加升旗典禮、健走及參訪鹿耳門天后宮，在媽祖面前許下「世界和平、台灣平安」等新年願望。這群自稱「永福星星幫」的孩子，元旦一早先到永華市政中心西拉雅廣場參加升旗典禮及健走，隨後前往鹿耳門天后宮祈福。昔日的小朋友如今個個長高長壯，不少人更已完成大學學業、投入職場，近年活動也改由畢業的肯納青年與家長自主發起，延續難得的師生情誼。特",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "嘉義規模3.3極淺層地震 居民聽地鳴巨響嚇壞：以為爆炸",
+   "link": "https://www.ettoday.net/news/20270102/3298471.htm",
+   "published": "Sat,02 Jan 2027 02:31:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者趙蔡州／台北報導 嘉義市西區1日晚間9點09分發生規模3.3小區域地震，最大震度為2級，震源深度9.3公里，屬於極淺層地震。地震發生後，有網友在社群平台驚呼「聽到類似地鳴的聲音」，好奇有沒有其他人也聽見，引發討論。地震發生後，有網友1日晚間9點13分在threads發文說，「請問嘉義有震一下嗎，有聽到類似地鳴的聲音、類似爆炸聲，有人有感覺到嗎？」 貼文一出立刻引發網友討論，許多人說，「有！可能離震央近，聽到像爆炸一樣，然後震一下」、「我先聽到碰一聲，然後才地震的」、「有！一直以為自己錯覺，窗戶震很大一聲」、「我",
+   "summary_status": "ok"
+  },
+  {
+   "source": "ETtoday",
+   "title": "比基尼辣妹被捕突喊「車底有人」！警一轉身 竟開走警車",
+   "link": "https://www.ettoday.net/news/20270102/3298472.htm",
+   "published": "Sat,02 Jan 2027 02:25:00  +0800",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "記者董美琪／綜合報導 美國伊利諾州30歲女子波特（Brittany Potter）2026年7月16日因交通事故遭警方逮捕，沒想到她竟趁員警離開時掙脫手銬，從後座鑽進駕駛座，直接開走警車。她原本就身背8張逮捕令，如今因偷警車案遭判8年徒刑。根據AOL報導，伊利諾州矯正署資料顯示，波特因持有遭竊執法車輛罪被判處8年有期徒刑，目前在洛根矯正中心（Logan Correctional Center）服刑，最早可於2030年7月16日獲得假釋機會，至於確切宣判日期則未公開。回顧案情，根據美國地方電視台25 News報導，巴",
+   "summary_status": "ok"
   }
  ],
- "fails": [],
+ "fails": [
+  "自由时报（国际）:HTTPError",
+  "自由时报（财经）:HTTPError"
+ ],
  "notice": "线索层，不得直接入编；须回落原出版方页面。"
 }
