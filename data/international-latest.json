@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-02 07:41:21",
+ "updated_at": "2027-01-02 14:23:20",
  "window_hours": 48,
  "family": "international",
- "total": 270,
+ "total": 327,
  "items": [
   {
    "source": "BBC",
@@ -2701,6 +2701,576 @@
    "published": "Thu, 31 Dec 2026 14:32:40 GMT",
    "link_type": "google_news_redirect",
    "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "卫报",
+   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "published": "Sat, 02 Jan 2027 02:24:40 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "David Smith in Washington Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates Fri 1 Jan 2027 21.24 EST Last modifi",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+   "published": "Sat, 02 Jan 2027 04:42:53 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Penry Buckley Fri 1 Jan 2027 23.42 EST First published on Fri 1 Jan 2027 20.52 EST Share Prefer the Guard",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+   "published": "Sat, 02 Jan 2027 03:52:06 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast Tory Shepherd Fri 1 Jan 2027 22.52 EST Last modified on Fri 1 Jan 2027 23.38 EST Share Pr",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Trump’s fresh attempt to wipe our Iran’s leadership appears to be a second stab at the same goal",
+   "link": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+   "published": "Sat, 02 Jan 2027 06:02:31 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Robert Tait in Washington US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year Sat 2 Jan 2027 01.02 EST Last modified on Sat 2 Jan 2027 01.04 EST Share It bears",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+   "published": "Sat, 02 Jan 2027 00:30:16 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Edward Helmore Fri 1 Jan 2027 19.30 EST First published on Fri 1 Jan 2027 19.13 EST Share Prefer the Guardian on Google Reaction to a new",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "What I Saw at the Cuban Site Bombed by the U.S.",
+   "link": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+   "published": "Sat, 02 Jan 2027 04:18:09 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+   "published": "Sat, 02 Jan 2027 06:14:05 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+   "published": "Sat, 02 Jan 2027 03:37:19 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Kuwait says it is intercepting missile attacks from Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "published": "Sat, 02 Jan 2027 01:52:20 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+   "published": "Sat, 02 Jan 2027 01:47:32 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+   "published": "Sat, 02 Jan 2027 02:08:44 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Trump says he will hold a news conference Saturday morning.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+   "published": "Sat, 02 Jan 2027 03:11:08 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
+   "published": "Sat, 02 Jan 2027 01:48:57 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Democrats threaten to withhold funding over war.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+   "published": "Sat, 02 Jan 2027 01:49:13 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Reports of deaths and injuries begin to surface in Iranian media.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+   "published": "Sat, 02 Jan 2027 01:25:57 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Jordan says it is facing a missile attack.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+   "published": "Sat, 02 Jan 2027 01:49:29 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+   "published": "Sat, 02 Jan 2027 03:12:31 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "published": "Sat, 02 Jan 2027 05:08:25 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Renewed strikes follow a rushed entry into war.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "published": "Sat, 02 Jan 2027 01:50:07 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Saudi Arabia urges de-escalation.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+   "published": "Sat, 02 Jan 2027 01:50:24 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Iran’s security council tries to reassure its citizens.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
+   "published": "Sat, 02 Jan 2027 01:12:38 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Lebanon’s prime minister calls for ‘reason to prevail.’",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
+   "published": "Sat, 02 Jan 2027 01:53:08 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Hegseth says intelligence shows Iran’s ‘insatiable appetite for terror.’",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
+   "published": "Sat, 02 Jan 2027 01:50:43 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+   "published": "Sat, 02 Jan 2027 01:51:09 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+   "published": "Sat, 02 Jan 2027 01:35:29 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Police and bomb disposal teams scour sites in Israel.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
+   "published": "Sat, 02 Jan 2027 01:53:42 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Iran has closed its airspace.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
+   "published": "Sat, 02 Jan 2027 01:01:31 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Hours ago, the de facto Saudi leader tried to stop Trump from resuming major strikes.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
+   "published": "Sat, 02 Jan 2027 01:54:07 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Iran’s military says it has launched a ‘crushing’ response.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+   "published": "Sat, 02 Jan 2027 00:36:35 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Khanna calls for impeachment articles against Trump.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+   "published": "Sat, 02 Jan 2027 01:54:29 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Blasts reported in Dubai.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-in-dubai",
+   "published": "Sat, 02 Jan 2027 00:36:08 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 06:01:19 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Representatives Ro Khanna and Angela Gonzales-Torres to introduce impeachment articles as Congress eyes blocking new war funding. Listen Listen (4 mins) Save Share Democrats pledge congressional push against new US-Israeli attacks on Iran on social media share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+   "link": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 05:59:33 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar. Listen Listen (2 mins) Save Share Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury on social media share-nodes Shar",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why did Trump attack Iran now?",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 05:47:36 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran, including escalating tensions in the Strait of Hormuz and the impending Democratic takeover of Congress. Published On 2 Jan 2027 2 Jan 2027 Save Share W",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+   "link": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 05:37:43 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season. Listen Listen (2 mins) Save Share Lamine Yamal available for Barcelona derby after month out with injury on social media share-nodes Share faceb",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US and Israel attack Iran again: What we know so far",
+   "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 04:35:53 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Israel reportedly tried to kill Iran’s supreme leader as Tehran fires missiles and Gulf states brace for attacks. Listen Listen (10 mins) Save Share US and Israel attack Iran again: What we know so far on social media share-nodes Share facebook x whatsapp-stro",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Eyewitness captures moment US-Israel strike hits Iran",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 04:03:12 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment people react with shock and fear as explosions ring out amid US-Israeli strikes on the country. Published On 2 Jan 2027 2 Jan 2027 Save Share Eyewitness captures moment US-Israel s",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+   "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 03:52:07 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack. Listen Listen (2 mins) Save Share US-Israel strikes target Iran’s supreme leader and other officials on social media share-nodes Share facebook x whatsapp-stroke copyli",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 02:47:19 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone following strikes on the headquarters of the Popular Mobilisation Forces, a coalition of mainly Shia armed groups. Published On 2 Jan 2027 2 Jan 2027 S",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+   "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 02:43:38 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid. Listen Listen (5 mins) Save Share Man United revival faces stern test at Brighton – all to know on social media share-nodes Share facebook x wha",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 02:06:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country. Listen Listen (2 mins) Save Share France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power on social media share-nodes Share facebook x whatsapp-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 01:30:16 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Fox News and Axios are reporting that the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei in Mashhad as US President Donald Trump confirmed a new wave of strikes on Iran. Published On 2 Jan 2027 2 Jan 2027 Save",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 01:29:08 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran. Footage shows the missiles being intercepted above Tel Aviv. Published On 2 Jan 2027 2 Jan 2027 Save Share Iran fires missiles at Israel in retaliation to US-Israeli strikes on social",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "California hit by flash floods on New Year’s Day",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 01:07:09 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles, triggering mudslides across southern California and dumping heavy snow on the Sierra Nevada mountains. Published On 2 Jan 2027 2 Jan 2027 Save Share California hit by",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Uganda’s Mount Elgon families fight to keep their land",
+   "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 00:55:24 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew. Listen Listen (9 mins) Save Share Uganda’s Mount Elgon families fight to keep their land on social media share-nodes Share facebook x whatsapp-stroke copylink g",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 00:24:43 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem and Israeli settlements in the occupied West Bank after the US and Israel resumed strikes on Iran. Israeli officials confirmed that missiles had been launched from Iran towards northern and central Israel.",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+   "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 00:00:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "The US and Israel have launched air attacks on Iran, prompting Iranian retaliation against US and Israeli targets across the region. live play video play video This video may contain light patterns or images that could trigger seizures or cause discomfort for",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump says US and Israel have resumed strikes on Iran",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 23:42:40 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran. Explosions have been reported in Mashhad, where local reports say a hotel was targeted. Published On 1 Jan 2027 1 Jan 2027 Save Share Trump says US and Israel have resumed strikes o",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+   "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 23:37:25 +0000",
+   "link_type": "original",
+   "subcategory": "黑海欧洲",
+   "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire. Listen Listen (2 mins) Save Share Missile alerts issued across Ukraine after New Year ceasefire ends on social media share-nodes Share facebook x whatsapp-",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+   "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 23:32:57 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks. Listen Listen (5 mins) Save Share Celebration and fear collide on Cuba’s revolutionary anniversary on social media share-nodes Share facebook",
+   "summary_status": "ok"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "published": "Sat, 02 Jan 2027 05:54:38 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
+   "published": "Fri, 01 Jan 2027 22:24:37 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+   "published": "Fri, 01 Jan 2027 22:48:41 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+   "published": "Thu, 31 Dec 2026 06:08:20 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Oil prices seen easing in 2027 as supply set to grow",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanJmdWdaYkN0eWdpN3duRG1hSUZkSGl5QzRpNkZ2OTJkQmVFOWdFTzI0WUhlLXBZNGRPOFhGSW42bWV3al9jZzJMYXdwQWttSjhhVkM5ZVgwemlOVFIwN0xFR3l0cHlwTUpqTm8wM2tXQm9vQzFSaFYtRWwwdUxLZ0VLdzVzaTVLc2lxR2pNLVR3SE9kb2t2eS0tVQ?oc=5",
+   "published": "Thu, 31 Dec 2026 11:31:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5",
+   "published": "Wed, 30 Dec 2026 22:52:00 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYVlLLTgtYlpCMDhHdUUwUmJuTElDcnM2NXhaTlpfbnlmQU01NnZFMWd5b3J6YV9FSm14UzlwMnJWNTJKMUFaRVJwcW1VZ0tFcjd1M3dQRFlqSGh1cXZvdHVHbThkV083UUNrTVQyekNqQ2tzR0lYdUxqd0xrMTZXaEtSMTNXc01DZ3ZIbFV5aVJ5RFpV?oc=5",
+   "published": "Thu, 31 Dec 2026 20:26:07 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
    "summary": "",
    "summary_status": "skip"
   }
