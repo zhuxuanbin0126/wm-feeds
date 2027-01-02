@@ -1,0 +1,410 @@
+{
+ "date": "2027-01-03",
+ "fetched_at": "2027-01-03 04:01:50",
+ "family": "international",
+ "total": 40,
+ "items": [
+  {
+   "source": "BBC",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 02 Jan 2027 03:28:53 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Image source, Reuters By Anthony Zurcher North America correspondent Published 2 January 2027, 03:28 GMT In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Queensland authorised shooting of 600 flying foxes in 2026 as scientist says injured bats ‘left to suffer’",
+   "link": "https://www.theguardian.com/environment/2027/jan/03/queensland-authorised-shooting-of-600-flying-foxes-in-2026",
+   "published": "Sat, 02 Jan 2027 19:00:05 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Ecologist says there is ‘no justification’ for killing of flying foxes, which are ‘critically important’ for ecosystems Get our breaking news email , free app or daily news podcast Supported by About this content Petra Stock Sat 2 Jan 2027 14.00 EST Last modif",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Why have the US and Israel launched fresh airstrikes on Iran?",
+   "link": "https://www.theguardian.com/world/2027/jan/02/why-us-israel-launched-fresh-airstrikes-iran",
+   "published": "Sat, 02 Jan 2027 19:25:17 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "A woman holds a portrait of Iran's supreme leader, Mojtaba Khamenei, at a demonstration in Tehran on 2 January. Photograph: Atta Kenare/AFP/Getty Targeting of Iran’s supreme leader and head of military signals that goal is to bring about regime change Donna Fe",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Trump says Iran’s supreme leader Mojtaba Khamenei killed in airstrike",
+   "link": "https://www.theguardian.com/world/2027/jan/02/trump-says-irans-supreme-leader-mojtaba-khamenei-killed-in-airstrikes",
+   "published": "Sat, 02 Jan 2027 18:52:06 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "US president claims ayatollah died ‘along with numerous of his highest ranking Generals’ after renewed campaign Jason Burke in Jerusalem Sat 2 Jan 2027 13.52 EST Last modified on Sat 2 Jan 2027 14.52 EST Share Prefer the Guardian on Google Iran’s supreme leade",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Global travel hit as US-Israeli strikes on Iran lead to multiple flight cancellations",
+   "link": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
+   "published": "Sat, 02 Jan 2027 17:31:26 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Resumption of hostilities causes major disruption to aviation industry in Middle East with significant impact beyond US and Israel attack Iran – latest updates Patrick Daly Sat 2 Jan 2027 12.31 EST First published on Sat 2 Jan 2027 09.38 EST Share Prefer the G",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+   "link": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+   "published": "Sat, 02 Jan 2027 17:07:59 GMT",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and Bahrain US-Israel attacks on Iran – latest updates Harry Cockburn Sat 2 Jan 2027 12.07 EST First published on Sat 2 Jan 2027 09.56 EST Share Prefer the Guardian on Goog",
+   "summary_status": "ok"
+  },
+  {
+   "source": "卫报",
+   "title": "Climate denial thinktank advising Reform UK on environment policy",
+   "link": "https://www.theguardian.com/politics/2027/jan/02/climate-denial-thinktank-heartland-reform-uk-nigel-farage",
+   "published": "Sat, 02 Jan 2027 16:00:52 GMT",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Nigel Farage addressed Christmas gathering of Heartland UK which until last month was led by his friend Lois Perry Helena Horton Sat 2 Jan 2027 11.00 EST Last modified on Sat 2 Jan 2027 11.02 EST Share Prefer the Guardian on Google A climate denial thinktank w",
+   "summary_status": "ok"
+  },
+  {
+   "source": "纽约时报",
+   "title": "What to Know About the New U.S.-Israeli Attacks on Iran",
+   "link": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+   "published": "Sat, 02 Jan 2027 18:57:31 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Trump Offers Little Explanation for Renewing Iran Strikes in War He Said He’d Already Won",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html",
+   "published": "Sat, 02 Jan 2027 18:16:41 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "More Than 270 Killed Across Persian Gulf as War With Iran Resumes",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-persian-gulf-death-toll.html",
+   "published": "Sat, 02 Jan 2027 19:50:54 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Trump Accuses Iran of Assassination Plots but Provides Few Specifics",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html",
+   "published": "Sat, 02 Jan 2027 18:37:43 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "Trump and Eisenkot Agreed on Iran Strikes at Mar-a-Lago Talks, Israeli Official Says",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/trump-eisenkot-iran-strikes-mar-a-lago.html",
+   "published": "Sat, 02 Jan 2027 18:59:50 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "纽约时报",
+   "title": "World Leaders Condemn Strikes on Iran, Fearing Wider Conflict",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-strikes-global-reaction.html",
+   "published": "Sat, 02 Jan 2027 18:52:55 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "HTTPError"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Iranians take to streets after Trump says Mojtaba Khamenei is dead",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-iranians-rally-tehran-trump-mojtaba-khamenei-death?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 19:41:30 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Iranians took to the streets of Tehran on Saturday after US President Donald Trump said Supreme Leader Mojtaba Khamenei was killed in US-Israeli strikes. Published On 2 Jan 2027 2 Jan 2027 Save Share Iranians take to streets after Trump says Mojtaba Khamenei i",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Qatar condemns Iranian drone attack on Doha school",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/qatar-condemns-iranian-drone-attack-on-doha-school?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 19:34:03 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Qatar’s Foreign Ministry has condemned an Iranian drone attack that targeted Awsaj Academy, a Qatar Foundation school in Doha, calling it a ‘flagrant violation of international law’ and part of a ‘dangerous pattern’ of strikes on civilian infrastructure. The m",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Eisenkot ‘does not seek war’, Israeli FM says after renewed strikes on Iran",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eisenkot-does-not-seek-war-israeli-fm-says-after-renewed-strikes-on-iran?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 19:17:28 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Israeli Foreign Minister Yair Lapid said Prime Minister Gadi Eisenkot, who launched strikes on Iran with the US just 22 days into office, ‘does not seek war’ but was forced to act on ‘unequivocal’ intelligence indicating Iran posed a threat. Published On 2 Jan",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "‘No cessation of fire’: Iran’s Supreme Leader orders troops",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 19:01:11 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "‘There must be no cessation of fire’: Iran’s Supreme Leader Mojtaba Khamenei has issued this order to his troops after the US and Israel, whom he called the ‘terrorist enemy’, resumed strikes. The order was read out by military spokesperson Ebrahim Zolfaghari.",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why Iran is targeting Gulf economies and civilians",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 18:41:42 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Regional analyst Rashid Al-Mohannadi tells Al Jazeera that Iran’s attacks on Gulf states could be aimed at disrupting economies and creating fear among civilians. He warns that strikes on non-military targets could further undermine diplomatic efforts. Publish",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+   "link": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 18:05:07 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Iran has yet to confirm the death of Iran’s supreme leader after US President Donald Trump said he was killed in strike. Listen Listen (6 mins) Save Share Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel on social media share-nodes S",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "What the new Congress means for Donald Trump",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 17:49:02 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "From the US’s first Muslim Senator to the departure of political heavyweights, Al Jazeera’s Ahmed Ghoneim explains how the new US Congress could reshape Donald Trump’s final two years in office. Published On 2 Jan 2027 2 Jan 2027 Save Share What the new Congre",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump’s strategy for the third phase of the Iran war",
+   "link": "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 17:28:48 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "The US president knows he has to finish the job in Iran, and Democrats may find it hard to stop him. By John Feehery Published On 2 Jan 2027 2 Jan 2027 Listen Listen (5 mins) Save Share Trump’s strategy for the third phase of the Iran war on social media share",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "White House dismisses claims Cuba poses a ‘small’ threat to US",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/white-house-dismisses-claims-cuba-poses-a-small-threat-to-us?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 17:24:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "White House spokesperson Mike Waltz said President Donald Trump acted against Cuba following intelligence reports of ‘drone and maritime threats’. He dismissed concerns over the scale of the threat Cuba poses, arguing that small things can have ‘devastating’ c",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Six killed as Bangladesh forces accused of firing on Hasina supporters",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-bangladesh-six-killed-hasina-gopalganj-clashes?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 17:21:20 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "At least six people were killed and dozens injured after security forces allegedly opened fire on supporters of former Bangladesh Prime Minister Sheikh Hasina during a rally in Gopalganj on January 1. Published On 2 Jan 2027 2 Jan 2027 Save Share Six killed as",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "US embassy in Cyprus orders staff to shelter amid ‘regional hostilities’",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-embassy-in-cyprus-orders-staff-to-shelter-amid-regional?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 17:21:00 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "The US embassy in Cyprus has asked its staff to shelter in place, citing ‘escalating regional hostilities and out of an abundance of caution’. The advisory follows reports of explosions in Limassol and Akrotiri. Published On 2 Jan 2027 2 Jan 2027 Save Share US",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Nine killed in Bangladesh clashes after ousted PM Hasina’s failed return",
+   "link": "https://www.aljazeera.com/news/2027/1/2/nine-killed-in-bangladesh-clashes-after-ousted-pm-hasinas-failed-return?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 17:11:44 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Security forces blamed for civilian deaths as Hasina’s Awami League supporters clash with authorities in Gopalganj. Listen Listen (2 mins) Save Share Nine killed in Bangladesh clashes after ousted PM Hasina’s failed return on social media share-nodes Share fac",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Woman rescued after six days under snow in Indian-administered Kashmir",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-woman-rescued-alive-six-days-after-gurez-avalanche?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 17:10:05 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "A 35-year-old woman was rescued alive after spending six days trapped beneath snow in Gund Gul Sheikh village in Gurez, Indian-administered Kashmir. The death toll from avalanches across Gurez and Tulail has risen to 74, with several people still missing. Publ",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+   "link": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 16:47:11 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Trump’s party increasingly divided over the renewed strikes as Democrats pledge to challenge president’s military campaign. Listen Listen (4 mins) Save Share Republicans slow to back new Iran strikes as Democrats set to lead Congress on social media share-node",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+   "link": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 16:28:14 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Civilians and security personnel were among the casualties of attacks in 10 provinces, Iraqi army said. Listen Listen (3 mins) Save Share Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes on social media share-nodes Share facebook x whatsa",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Why has Trump reignited the war on Iran now?",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 16:06:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "US President Donald Trump began the New Year with renewed US-Israeli strikes on Iran, vowing to continue until ‘total victory’ is achieved. Researcher Ali Akbar Dareini breaks down the four reasons behind the timing of the attacks. Published On 2 Jan 2027 2 Ja",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Rubio says US resumed strikes after Iran rejected diplomacy",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/rubio-says-us-resumed-strikes-after-iran-rejected-diplomacy?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 15:53:22 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "US Secretary of State Marco Rubio says President Donald Trump decided to launch strikes after Iran rejected repeated diplomatic efforts and negotiations. He also accused Tehran of funding Hezbollah and Hamas and pursuing weapons programmes. Published On 2 Jan",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Deadly strikes hit Iraq amid renewed US-Israeli attacks on Iran",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 15:40:39 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Strikes hit PMF positions and civilian areas across 10 Iraqi provinces, killing at least 42 people and wounding 165, according to Iraqi authorities. The attacks came amid renewed US-Israeli strikes on Iran, with Iraq’s prime minister condemning them as a viola",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 15:32:11 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets and designed to ‘dismantle and demolish’ the regime’s threat. He said the latest strikes dwarf the opening attacks of Operation Epic Fury. Pu",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Manchester City vs Tottenham: Premier League – teams, prediction, lineups",
+   "link": "https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 15:31:53 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Premier League title challengers Man City face midtable Tottenham in Sunday’s fixture. Here’s what to know. Listen Listen (4 mins) Save Share Man City kick off 2027 with home fixture against Tottenham – all to know on social media share-nodes Share facebook x",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Brighton beat Manchester United 4-2 to move second in Premier League",
+   "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 15:29:46 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "Brighton overcome an improved United, but defensive woes haunt relegation-threatened giants once again. Listen Listen (2 mins) Save Share Brighton beat Manchester United 4-2 to move second in Premier League on social media share-nodes Share facebook x whatsapp",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+   "link": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 15:14:25 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Qatar’s foreign ministry says attack on school for students with learning difficulties a ‘flagrant violation of international law’. Listen Listen (4 mins) Save Share Qatar condemns Iranian drone attack on learning disabilities school in Doha on social media sh",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "Falling Iranian missile debris kills several across the Middle East",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 15:08:54 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "Missile wreckage has been found from Syria to the occupied West Bank as Iran retaliates against US-Israeli strikes. At least 16 people have been killed by falling debris from the attacks across the region. Published On 2 Jan 2027 2 Jan 2027 Save Share Falling",
+   "summary_status": "ok"
+  },
+  {
+   "source": "半岛电视台",
+   "title": "The curious case of India’s lost property detective",
+   "link": "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 14:49:25 +0000",
+   "link_type": "original",
+   "subcategory": "其他",
+   "summary": "For Rakesh Sharma, retirement has done little to curb an obsession that has seen him return 2,000 forgotten belongings. Rakesh Sharma, a retired station manager at New Delhi Railway Station, has spent the past decade reuniting passengers with their lost belong",
+   "summary_status": "ok"
+  },
+  {
+   "source": "华盛顿邮报",
+   "title": "Netanyahu backs Iran strikes but presses Eisenkot to topple regime",
+   "link": "https://www.washingtonpost.com/national-security/2027/01/02/netanyahu-backs-iran-strikes-presses-eisenkot-topple-regime/",
+   "published": "Sat, 02 Jan 2027 17:10:00 +0000",
+   "link_type": "original",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "TimeoutError"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Airlines cancel flights after US-Israeli strikes on Iran",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5",
+   "published": "Sat, 02 Jan 2027 19:04:46 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "中东",
+   "summary": "",
+   "summary_status": "skip"
+  },
+  {
+   "source": "路透社（GoogleNews转链）",
+   "title": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5",
+   "published": "Fri, 01 Jan 2027 13:54:27 GMT",
+   "link_type": "google_news_redirect",
+   "subcategory": "其他",
+   "summary": "",
+   "summary_status": "skip"
+  }
+ ],
+ "fails": [],
+ "notice": "线索层，不得直接入编；须回落原出版方页面。"
+}
